@@ -42,8 +42,8 @@ This page follows the chemical route, which dominates the market and is the only
 
 The step before this page already delivers the starting material. Quartz (SiO₂) is reduced with carbon in a submerged electric arc furnace at about 2000 °C <Cite id="csiro" />, in a sequence of reactions where silicon carbide (SiC) is an essential intermediate:
 
-<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Cross-section of a submerged-arc furnace: three pre-baked electrodes pierce the charge, with gas rising to the hood and the pool of liquid silicon at the bottom with the tap hole">
-The submerged-arc furnace where MG-Si is made, described in detail in the mining chapter. Author's drawing, from <Cite id="saimm" /> <Cite id="saevarsdottir-2010" />.
+<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Section through two electrodes of a submerged-arc furnace, with all three shown in plan. Gas leaves through the hood duct and liquid silicon flows into a ladle. The reaction panel shows carbide forming in the charge and silicon forming in the crater. Detail B enlarges the crater.">
+The submerged-arc furnace where MG-Si is made, described in detail in the mining chapter. The reaction panel traces the charge and gas through the furnace zones <Cite id="ringdalen-furnace-gas-2022" />. Author's drawing, from <Cite id="saimm" /> <Cite id="saevarsdottir-2010" />.
 </DiagramFigure>
 
 ```text
@@ -57,7 +57,7 @@ The detail that explains the furnace's economics is a third reaction, which clos
 2SiO₂ + SiC → 3SiO (g) + CO (g)
 ```
 
-The silicon monoxide gas rises together with the CO, recombines in the cooler zones of the charge and regenerates SiO₂ and carbon, which feed the first reaction again. That is why the furnace is practically self-sufficient in reactants: it consumes a great deal of electricity, but wastes very little raw material <Cite id="pv-mfg-polysilicon" />.
+SiO and CO rise from the crater through the charge. This flow returns some silicon to the charge <Cite id="pv-mfg-polysilicon" />. Some of the SiO reacts with carbon to form SiC. Some can condense in cooler regions or escape from the top of the charge <Cite id="ringdalen-furnace-gas-2022" />.
 
 The product is MG-Si, drained from the bottom of the furnace at 98.5% to 99.5% purity <Cite id="saimm" />. The next step, chlorination, is exactly where impurity stops being a mining problem and becomes a chemistry problem. The details of carbothermal reduction are in [Mining & MG-Si](/en/mineracao-mg-si).
 
@@ -168,7 +168,7 @@ For every kilogram of polysilicon produced, the direct-synthesis stage generates
 
 <VideoPressEmbed id="ZlxguS11" title="Animation of the polysilicon production route" />
 
-<SourceNote label="Sources" :ids="['pv-mfg-polysilicon', 'bernreuter-production', 'ratedpower', 'csiro', 'saimm']" />
+<SourceNote label="Sources" :ids="['pv-mfg-polysilicon', 'bernreuter-production', 'ratedpower', 'csiro', 'saimm', 'ringdalen-furnace-gas-2022']" />
 
 *Animation and route schematic: [PV-Manufacturing.org](https://pv-manufacturing.org/silicon-production/polysilicon-production/). The flow chart above was redrawn from that page's diagram and from its description of the reactions* <Cite id="pv-mfg-polysilicon" />.
 

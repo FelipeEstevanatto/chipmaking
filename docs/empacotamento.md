@@ -80,8 +80,8 @@ Terminado o teste, o wafer precisa ser cortado. Parece a etapa mais trivial do p
 
 O método mais comum é a lâmina de diamante, e a geometria importa. A largura do corte, o kerf, não é a espessura da lâmina: é a espessura mais o lascamento. Em silício, o lascamento acrescenta cerca de 20 µm de cada lado; em vidro, cerca de 10 µm <Cite id="ku-dicing-sop" />. A lâmina em si tem dezenas de micrômetros: uma lâmina de níquel padrão mede 40 µm, e as resinadas para vidro chegam a 100 µm <Cite id="ku-dicing-sop" />.
 
-<DiagramFigure src="/assets/dicing-kerf.svg" alt="Corte de uma lâmina diamantada serrando entre dois dies sobre a fita de fatiamento, com bordas lascadas dos dois lados do corte; a lâmina tem 40 micrômetros e o lascamento cerca de 20 micrômetros de cada lado">
-O kerf é a lâmina mais o lascamento de cada lado: uma lâmina de 40 µm deixa no silício um corte de cerca de 80 µm. Diagrama do autor, com as dimensões do texto <Cite id="ku-dicing-sop" />.
+<DiagramFigure src="/assets/dicing-kerf.svg" alt="À esquerda, uma lâmina diamantada passa entre dies sobre a fita. À direita, um corte transversal distingue a lâmina de 40 micrômetros e os cerca de 20 micrômetros de lascamento de cada lado.">
+O corte transversal mostra onde o lascamento alarga o kerf. No exemplo, a lâmina de 40 µm e as duas margens lascadas somam cerca de 80 µm no silício. Diagrama fora de escala, com as dimensões do texto <Cite id="ku-dicing-sop" />.
 </DiagramFigure>
 
 Os parâmetros acompanham o material. Para silício usa-se o fuso a 30.000 rpm com avanço de 5 a 10 mm/s; para vidro, rotação menor <Cite id="disco-dad3221" />.
@@ -108,10 +108,10 @@ Um estudo clássico mostrou que o desbaste mecânico cria regiões fracas onde a
 
 Existe uma tentação de tratar *wire bonding* como tecnologia do passado. Os números dizem o contrário. Mais de 80% dos invólucros de semicondutores ainda são montados por ligação por fio <Cite id="semieng-wirebond" />, e uma revisão acadêmica de 2023 confirma o patamar, com cerca de um quarto a um terço das falhas de pacote vindas da própria ligação por fio <Cite id="pmc-bonding-wire" />.
 
-O princípio é o que se vê na figura: o die fica de face para cima, e fios finíssimos saem dos pads na sua periferia e descem até o substrato. Cada fio é uma conexão elétrica, e há dois tipos de ponta: a ball bond, em que uma esfera de fio é fundida e prensada sobre o pad, e a wedge bond, em que o fio é esmagado lateralmente. Esta produz laços mais baixos, o que importa em radiofrequência <Cite id="inseto-wire-guide" />.
+O die fica de face para cima, e fios finos ligam os pads da borda ao substrato. No processo da figura, o capilar forma a primeira ligação com uma esfera no pad do die (*ball bond*) e achata a outra ponta sobre o substrato (*stitch bond*) <Cite id="inseto-ball-capillaries" />. A ligação com ferramenta de cunha (*wedge bonding*) produz laços mais baixos, o que importa em radiofrequência <Cite id="inseto-wire-guide" />.
 
-<DiagramFigure src="/assets/wire-bond.svg" alt="Corte de um die voltado para cima sobre o substrato, com um fio que sai de um ball bond num pad do die, sobe em arco e pousa no substrato com um wedge bond; uma fileira de pads marca o passo de 40 micrômetros e o fio de cobre de 15 micrômetros">
-Ball bond no die, wedge bond no substrato e o laço entre os dois, com as dimensões do fio de cobre de ponta <Cite id="imaps-cu-wire" />. Diagrama do autor, fora de escala.
+<DiagramFigure src="/assets/wire-bond.svg" alt="Corte de um die de face para cima, com um fio de cobre que sai de uma ligação arredondada no die e termina achatado no substrato. Ao lado, detalhes separam o passo entre pads do diâmetro do fio.">
+O corte mostra as duas ligações e o laço de cobre. Os detalhes indicam o passo de 40 µm entre os centros dos pads e o diâmetro de 15 µm do fio no exemplo de passo fino <Cite id="imaps-cu-wire" />. Diagrama fora de escala.
 </DiagramFigure>
 
 O diâmetro do fio é a dimensão crítica. A ligação por fio de cobre de ponta usa 15 µm de fio com passo de 40 µm; a de ouro usa 18 µm no mesmo passo <Cite id="imaps-cu-wire" />.
@@ -136,8 +136,8 @@ A limitação da ligação por fio é geométrica: os pads precisam ficar na bor
 
 O flip-chip resolve invertendo o die. Ele é montado de face para baixo, e a conexão é feita por esferas de solda ou pilares de cobre distribuídos por toda a superfície ativa <Cite id="wiley-packaging-ch3" />.
 
-<DiagramFigure src="/assets/wirebond-vs-flipchip.svg" alt="Comparação lado a lado: à esquerda o die de face para cima com fios em laço saindo da borda; à direita o die de face para baixo com esferas de solda distribuídas por toda a área">
-A escolha é uma só (face para cima ou para baixo), e ela determina quantas conexões o pacote consegue ter.
+<DiagramFigure src="/assets/wirebond-vs-flipchip.svg" alt="Cortes alinhados mostram o die de face para cima com fios ligados à borda e o die invertido com esferas de solda sob a face ativa. Abaixo, as vistas das faces mostram os pads no perímetro e as esferas em matriz.">
+Nos cortes, a faixa azul indica a face ativa. As vistas abaixo mostram onde ficam as conexões em cada exemplo, na borda do die com fios e em uma matriz no flip-chip. Diagrama fora de escala.
 </DiagramFigure>
 
 O ganho é triplo: o caminho elétrico fica curto, a indutância cai muito e o número de contatos deixa de ser limitado pelo perímetro. Por isso, microprocessadores, GPUs e aceleradores são flip-chip: eles precisam de milhares de conexões simultâneas <Cite id="wiley-packaging-ch3" />.
@@ -310,7 +310,7 @@ E há um terceiro dado, mais recente, que explica por que o assunto deixou de se
 
 Um gargalo pequeno em valor pode ser um gargalo grande em consequência. Foi o que aconteceu com o empacotamento: durante décadas a etapa barata no fim da linha, hoje é a etapa que decide quantos chips de IA o mundo consegue montar.
 
-<SourceNote :ids="['semiprobe-wafer-test', 'cadence-kgd', 'advantest-ir', 'leachman-yield', 'itrs-2015-test', 'itrs-2013-test', 'teradyne-slt', 'ku-dicing-sop', 'disco-dad3221', 'disco-thin-wafer', 'ectc-2016-dicing', 'mdpi-singulation-hbm', 'hamamatsu-stealth', 'imaps-plasma-dicing', 'pdbg-dicing', 'ieee-die-strength', 'semieng-wirebond', 'semieng-wirebond2', 'pmc-bonding-wire', 'inseto-wire-guide', 'imaps-cu-wire', 'semi-gspmo-2020', 'gold-bulletin-ball-bonds', 'wiley-packaging-ch3', 'totta-flipchip', 'springer-flipchip-history', 'semieng-flipchip-bumps', 'synopsys-cu-pillar', 'fue-packaging-roadmap', 'tsmc-cowos', 'tsmc-2x-cowos', 'semieng-tsv', 'semieng-bump-pitch', 'imec-hybrid-bonding', 'imec-d2w-hb', 'intel-foveros-direct', 'jedec-hbm2', 'jedec-hbm3', 'jedec-hbm4', 'anandtech-hbm1', 'skhynix-hbm2e', 'micron-hbm3e', 'rambus-hbm', 'semianalysis-hbm', 'ectc-cowos-s5', 'amd-chiplet-economics', 'ucie-formation', 'ucie-3', 'anysilicon-wafer-sort', 'mil-std-883', 'semieng-burnin', 'ieee-burnin', 'semieng-binning', 'bit-tech-binning', 'gamersnexus-binning', 'siliconlottery-stats', 'tomshardware-8086k', 'macworld-binning', 'extremetech-rx460', 'semiaccurate-fermi-clusters', 'semiaccurate-fermi-yields', 'semiaccurate-fermi-silicon', 'semiaccurate-fermi-clocks', 'anandtech-gtx480', 'anandtech-gtx580', 'cset-packaging', 'itrs-assembly', 'yole-advanced-packaging', 'tsmc-q3-2024']" />
+<SourceNote :ids="['semiprobe-wafer-test', 'cadence-kgd', 'advantest-ir', 'leachman-yield', 'itrs-2015-test', 'itrs-2013-test', 'teradyne-slt', 'ku-dicing-sop', 'disco-dad3221', 'disco-thin-wafer', 'ectc-2016-dicing', 'mdpi-singulation-hbm', 'hamamatsu-stealth', 'imaps-plasma-dicing', 'pdbg-dicing', 'ieee-die-strength', 'semieng-wirebond', 'semieng-wirebond2', 'pmc-bonding-wire', 'inseto-wire-guide', 'inseto-ball-capillaries', 'imaps-cu-wire', 'semi-gspmo-2020', 'gold-bulletin-ball-bonds', 'wiley-packaging-ch3', 'totta-flipchip', 'springer-flipchip-history', 'semieng-flipchip-bumps', 'synopsys-cu-pillar', 'fue-packaging-roadmap', 'tsmc-cowos', 'tsmc-2x-cowos', 'semieng-tsv', 'semieng-bump-pitch', 'imec-hybrid-bonding', 'imec-d2w-hb', 'intel-foveros-direct', 'jedec-hbm2', 'jedec-hbm3', 'jedec-hbm4', 'anandtech-hbm1', 'skhynix-hbm2e', 'micron-hbm3e', 'rambus-hbm', 'semianalysis-hbm', 'ectc-cowos-s5', 'amd-chiplet-economics', 'ucie-formation', 'ucie-3', 'anysilicon-wafer-sort', 'mil-std-883', 'semieng-burnin', 'ieee-burnin', 'semieng-binning', 'bit-tech-binning', 'gamersnexus-binning', 'siliconlottery-stats', 'tomshardware-8086k', 'macworld-binning', 'extremetech-rx460', 'semiaccurate-fermi-clusters', 'semiaccurate-fermi-yields', 'semiaccurate-fermi-silicon', 'semiaccurate-fermi-clocks', 'anandtech-gtx480', 'anandtech-gtx580', 'cset-packaging', 'itrs-assembly', 'yole-advanced-packaging', 'tsmc-q3-2024']" />
 
 <SeeAlso :links="[
   { text: 'Na fab', href: '/na-fab', note: 'de onde sai o wafer processado' },

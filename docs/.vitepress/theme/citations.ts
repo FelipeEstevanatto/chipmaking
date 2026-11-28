@@ -2361,6 +2361,22 @@ const list: Citation[] = [
     url: 'https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch7.pdf',
     short: 'TSMC (2025 annual report)',
   },
+  {
+    key: 'inseto-ball-capillaries',
+    num: 293,
+    title: 'Ball Bonding & Bumping Capillaries',
+    publisher: 'Inseto / Kulicke & Soffa',
+    url: 'https://www.inseto.com/consumables/bonding-capillaries-and-hubbed-dicing-blades-by-kulicke-and-soffa/ball-bonding-and-bumping-capillaries/',
+    short: 'Inseto (ball bonding)',
+  },
+  {
+    key: 'ringdalen-furnace-gas-2022',
+    num: 294,
+    title: 'Gas Flow and Pressure Drop in Charge Material in Silicon Production',
+    publisher: 'Eli Ringdalen, Kristian E. Einarsrud & Astrid Nordhus, JOM (2022)',
+    url: 'https://doi.org/10.1007/s11837-022-05431-9',
+    short: 'Ringdalen et al. (2022)',
+  },
 ]
 
 export const citationsByKey = Object.fromEntries(list.map((c) => [c.key, c])) as Record<

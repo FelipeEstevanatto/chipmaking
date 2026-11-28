@@ -1,73 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img">
-  <title>Two ways to connect a die to its package: wire bonding keeps the die face up and arcs thin wires from pads along its edges, while flip-chip turns the die face down so solder bumps can be placed anywhere on the active area</title>
-  <desc>Side by side: wire bonding with the die face up and wires fanning out from edge pads to the substrate, and flip-chip with the die face down and a row of solder bumps spread across the whole active area. Not to scale.</desc>
-  <rect width="960" height="380" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="522" viewBox="0 0 960 522" role="img">
+  <title>Wire bonding and flip-chip: cross-sections and die contact layouts</title>
+  <desc>Two packages share the same schematic die width and substrate baseline. On the left, the die faces up and copper wires loop from edge pads to the substrate. On the right, the die faces down and solder bumps join its active face directly to the substrate. Views of the active faces below show perimeter pads and an example area array. Contact counts are illustrative. Schematic, not to scale.</desc>
+  <rect width="960" height="522" fill="#ffffff" />
+  <defs>
+    <rect id="plan-die" class="face" x="108" y="345" width="236" height="138" rx="5" />
+    <rect id="pad" class="cu" x="-8" y="-7" width="16" height="14" rx="2" />
+    <circle id="bump-dot" cx="0" cy="0" r="7.5" fill="#a0aec0" stroke="#4a5568" stroke-width="1.2" />
+    <g id="edge-row">
+      <use href="#pad" x="132" /><use href="#pad" x="163" /><use href="#pad" x="195" />
+      <use href="#pad" x="226" /><use href="#pad" x="257" /><use href="#pad" x="289" /><use href="#pad" x="320" />
+    </g>
+    <g id="array-row">
+      <use href="#bump-dot" x="139" /><use href="#bump-dot" x="168" /><use href="#bump-dot" x="197" />
+      <use href="#bump-dot" x="226" /><use href="#bump-dot" x="255" /><use href="#bump-dot" x="284" /><use href="#bump-dot" x="313" />
+    </g>
+    <g id="bump-section">
+      <rect class="cu" x="-8" y="221" width="16" height="4" rx="1" />
+      <rect class="cu" x="-9" y="242" width="18" height="4" rx="1" />
+      <path d="M -5 224 H 5 C 12 228 12 238 5 243 H -5 C -12 238 -12 228 -5 224 Z"
+            fill="#a0aec0" stroke="#4a5568" stroke-width="1.3" />
+      <path d="M -5 228 Q -8 232 -7 236" fill="none" stroke="#e2e8f0" stroke-width="1.1" />
+    </g>
+  </defs>
   <style>
-    .h { font: 600 21px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .pt { font: 600 19px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .tag { font: 600 16.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    .lb { font: 16px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2d3748; }
-    .sub { fill: #805ad5; stroke: #553c9a; stroke-width: 1.3; }
-    .die { fill: #cfd8e3; stroke: #7d8b9c; stroke-width: 1.5; }
-    .pad { fill: #4a5568; }
-    .wire { stroke: #b7791f; stroke-width: 2.2; fill: none; }
-    .bump { fill: #ed8936; stroke: #c05621; stroke-width: 1.2; }
-    .lead { fill: none; stroke: #718096; stroke-width: 1.2; stroke-dasharray: 4 3; }
+    .panel { fill: #f7fafc; stroke: #cbd5e0; stroke-width: 1.2; }
+    .pt { font: 650 21px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .t { font: 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2d3748; }
+    .note { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2c5282; }
+    .rule { stroke: #cbd5e0; stroke-width: 1; }
+    .lead { stroke: #718096; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .si { fill: #cfd8e3; stroke: #7d8b9c; stroke-width: 1.4; }
+    .face { fill: #b9d9f5; stroke: #2b6cb0; stroke-width: 1.4; }
+    .cu { fill: #ed8936; stroke: #c05621; stroke-width: 1.4; }
+    .wire { fill: none; stroke: #c05621; stroke-width: 4; stroke-linecap: round; }
+    .substrate { fill: #c6f6d5; stroke: #2f855a; stroke-width: 1.4; }
   </style>
 
-  <text class="h" x="40" y="36">Wire bonding versus flip-chip</text>
+  <g transform="translate(16 12)">
+    <rect class="panel" width="452" height="498" rx="10" />
+    <text class="pt" x="22" y="33">Wire bonding</text>
+    <path class="rule" d="M 18 49 H 434" />
 
-  <text class="pt" x="40" y="104">Wire bonding</text>
-  <text class="tag" x="230" y="104" fill="#b7791f">edge pads only</text>
+    <rect class="substrate" x="40" y="246" width="372" height="36" rx="3" />
+    <path d="M 45 276 H 407" stroke="#68d391" stroke-width="1.3" />
+    <rect x="108" y="240" width="236" height="6" fill="#a0aec0" />
+    <rect class="si" x="108" y="175" width="236" height="65" rx="2" />
+    <rect class="face" x="108" y="167" width="236" height="8" rx="1" />
+    <text class="t" x="226" y="212" text-anchor="middle">Die, face up</text>
 
-  <rect class="sub" x="70" y="308" width="360" height="38" rx="4" />
-  <rect class="die" x="160" y="246" width="180" height="62" rx="3" />
-  <rect class="pad" x="164" y="237" width="12" height="9" />
-  <rect class="pad" x="186" y="237" width="12" height="9" />
-  <rect class="pad" x="208" y="237" width="12" height="9" />
-  <rect class="pad" x="280" y="237" width="12" height="9" />
-  <rect class="pad" x="302" y="237" width="12" height="9" />
-  <rect class="pad" x="324" y="237" width="12" height="9" />
-  <path class="wire" d="M 170,237 C 124,172 94,192 96,307" />
-  <path class="wire" d="M 192,237 C 154,180 120,200 120,307" />
-  <path class="wire" d="M 214,237 C 186,188 146,208 144,307" />
-  <path class="wire" d="M 330,237 C 376,172 406,192 404,307" />
-  <path class="wire" d="M 308,237 C 346,180 380,200 380,307" />
-  <path class="wire" d="M 286,237 C 314,188 354,208 356,307" />
+    <rect class="cu" x="117" y="159" width="27" height="8" rx="2" />
+    <rect class="cu" x="308" y="159" width="27" height="8" rx="2" />
+    <rect class="cu" x="52" y="239" width="40" height="7" rx="2" />
+    <rect class="cu" x="360" y="239" width="40" height="7" rx="2" />
+    <path class="wire" d="M 129 153 C 126 95 92 101 82 152 C 75 181 79 219 71 236
+                           M 323 153 C 326 95 360 101 370 152 C 377 181 373 219 381 236" />
+    <path class="cu" d="M 120 159 V 155 Q 128 145 137 155 L 138 159 Z M 314 159 V 155 Q 322 145 331 155 L 332 159 Z
+                         M 61 239 L 68 233 Q 72 230 75 234 L 83 239 Z M 369 239 L 377 234 Q 380 230 384 233 L 391 239 Z" />
+    <path class="lead" d="M 107 115 L 91 92 H 41 M 226 166 V 115" />
+    <text class="t" x="40" y="84">Bond wire</text>
+    <text class="t" x="226" y="106" text-anchor="middle">Active face</text>
+    <text class="t" x="226" y="269" text-anchor="middle">Package substrate</text>
 
-  <text class="lb" x="250" y="284" text-anchor="middle">die</text>
-  <text class="lb" x="440" y="332">substrate</text>
-  <path class="lead" d="M 436,328 L 420,326" />
-  <text class="lb" x="96" y="176">wire</text>
-  <path class="lead" d="M 118,180 L 130,196" />
+    <path class="rule" d="M 18 301 H 434" />
+    <text class="note" x="226" y="328" text-anchor="middle">Perimeter pads</text>
+    <use href="#plan-die" />
+    <use href="#edge-row" y="365" />
+    <use href="#pad" x="132" y="398" /><use href="#pad" x="320" y="398" />
+    <use href="#pad" x="132" y="430" /><use href="#pad" x="320" y="430" />
+    <use href="#edge-row" y="463" />
+  </g>
 
-  <line x1="480" y1="90" x2="480" y2="352" stroke="#e2e8f0" stroke-width="1.5" />
+  <g transform="translate(492 12)">
+    <rect class="panel" width="452" height="498" rx="10" />
+    <text class="pt" x="22" y="33">Flip-chip</text>
+    <path class="rule" d="M 18 49 H 434" />
 
-  <text class="pt" x="510" y="104">Flip-chip</text>
-  <text class="tag" x="660" y="104" fill="#c05621">pads across the whole area</text>
+    <rect class="substrate" x="40" y="246" width="372" height="36" rx="3" />
+    <path d="M 45 276 H 407" stroke="#68d391" stroke-width="1.3" />
+    <rect class="si" x="108" y="148" width="236" height="66" rx="2" />
+    <rect class="face" x="108" y="214" width="236" height="8" rx="1" />
+    <text class="t" x="226" y="189" text-anchor="middle">Die, face down</text>
 
-  <rect class="sub" x="540" y="308" width="360" height="38" rx="4" />
-  <rect class="die" x="600" y="222" width="220" height="66" rx="3" />
-  <rect class="pad" x="613" y="283" width="10" height="6" />
-  <rect class="pad" x="639" y="283" width="10" height="6" />
-  <rect class="pad" x="665" y="283" width="10" height="6" />
-  <rect class="pad" x="691" y="283" width="10" height="6" />
-  <rect class="pad" x="717" y="283" width="10" height="6" />
-  <rect class="pad" x="743" y="283" width="10" height="6" />
-  <rect class="pad" x="769" y="283" width="10" height="6" />
-  <rect class="pad" x="795" y="283" width="10" height="6" />
-  <ellipse class="bump" cx="618" cy="299" rx="7" ry="10" />
-  <ellipse class="bump" cx="644" cy="299" rx="7" ry="10" />
-  <ellipse class="bump" cx="670" cy="299" rx="7" ry="10" />
-  <ellipse class="bump" cx="696" cy="299" rx="7" ry="10" />
-  <ellipse class="bump" cx="722" cy="299" rx="7" ry="10" />
-  <ellipse class="bump" cx="748" cy="299" rx="7" ry="10" />
-  <ellipse class="bump" cx="774" cy="299" rx="7" ry="10" />
-  <ellipse class="bump" cx="800" cy="299" rx="7" ry="10" />
+    <use href="#bump-section" x="139" /><use href="#bump-section" x="168" /><use href="#bump-section" x="197" />
+    <use href="#bump-section" x="226" /><use href="#bump-section" x="255" /><use href="#bump-section" x="284" />
+    <use href="#bump-section" x="313" />
+    <path class="lead" d="M 108 218 H 59 V 178 M 322 234 H 375 V 209" />
+    <text class="t" x="20" y="167">Active</text>
+    <text class="t" x="20" y="188">face</text>
+    <text class="t" x="370" y="182">Solder</text>
+    <text class="t" x="370" y="203">bump</text>
+    <text class="t" x="226" y="269" text-anchor="middle">Package substrate</text>
 
-  <text class="lb" x="710" y="212" text-anchor="middle">die (face down)</text>
-  <text class="lb" x="890" y="352" text-anchor="end">substrate</text>
-  <text class="lb" x="560" y="290">bump</text>
-  <path class="lead" d="M 592,294 L 606,299" />
-
+    <path class="rule" d="M 18 301 H 434" />
+    <text class="note" x="226" y="328" text-anchor="middle">Area-array bumps</text>
+    <use href="#plan-die" />
+    <use href="#array-row" y="365" /><use href="#array-row" y="398" />
+    <use href="#array-row" y="430" /><use href="#array-row" y="463" />
+  </g>
 </svg>

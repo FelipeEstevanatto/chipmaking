@@ -110,7 +110,7 @@ Uma terceira reação fecha o ciclo do forno <Cite id="pv-mfg-polysilicon" />:
 2SiO₂ + SiC → 3SiO (g) + CO (g)
 ```
 
-O monóxido de silício (SiO) e o CO sobem pelas zonas frias da carga e recombinam-se, regenerando SiO₂ e carbono que voltam a alimentar o topo do forno. Por isso o forno é praticamente autossuficiente em reagentes: ele é um grande consumidor de energia elétrica, mas desperdiça pouca matéria-prima <Cite id="pv-mfg-polysilicon" />.
+O SiO e o CO sobem da cratera pela carga. Esse fluxo devolve parte do silício à carga <Cite id="pv-mfg-polysilicon" />. Parte do SiO reage com o carbono e forma SiC. Outra parte pode condensar em regiões mais frias ou escapar pelo topo da carga <Cite id="ringdalen-furnace-gas-2022" />.
 
 A animação abaixo percorre essas reações no nível dos átomos: o carbono tirando o oxigênio do quartzo, o silício se soltando, e o gás que sobe e volta a virar carga.
 
@@ -122,17 +122,17 @@ O desenho é um esquema das trocas de ligação. A equação de cada etapa está
 
 ### O forno de arco submerso
 
-<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Corte de um forno de arco submerso: três eletrodos pré-cozidos atravessam a carga, cada um com sua cratera de parede de carbeto e o teto de crosta, gás subindo pela carga até o capuz, o banho de silício líquido no fundo com o furo de vazamento, e o gás seguindo para o filtro de manga e a recuperação de calor">
-Corte de um forno de arco submerso. Os três eletrodos pré-cozidos, de cerca de 1 m de diâmetro, atravessam a carga. Em volta da ponta de cada um abre-se uma cratera, com parede de carbeto e um teto de crosta, onde a sílica e o carbeto reagem a cerca de 2000 °C. O SiO e o CO que sobem são reaproveitados na própria carga, e o silício líquido se acumula no fundo, de onde é vazado. Desenho do autor, a partir de <Cite id="saimm" /> <Cite id="saevarsdottir-2010" /> <Cite id="vangskasen-2013" /> <Cite id="elkem-electrodes" />.
+<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Corte de um forno de arco submerso por dois eletrodos, com entrada de carga, duto de exaustão e furo lateral que leva o silício líquido à panela. A planta localiza os três eletrodos. Um painel acompanha o carbeto que se forma na carga, o silício que se forma na cratera, o gás que sobe e as saídas de metal, fume de sílica e calor. O detalhe B distingue o gás dos caminhos da corrente.">
+A planta indica por onde passa o corte A-A e localiza o terceiro eletrodo. O painel de reações acompanha o SiC que desce com a carga e o SiO que sobe da cratera. Parte do SiO volta a alimentar as reações. A parcela que escapa pode oxidar e formar fume de sílica <Cite id="ringdalen-furnace-gas-2022" />. O detalhe B amplia a ponta do eletrodo e o teto de condensado. As setas verde-azuladas acompanham o gás. As linhas roxas mostram os caminhos locais da corrente alternada pelo arco e pela carga sólida. Esquema fora de escala. Desenho do autor, a partir de <Cite id="saimm" /> <Cite id="saevarsdottir-2010" /> <Cite id="vangskasen-2013" /> <Cite id="elkem-electrodes" />.
 </DiagramFigure>
 
 O forno é um invólucro com cerca de 10 m de diâmetro, atravessado por três eletrodos de carbono pré-cozido de cerca de 1 m de diâmetro, mergulhados na carga. Eles conduzem corrente trifásica e levam o material a aproximadamente 2000 °C <Cite id="saimm" /> <Cite id="elkem-electrodes" />.
 
-Mantém-se uma camada de material sólido (a zona de reação externa) sobre o banho fundido (a zona de reação interna) para aumentar o rendimento de silício. É nessa interface que o SiO gerado consegue voltar a reagir antes de sair com o gás <Cite id="saimm" />.
+A carga sólida ocupa a zona externa. O silício líquido se acumula no fundo do forno, de onde é vazado <Cite id="saimm" />.
 
-Na prática, o interior do forno não tem camadas horizontais: cada eletrodo abre uma cratera na carga, e o teto dessa cavidade é uma crosta de condensado, que gruda nos grãos e sustenta o material de cima <Cite id="vangskasen-2013" />. O gás que sobe da cratera encontra o carbono da carga e volta a virar carbeto; o que escapa dessa reação condensa na carga mais fria. É essa reciclagem interna que sustenta um rendimento de silício em torno de 85% num forno bem operado <Cite id="vangskasen-2013" />. Quem entrega a energia é o arco na ponta do eletrodo, menos de 20 cm de comprimento, com correntes da ordem de 100 kA por fase <Cite id="saevarsdottir-2010" />. Os eletrodos são **pré-cozidos**, e não do tipo auto-cozido (*Søderberg*), justamente para não trazer ao silício a contaminação que o invólucro metálico destes últimos carrega <Cite id="elkem-electrodes" />.
+Na prática, o interior do forno não tem camadas horizontais: cada eletrodo abre uma cratera na carga, e o teto dessa cavidade é uma crosta de condensado, que gruda nos grãos e sustenta o material de cima <Cite id="vangskasen-2013" />. Parte do SiO que sobe da cratera reage com o carbono da carga e forma carbeto. Parte condensa na carga mais fria. É essa reciclagem interna que sustenta um rendimento de silício em torno de 85% num forno bem operado <Cite id="vangskasen-2013" />. O arco na ponta do eletrodo tem menos de 20 cm de comprimento, e parte da corrente passa diretamente do eletrodo para a carga e a aquece por efeito Joule <Cite id="saevarsdottir-2010" />. Os eletrodos são **pré-cozidos**, e não do tipo auto-cozido (*Søderberg*), justamente para não trazer ao silício a contaminação que o invólucro metálico destes últimos carrega <Cite id="elkem-electrodes" />.
 
-O silício é então vazado por um furo no fundo do forno e refinado por tratamento com escória ou purga de gás, que removem inclusões e ajustam a composição ao valor especificado. Depois o metal é deixado solidificar em molde e é britado no tamanho pedido <Cite id="saimm" />.
+O silício é então vazado por um furo lateral junto ao fundo do forno e refinado por tratamento com escória ou purga de gás, que removem inclusões e ajustam a composição ao valor especificado. Depois o metal é deixado solidificar em molde e é britado no tamanho pedido <Cite id="saimm" />.
 
 <YouTubeEmbed id="2LKOG6wrEY8" title="Ferrosilicon Submerged Arc Furnace Smelting Operation, Tapping and Casting (SR Furnace)" />
 
@@ -144,11 +144,11 @@ O MG-Si resultante tem especificação típica de 98,5% a 99,5% de Si, com carbo
 
 Nem tudo que entra no forno sai como silício. Cada tonelada de silício metálico produz de 0,2 a 0,4 tonelada de fume de sílica condensada, uma poeira ultrafina arrastada pelo gás e recolhida na casa de filtros <Cite id="saimm" />. Longe de ser rejeito, o fume de sílica encontrou aplicações industriais amplas <Cite id="saimm" />.
 
-<DiagramFigure src="/assets/silicon-furnace-balance.svg" alt="Balanço de massa e energia por tonelada de silício: entram quartzo, carbono e eletricidade, de 11 a 13 MWh; saem uma tonelada de silício metálico, de 0,2 a 0,4 tonelada de fume de sílica e gás de exaustão com energia da mesma ordem da eletricidade injetada">
-O balanço de uma tonelada de silício pelos números do capítulo: o fume de sílica e o gás de exaustão são subprodutos, não rejeitos <Cite id="saimm" />.
+<DiagramFigure src="/assets/silicon-furnace-balance.svg" alt="Para produzir uma tonelada de silício metálico, entram quartzo, redutores de carbono e 11 a 13 MWh de eletricidade. O silício sai pelo furo de vazamento. O gás leva de 0,2 a 0,4 tonelada de fume de sílica aos filtros e pode fornecer calor onde há sistema de recuperação.">
+Fluxos selecionados por tonelada de silício metálico. Os filtros recolhem o fume que sai com o gás, e a linha tracejada indica o aproveitamento de calor onde há sistema de recuperação <Cite id="saimm" />. As setas indicam direção, sem escala de quantidade.
 </DiagramFigure>
 
-O gás de exaustão é o outro subproduto relevante. Seu conteúdo energético é da mesma ordem de grandeza da energia elétrica injetada no forno <Cite id="saimm" />. As plantas costumam recuperá-lo como água quente ou vapor saturado para aquecimento, ou como vapor superaquecido para eletricidade <Cite id="saimm" />.
+O gás de exaustão é o outro subproduto relevante. Seu conteúdo energético é da mesma ordem de grandeza da energia elétrica injetada no forno <Cite id="saimm" />. Onde há recuperação, o calor pode fornecer água quente ou vapor saturado para aquecimento, ou vapor superaquecido para gerar eletricidade <Cite id="saimm" />.
 
 O consumo elétrico do forno fica entre 11 e 13 MWh por tonelada de silício metálico, e cai sensivelmente quando o produto final é uma liga com mais ferro <Cite id="saimm" />. A conta de energia decide onde o MG-Si é produzido. É ela que pesa mais do que a disponibilidade de quartzo: importam a eletricidade barata, os redutores abundantes e os bons depósitos <Cite id="saimm" />.
 
@@ -164,7 +164,7 @@ Esse conjunto de fatores decide onde uma planta se instala. O minério sozinho n
 A planta da Elkem em Salten, em Straumen, no norte da Noruega, produz ferrossilício desde 1967. Frankemann, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Salten_at_Straumen.jpg" target="_blank" rel="noopener noreferrer">Elkem Salten at Straumen</a> (CC BY-SA 4.0), Wikimedia Commons.
 </DiagramFigure>
 
-<SourceNote :ids="['pv-education', 'pv-mfg-polysilicon', 'sciencedirect-hpq', 'sibelco-hpq', 'quartzcorp-hpq', 'sibelco-spruce-pine-video', 'ntnu-silicon-video', 'abc-silicon-smelter-video', 'elkem', 'elkem-electrodes', 'saevarsdottir-2010', 'vangskasen-2013', 'csiro', 'saimm', 'usgs-mcs-2026']" />
+<SourceNote :ids="['pv-education', 'pv-mfg-polysilicon', 'sciencedirect-hpq', 'sibelco-hpq', 'quartzcorp-hpq', 'sibelco-spruce-pine-video', 'ntnu-silicon-video', 'abc-silicon-smelter-video', 'elkem', 'elkem-electrodes', 'saevarsdottir-2010', 'vangskasen-2013', 'ringdalen-furnace-gas-2022', 'csiro', 'saimm', 'usgs-mcs-2026']" />
 
 <SeeAlso :links="[
   { text: 'Introdução', href: '/introducao', note: 'produção mundial de silício metálico', cite: 'usgs-mcs-2026' },

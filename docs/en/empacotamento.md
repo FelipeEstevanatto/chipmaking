@@ -80,8 +80,8 @@ With testing done, the wafer has to be cut. It looks like the most trivial step 
 
 The most common method is the diamond blade, and the geometry matters. The width of the cut, the kerf, is not the blade thickness: it is the thickness plus chipping. In silicon, chipping adds about 20 µm on each side; in glass, about 10 µm <Cite id="ku-dicing-sop" />. The blade itself is tens of micrometres wide: a standard nickel-bonded blade measures 40 µm, and resin-bonded blades for glass reach 100 µm <Cite id="ku-dicing-sop" />.
 
-<DiagramFigure src="/assets/dicing-kerf.svg" alt="Cross-section of a diamond blade cutting between two dies on dicing tape, with chipped edges on both sides of the cut; the blade is 40 micrometres wide and the chipping about 20 micrometres on each side">
-The kerf is the blade plus the chipping on each side: a 40 µm blade leaves a cut about 80 µm wide in silicon. Author's diagram, from the dimensions in the text <Cite id="ku-dicing-sop" />.
+<DiagramFigure src="/assets/dicing-kerf.svg" alt="At left, a diamond blade passes between dies on tape. At right, a cross-section shows the 40 micrometre blade and about 20 micrometres of edge chipping on each side.">
+The cross-section shows where chipping widens the kerf. In this example, the 40 µm blade and the chipped edges add up to about 80 µm in silicon. Schematic, not to scale, using the dimensions in the text <Cite id="ku-dicing-sop" />.
 </DiagramFigure>
 
 The parameters follow the material. For silicon the spindle runs at 30,000 rpm with a feed of 5 to 10 mm/s; for glass, slower <Cite id="disco-dad3221" />.
@@ -108,10 +108,10 @@ A classic study showed that mechanical grinding creates weak regions where chip 
 
 There is a temptation to treat *wire bonding* as yesterday's technology. The numbers say otherwise. More than 80% of semiconductor packages are still assembled by wire bonding <Cite id="semieng-wirebond" />, and a 2023 academic review confirms the level, with about one quarter to one third of package failures coming from the wire bond itself <Cite id="pmc-bonding-wire" />.
 
-The principle is what the figure shows: the die sits face up, and extremely fine wires run from the pads on its periphery down to the substrate. Each wire is an electrical connection, and there are two kinds of tip: the ball bond, in which a ball of wire is melted and pressed onto the pad, and the wedge bond, in which the wire is crushed sideways. The latter produces lower loops, which matters at radio frequencies <Cite id="inseto-wire-guide" />.
+The die sits face up, and fine wires connect its edge pads to the substrate. In the process shown, the capillary forms a ball bond on the die pad and flattens the other end against the substrate to form a stitch bond <Cite id="inseto-ball-capillaries" />. Wedge bonding produces lower loops, which matters at radio frequencies <Cite id="inseto-wire-guide" />.
 
-<DiagramFigure src="/assets/wire-bond.svg" alt="Cross-section of a face-up die on a substrate, with a wire leaving a ball bond on a die pad, arching up and landing on the substrate with a wedge bond; a row of pads marks the 40 micrometre pitch and the 15 micrometre copper wire">
-Ball bond on the die, wedge bond on the substrate, and the loop between them, with the leading-edge copper dimensions <Cite id="imaps-cu-wire" />. Author's diagram, not to scale.
+<DiagramFigure src="/assets/wire-bond.svg" alt="Cross-section of a face-up die with a copper wire running from a rounded ball bond on the die to a flattened stitch bond on the substrate. Separate details show pad pitch and wire diameter.">
+The cross-section shows the two bonds and the copper loop. The detail views mark the 40 µm centre-to-centre pad pitch and the 15 µm wire diameter in the fine-pitch example <Cite id="imaps-cu-wire" />. Schematic, not to scale.
 </DiagramFigure>
 
 Wire diameter is the critical dimension. Leading-edge copper wire bonding uses 15 µm wire at 40 µm pitch; gold uses 18 µm at the same pitch <Cite id="imaps-cu-wire" />.
@@ -136,8 +136,8 @@ The limitation of wire bonding is geometric: the pads have to sit on the edge of
 
 Flip-chip solves it by inverting the die. It is mounted face down, and the connection is made by solder bumps or copper pillars distributed across the entire active surface <Cite id="wiley-packaging-ch3" />.
 
-<DiagramFigure src="/assets/wirebond-vs-flipchip.svg" alt="Side-by-side comparison: on the left, the die face up with looping wires leaving the edge; on the right, the die face down with solder bumps distributed across the whole area">
-It is a single choice (face up or face down), and it determines how many connections the package can have.
+<DiagramFigure src="/assets/wirebond-vs-flipchip.svg" alt="Aligned cross-sections show a face-up die with wires from its edges and a face-down die with solder bumps beneath the active face. Views below show the perimeter pads and the bump array.">
+The blue layer marks the active face in both cross-sections. The views below show where the contacts sit in each example, around the wire-bonded die and in an array on the flip-chip die. Schematic, not to scale.
 </DiagramFigure>
 
 The gain is threefold: the electrical path becomes short, inductance falls sharply, and the number of contacts is no longer limited by the perimeter. For that reason, microprocessors, GPUs and accelerators are flip-chip: they need thousands of simultaneous connections <Cite id="wiley-packaging-ch3" />.
@@ -310,7 +310,7 @@ And there is a third, more recent figure that explains why the subject stopped b
 
 A bottleneck that is small in value can be large in consequence. That is what happened to packaging: for decades the cheap step at the end of the line, it is now the step that decides how many AI chips the world can assemble.
 
-<SourceNote label="Sources" :ids="['semiprobe-wafer-test', 'cadence-kgd', 'advantest-ir', 'leachman-yield', 'itrs-2015-test', 'itrs-2013-test', 'teradyne-slt', 'ku-dicing-sop', 'disco-dad3221', 'disco-thin-wafer', 'ectc-2016-dicing', 'mdpi-singulation-hbm', 'hamamatsu-stealth', 'imaps-plasma-dicing', 'pdbg-dicing', 'ieee-die-strength', 'semieng-wirebond', 'semieng-wirebond2', 'pmc-bonding-wire', 'inseto-wire-guide', 'imaps-cu-wire', 'semi-gspmo-2020', 'gold-bulletin-ball-bonds', 'wiley-packaging-ch3', 'totta-flipchip', 'springer-flipchip-history', 'semieng-flipchip-bumps', 'synopsys-cu-pillar', 'fue-packaging-roadmap', 'tsmc-cowos', 'tsmc-2x-cowos', 'semieng-tsv', 'semieng-bump-pitch', 'imec-hybrid-bonding', 'imec-d2w-hb', 'intel-foveros-direct', 'jedec-hbm2', 'jedec-hbm3', 'jedec-hbm4', 'anandtech-hbm1', 'skhynix-hbm2e', 'micron-hbm3e', 'rambus-hbm', 'semianalysis-hbm', 'ectc-cowos-s5', 'amd-chiplet-economics', 'ucie-formation', 'ucie-3', 'anysilicon-wafer-sort', 'mil-std-883', 'semieng-burnin', 'ieee-burnin', 'semieng-binning', 'bit-tech-binning', 'gamersnexus-binning', 'siliconlottery-stats', 'tomshardware-8086k', 'macworld-binning', 'extremetech-rx460', 'semiaccurate-fermi-clusters', 'semiaccurate-fermi-yields', 'semiaccurate-fermi-silicon', 'semiaccurate-fermi-clocks', 'anandtech-gtx480', 'anandtech-gtx580', 'cset-packaging', 'itrs-assembly', 'yole-advanced-packaging', 'tsmc-q3-2024']" />
+<SourceNote label="Sources" :ids="['semiprobe-wafer-test', 'cadence-kgd', 'advantest-ir', 'leachman-yield', 'itrs-2015-test', 'itrs-2013-test', 'teradyne-slt', 'ku-dicing-sop', 'disco-dad3221', 'disco-thin-wafer', 'ectc-2016-dicing', 'mdpi-singulation-hbm', 'hamamatsu-stealth', 'imaps-plasma-dicing', 'pdbg-dicing', 'ieee-die-strength', 'semieng-wirebond', 'semieng-wirebond2', 'pmc-bonding-wire', 'inseto-wire-guide', 'inseto-ball-capillaries', 'imaps-cu-wire', 'semi-gspmo-2020', 'gold-bulletin-ball-bonds', 'wiley-packaging-ch3', 'totta-flipchip', 'springer-flipchip-history', 'semieng-flipchip-bumps', 'synopsys-cu-pillar', 'fue-packaging-roadmap', 'tsmc-cowos', 'tsmc-2x-cowos', 'semieng-tsv', 'semieng-bump-pitch', 'imec-hybrid-bonding', 'imec-d2w-hb', 'intel-foveros-direct', 'jedec-hbm2', 'jedec-hbm3', 'jedec-hbm4', 'anandtech-hbm1', 'skhynix-hbm2e', 'micron-hbm3e', 'rambus-hbm', 'semianalysis-hbm', 'ectc-cowos-s5', 'amd-chiplet-economics', 'ucie-formation', 'ucie-3', 'anysilicon-wafer-sort', 'mil-std-883', 'semieng-burnin', 'ieee-burnin', 'semieng-binning', 'bit-tech-binning', 'gamersnexus-binning', 'siliconlottery-stats', 'tomshardware-8086k', 'macworld-binning', 'extremetech-rx460', 'semiaccurate-fermi-clusters', 'semiaccurate-fermi-yields', 'semiaccurate-fermi-silicon', 'semiaccurate-fermi-clocks', 'anandtech-gtx480', 'anandtech-gtx580', 'cset-packaging', 'itrs-assembly', 'yole-advanced-packaging', 'tsmc-q3-2024']" />
 
 <SeeAlso title="See also" :links="[
   { text: 'In the fab', href: '/en/na-fab', note: 'where the processed wafer comes from' },

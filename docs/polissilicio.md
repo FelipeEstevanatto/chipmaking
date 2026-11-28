@@ -42,8 +42,8 @@ Esta página percorre a rota química, que domina o mercado e é a única que ch
 
 A etapa anterior a esta página já entrega o material de partida. O quartzo (SiO₂) é reduzido com carbono em um forno elétrico de arco submerso a cerca de 2000 °C <Cite id="csiro" />, numa sequência de reações em que o carbeto de silício (SiC) é um intermediário essencial:
 
-<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Corte de um forno de arco submerso: três eletrodos pré-cozidos atravessam a carga, com o gás subindo até o capuz e o banho de silício líquido no fundo com o furo de vazamento">
-O forno de arco submerso onde se produz o MG-Si, descrito em detalhe no capítulo de mineração. Desenho do autor, a partir de <Cite id="saimm" /> <Cite id="saevarsdottir-2010" />.
+<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Corte por dois eletrodos de um forno de arco submerso e vista em planta dos três. O gás sai pelo duto do capuz e o silício líquido escoa para uma panela. O painel de reações mostra a formação de carbeto na carga e de silício na cratera. O detalhe B amplia a cratera.">
+O forno de arco submerso onde se produz o MG-Si, descrito em detalhe no capítulo de mineração. O painel de reações segue a carga e o gás pelas zonas do forno <Cite id="ringdalen-furnace-gas-2022" />. Desenho do autor, a partir de <Cite id="saimm" /> <Cite id="saevarsdottir-2010" />.
 </DiagramFigure>
 
 ```text
@@ -57,7 +57,7 @@ O detalhe que explica a economia do forno é uma terceira reação, que fecha o 
 2SiO₂ + SiC → 3SiO (g) + CO (g)
 ```
 
-O monóxido de silício gasoso sobe junto com o CO, recombina-se nas zonas frias da carga e regenera SiO₂ e carbono, que voltam a alimentar a primeira reação. Por isso o forno é praticamente autossuficiente em reagentes: consome energia elétrica em grande quantidade, mas desperdiça pouca matéria-prima <Cite id="pv-mfg-polysilicon" />.
+O SiO e o CO sobem da cratera pela carga. Esse fluxo devolve parte do silício à carga <Cite id="pv-mfg-polysilicon" />. Parte do SiO reage com o carbono e forma SiC. Outra parte pode condensar em regiões mais frias ou escapar pelo topo da carga <Cite id="ringdalen-furnace-gas-2022" />.
 
 O produto é o MG-Si, drenado pelo fundo do forno com pureza de 98,5% a 99,5% <Cite id="saimm" />. O passo seguinte, a cloração, é justamente onde a impureza deixa de ser um problema de minério e passa a ser um problema de química. Os detalhes da redução carbotérmica estão em [Mineração e MG-Si](/mineracao-mg-si).
 
@@ -168,7 +168,7 @@ Para cada quilo de polissilício produzido, o estágio de síntese direta gera d
 
 <VideoPressEmbed id="ZlxguS11" title="Animação da rota de produção de polissilício" />
 
-<SourceNote :ids="['pv-mfg-polysilicon', 'bernreuter-production', 'ratedpower', 'csiro', 'saimm']" />
+<SourceNote :ids="['pv-mfg-polysilicon', 'bernreuter-production', 'ratedpower', 'csiro', 'saimm', 'ringdalen-furnace-gas-2022']" />
 
 *Animação e esquema da rota: [PV-Manufacturing.org](https://pv-manufacturing.org/silicon-production/polysilicon-production/). O fluxograma acima foi redesenhado a partir do diagrama dessa página e da descrição das reações* <Cite id="pv-mfg-polysilicon" />.
 

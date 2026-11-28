@@ -1,160 +1,212 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="780" viewBox="0 0 1000 780" role="img">
-  <title>Cross-section of a submerged-arc furnace for silicon: three pre-baked electrodes pierce the charge, each opening a carbide-walled crater roofed by a crust, with gas rising through the charge, the pool of molten silicon at the hearth and the off-gas led to a bag filter and a heat-recovery unit</title>
-  <desc>Cross-section of an industrial silicon furnace. Three pre-baked carbon electrodes, about 1 m across, pass through the roof and the charge. Around each electrode tip a crater opens, its wall lined with silicon carbide and roofed by a crust of condensate, where silica and carbide react at about 2000 &#176;C. SiO and CO rise through the cooler charge, where the SiO is recovered by condensation, and the liquid silicon collects at the hearth and is tapped through a hole in the side into a ladle. The off-gas leaves through the hood to a bag filter that collects silica fume and to a heat-recovery unit. The plan inset shows the electrodes at 120&#176;. Not to scale.</desc>
-  <rect width="1000" height="780" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1169" viewBox="0 0 960 1169" role="img">
+  <title>Silicon submerged-arc furnace: section, electrode plan and crater detail</title>
+  <desc>Section A-A cuts through two prebaked carbon electrodes. Quartz and carbon enter the solid charge, gas passes into the hood and out through its duct, and molten silicon flows from a low side tap to a ladle. The plan locates all three electrodes and the section line. The material-flow panel shows silicon carbide forming in the cooler charge, silicon and SiO forming in the crater, and gas returning to the charge. It also traces metal, silica fume and recoverable heat after the furnace. Detail B enlarges one crater and shows its condensate roof. Gas rises through the charge around the crater. The two alternating-current paths run through the short arc at the electrode tip and through the solid charge touching its side. Schematic, not to scale.</desc>
+  <rect width="960" height="1169" fill="#ffffff" />
+  <defs>
+    <marker id="gas-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#285e61" />
+    </marker>
+    <marker id="feed-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#975a16" />
+    </marker>
+    <marker id="metal-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c05621" />
+    </marker>
+    <pattern id="burden" width="42" height="32" patternUnits="userSpaceOnUse">
+      <rect width="42" height="32" fill="#fefcbf" />
+      <path d="M 3 7 L 9 3 L 16 8 L 13 14 L 5 13 Z M 23 20 L 27 16 L 37 18 L 36 25 L 30 29 L 23 26 Z"
+            fill="#ffffff" stroke="#a0aec0" stroke-width="0.9" />
+      <path d="M 24 3 L 31 4 L 34 9 L 28 12 L 23 9 Z M 7 22 L 13 20 L 17 24 L 15 30 L 7 29 Z"
+            fill="#718096" stroke="#4a5568" stroke-width="0.8" />
+    </pattern>
+    <pattern id="lining" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#dbe3ec" />
+      <path d="M 0 0 V 8" stroke="#8a94a6" stroke-width="2" />
+    </pattern>
+    <g id="electrode">
+      <path class="carbon" d="M -22 0 H 22 V 249 Q 5 260 -22 251 Z" />
+      <path d="M -14 4 V 244" stroke="#718096" stroke-width="1.4" />
+      <path d="M -21 64 H 21 M -21 140 H 21" stroke="#718096" stroke-width="1.6" />
+      <rect x="-29" y="48" width="58" height="17" rx="3" fill="#a0aec0" stroke="#4a5568" stroke-width="1.4" />
+    </g>
+    <g id="crater">
+      <path class="cavity" d="M -57 364 Q -55 331 -31 326 Q -11 309 18 320 Q 45 323 59 365 Z" />
+      <path class="roof" d="M -56 351 Q -49 334 -31 327 Q -11 309 18 321 Q 42 324 52 348" />
+    </g>
+  </defs>
   <style>
-    .t { font: 600 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .eq { font: 600 16px ui-monospace, "SFMono-Regular", Consolas, monospace; fill: #2d3748; }
-    .s { font: 15.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a5568; }
-    .in { font: 600 16px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2d3748; }
-    .lead { fill: none; stroke: #718096; stroke-width: 1.2; stroke-dasharray: 5 4; }
-    .shell { fill: #e2e8f0; stroke: #718096; stroke-width: 2; }
-    .lining { fill: none; stroke: #4a5568; stroke-width: 9; }
-    .charge { fill: #fefcbf; stroke: #b7791f; stroke-width: 1.6; }
-    .crust { fill: none; stroke: #b7791f; stroke-width: 7; stroke-linecap: round; }
-    .crater { fill: url(#craterGlow); stroke: #2d3748; stroke-width: 4; }
-    .metal { fill: #cfd8e3; stroke: #7d8b9c; stroke-width: 2; }
-    .rod { fill: #2d3748; stroke: #1a202c; stroke-width: 1.5; }
-    .clamp { fill: #718096; stroke: #4a5568; stroke-width: 1.5; }
-    .gas { fill: none; stroke: #a0aec0; stroke-width: 2; }
-    .duct { fill: #edf2f7; stroke: #a0aec0; stroke-width: 1.8; }
-    .heat { fill: none; stroke: #dd6b20; stroke-width: 2.4; }
-    .harrow { fill: #f6ad55; stroke: #c05621; stroke-width: 1.6; stroke-linejoin: round; }
-    .pour { fill: none; stroke: #c53030; stroke-width: 4; stroke-linecap: round; }
-    .dim { fill: none; stroke: #718096; stroke-width: 1.2; }
-    .slip { fill: none; stroke: #718096; stroke-width: 2; stroke-linecap: round; }
+    .panel { fill: #f7fafc; stroke: #cbd5e0; stroke-width: 1.2; }
+    .pt { font: 650 21px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .t { font: 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2d3748; }
+    .note { font: 600 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2d3748; }
+    .eq { font: 17px ui-monospace, Consolas, monospace; fill: #1a202c; }
+    .rule { stroke: #cbd5e0; stroke-width: 1; }
+    .lead { fill: none; stroke: #718096; stroke-width: 1.2; stroke-dasharray: 4 3; }
+    .shell { fill: #a0aec0; stroke: #4a5568; stroke-width: 1.8; }
+    .refractory { fill: url(#lining); stroke: #4a5568; stroke-width: 1.4; }
+    .charge { fill: url(#burden); stroke: #b7791f; stroke-width: 1.4; }
+    .carbon { fill: #2d3748; stroke: #1a202c; stroke-width: 1.5; }
+    .cavity { fill: #fed7d7; stroke: #c53030; stroke-width: 1.5; }
+    .roof { fill: none; stroke: #975a16; stroke-width: 5; stroke-linecap: round; }
+    .metal { fill: #f6ad55; stroke: #c05621; stroke-width: 1.5; }
+    .gas { fill: none; stroke: #285e61; stroke-width: 2.7; stroke-linecap: round; marker-end: url(#gas-arrow); }
+    .charge-current { fill: none; stroke: #6b46c1; stroke-width: 3.5; stroke-dasharray: 6 4; }
+    .arc { fill: none; stroke: #6b46c1; stroke-width: 3.8; stroke-linejoin: round; stroke-linecap: round; }
+    .locator { fill: none; stroke: #2d3748; stroke-width: 1.35; stroke-dasharray: 6 4; }
+    .callout { fill: #ffffff; stroke: #2d3748; stroke-width: 1.25; }
   </style>
 
-  <defs>
-    <marker id="fArrow" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto">
-      <path d="M0,0 L7,3.5 L0,7 z" fill="#a0aec0" />
-    </marker>
-    <marker id="dArrow" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto-start-reverse">
-      <path d="M0,0 L7,3.5 L0,7 z" fill="#718096" />
-    </marker>
-    <marker id="pArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
-      <path d="M0,0 L8,4 L0,8 z" fill="#c53030" />
-    </marker>
-    <radialGradient id="craterGlow" cx="50%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#f6ad55" />
-      <stop offset="58%" stop-color="#fed7d7" />
-      <stop offset="100%" stop-color="#e53e3e" />
-    </radialGradient>
-  </defs>
+  <g transform="translate(16 12)">
+    <rect class="panel" width="928" height="474" rx="10" />
+    <text class="pt" x="24" y="34">Furnace section A-A</text>
+    <path class="rule" d="M 20 50 H 908" />
 
-  <!-- ==================== plan view inset ==================== -->
-  <circle cx="105" cy="140" r="40" fill="#f7fafc" stroke="#a0aec0" stroke-width="1.6" />
-  <circle cx="105" cy="117" r="11" class="rod" />
-  <circle cx="85" cy="152" r="11" class="rod" />
-  <circle cx="125" cy="152" r="11" class="rod" />
-  <text class="s" x="105" y="200" text-anchor="middle">Plan: electrodes at 120&#176;</text>
+    <path class="shell" d="M 172 198 H 744 V 389 Q 744 424 706 424 H 210 Q 172 424 172 389 Z" />
+    <path class="refractory" d="M 180 203 H 736 V 387 Q 736 415 704 415 H 212 Q 180 415 180 387 Z" />
+    <!-- The duct opens directly into the hood headspace. -->
+    <path d="M 28 162 H 199 L 214 146 H 684 L 716 190 V 380 Q 716 396 695 396 H 221
+             Q 200 396 200 380 V 190 L 202 186 H 28"
+          fill="#edf2f7" stroke="#4a5568" stroke-width="1.7" stroke-linejoin="round" />
+    <path d="M 30 168 H 202 L 217 152 H 681 L 709 191" fill="none" stroke="#cbd5e0" stroke-width="1.5" />
+    <text class="t" x="27" y="148">Off-gas duct</text>
+    <text class="t" x="546" y="181" text-anchor="middle">Gas hood</text>
 
-  <!-- ==================== key: the zones and their reactions ==================== -->
-  <text class="t" x="20" y="300">Inside the furnace</text>
+    <path class="charge" d="M 200 260 Q 235 251 260 234 Q 284 220 313 233
+                            Q 356 260 394 255 Q 455 236 502 256 Q 550 264 602 234
+                            Q 625 221 655 233 Q 680 246 716 257 V 370 H 200 Z" />
+    <use href="#crater" x="286" />
+    <use href="#crater" x="629" />
+    <path class="metal" d="M 200 366 H 716 V 380 Q 716 396 695 396 H 221 Q 200 396 200 380 Z" />
 
-  <rect x="20" y="316" width="20" height="20" fill="#fefcbf" stroke="#b7791f" stroke-width="1.4" />
-  <text class="in" x="52" y="332">Outer reaction zone</text>
-  <text class="s" x="52" y="356">~1600 &#176;C</text>
-  <text class="eq" x="52" y="380">SiO&#8322; + 3C &#8594; SiC + 2CO</text>
+    <!-- Feed enters the charge through the hood, clear of the gas outlet. -->
+    <path d="M 434 93 H 482 V 112 L 474 125 V 231 H 442 V 125 L 434 112 Z"
+          fill="#dbe3ec" stroke="#4a5568" stroke-width="1.5" stroke-linejoin="round" />
+    <path d="M 449 103 H 467 V 228 H 449 Z" fill="url(#burden)" />
+    <path d="M 458 105 V 241" stroke="#975a16" stroke-width="2.4" fill="none" marker-end="url(#feed-arrow)" />
+    <text class="t" x="458" y="82" text-anchor="middle">Quartz (SiO&#8322;) + carbon</text>
 
-  <rect x="20" y="404" width="20" height="20" fill="#fed7d7" stroke="#c53030" stroke-width="1.4" />
-  <text class="in" x="52" y="420">Inner reaction zone (crater)</text>
-  <text class="s" x="52" y="444">~2000 &#176;C</text>
-  <text class="eq" x="52" y="468">SiO&#8322; + 2SiC &#8594; 3Si + 2CO</text>
+    <use href="#electrode" transform="translate(286 90)" />
+    <use href="#electrode" transform="translate(629 90)" />
+    <path class="arc" d="M 286 343 L 282 350 L 290 352 L 286 366 M 629 343 L 625 351 L 633 353 L 629 366" />
 
-  <rect x="20" y="492" width="20" height="20" fill="#a0aec0" stroke="#718096" stroke-width="1.4" />
-  <text class="in" x="52" y="508">SiO gas, recovered in the charge</text>
-  <text class="s" x="52" y="532">above 1500 &#176;C, and by condensation</text>
-  <text class="eq" x="52" y="556">2SiO&#8322; + SiC &#8594; 3SiO + CO</text>
+    <path class="lead" d="M 651 103 H 676" />
+    <text class="t" x="723" y="83" text-anchor="end">Prebaked electrodes</text>
+    <text class="t" x="683" y="110"><tspan font-weight="700">~1</tspan> m</text>
+    <path class="gas" d="M 250 349 C 230 324 228 300 235 277 C 244 248 239 219 226 194 Q 216 174 192 174 H 32" />
+    <path class="gas" d="M 586 348 C 547 307 573 282 552 254 Q 535 234 539 202" />
+    <path d="M 362 262 V 337" fill="none" stroke="#975a16" stroke-width="2.4" marker-end="url(#feed-arrow)" />
+    <rect x="369" y="269" width="179" height="54" rx="4" fill="#fefcbf" />
+    <text class="t" x="458" y="291" text-anchor="middle">Outer reaction zone</text>
+    <text class="note" x="458" y="313" text-anchor="middle">Solid charge</text>
+    <text class="note" x="458" y="386" text-anchor="middle">Molten silicon</text>
+    <text class="note" x="228" y="452">Carbon reductants</text>
+    <text class="t" x="394" y="452">Coke, coal, charcoal, wood chips</text>
+    <path class="lead" d="M 167 389 H 184" />
+    <text class="t" x="28" y="394">Refractory lining</text>
 
-  <!-- ==================== off-gas hood, duct, filter and heat recovery ==================== -->
-  <path class="duct" d="M680,247 L797,247 L797,306 L783,306 L783,261 L680,261 Z" />
-  <rect class="duct" x="790" y="300" width="160" height="96" rx="4" />
-  <path class="gas" d="M810,314 L810,382 M830,314 L830,382 M850,314 L850,382 M870,314 L870,382 M890,314 L890,382 M910,314 L910,382 M930,314 L930,382" />
-  <text class="in" x="870" y="420" text-anchor="middle">Bag filter</text>
-  <text class="s" x="870" y="442" text-anchor="middle">silica fume</text>
-  <rect class="duct" x="863" y="140" width="14" height="160" />
-  <path class="gas" d="M870,140 L870,110" marker-end="url(#fArrow)" />
-  <text class="s" x="884" y="130">clean gas</text>
-  <rect class="duct" x="790" y="490" width="160" height="56" rx="4" />
-  <path class="heat" d="M804,536 L804,500 L826,536 L826,500 L848,536 L848,500 L870,536 L870,500 L892,536 L892,500 L914,536 L914,500 L936,536 L936,500" />
-  <text class="in" x="870" y="566" text-anchor="middle">Heat recovery</text>
-  <text class="s" x="870" y="588" text-anchor="middle">hot water, steam</text>
-  <path class="harrow" d="M760,250 L760,525 L780,525 L780,532 L800,518 L780,504 L780,511 L774,511 L774,250 Z" />
+    <!-- Side tap, with the spout below the liquid level. -->
+    <path d="M 716 374 H 736 L 796 398 L 790 408 L 731 385 H 716 Z"
+          fill="#4a5568" stroke="#2d3748" stroke-width="1.4" />
+    <path class="shell" d="M 782 419 H 861 L 851 448 Q 849 453 841 453 H 802 Q 794 453 792 448 Z" />
+    <path class="metal" d="M 790 431 H 853 L 847 446 H 797 Z" />
+    <path d="M 711 377 H 734 L 789 399 Q 804 405 809 424"
+          fill="none" stroke="#c05621" stroke-width="3.5" stroke-linecap="round" marker-end="url(#metal-arrow)" />
+    <path class="lead" d="M 737 378 L 792 353 H 893" />
+    <text class="t" x="893" y="347" text-anchor="end">Tap hole</text>
+    <text class="t" x="874" y="444">Ladle</text>
 
-  <!-- ==================== the vessel ==================== -->
-  <path class="shell" d="M340,306 L340,600 Q340,650 400,650 L660,650 Q720,650 720,600 L720,306 Z" />
-  <path class="lining" d="M360,318 L360,588 Q360,626 410,626 L650,626 Q700,626 700,588 L700,318" />
-  <path class="duct" d="M352,306 L708,306 L686,254 L374,254 Z" />
+    <rect class="locator" x="555" y="313" width="149" height="59" rx="8" />
+    <circle class="callout" cx="704" cy="313" r="12" />
+    <text class="note" x="704" y="319" text-anchor="middle">B</text>
 
-  <!-- the metal pool at the hearth -->
-  <path class="metal" d="M366,570 L694,570 L694,600 Q694,626 660,626 L400,626 Q366,626 366,600 Z" />
+    <!-- The cut line passes through two of the three electrode centres. -->
+    <rect x="757" y="69" width="148" height="175" rx="8" fill="#ffffff" stroke="#cbd5e0" />
+    <text class="note" x="831" y="95" text-anchor="middle">Electrode plan</text>
+    <circle cx="831" cy="162" r="54" fill="#e2e8f0" stroke="#4a5568" stroke-width="1.4" />
+    <path d="M 831 125 L 799 180.5 H 863 Z" fill="none" stroke="#a0aec0" stroke-width="1.2" />
+    <circle class="carbon" cx="831" cy="125" r="8" />
+    <circle class="carbon" cx="799" cy="180.5" r="8" />
+    <circle class="carbon" cx="863" cy="180.5" r="8" />
+    <path class="lead" d="M 788 180.5 H 874" />
+    <text class="note" x="776" y="186.5" text-anchor="middle">A</text>
+    <text class="note" x="886" y="186.5" text-anchor="middle">A</text>
+    <text class="t" x="831" y="231" text-anchor="middle">Shell <tspan font-weight="700">~10</tspan> m dia.</text>
+  </g>
 
-  <!-- the charge, heaped over every electrode, sitting on the melt -->
-  <path class="charge" d="M366,436 C378,412 404,390 420,390 C436,390 459,420 475,420 C491,420 514,390 530,390 C546,390 569,420 585,420 C601,420 624,390 640,390 C656,390 682,412 694,436 L694,570 L366,570 Z" />
+  <g transform="translate(16 502)">
+    <rect class="panel" width="928" height="385" rx="10" />
+    <text class="pt" x="24" y="33">Reactions and material flow</text>
+    <path class="rule" d="M 20 50 H 908" />
 
-  <!-- the craters around the electrode tips -->
-  <ellipse class="crater" cx="420" cy="514" rx="38" ry="46" />
-  <ellipse class="crater" cx="530" cy="514" rx="38" ry="46" />
-  <ellipse class="crater" cx="640" cy="514" rx="38" ry="46" />
-  <ellipse cx="420" cy="510" rx="13" ry="18" fill="#f6ad55" />
-  <ellipse cx="530" cy="510" rx="13" ry="18" fill="#f6ad55" />
-  <ellipse cx="640" cy="510" rx="13" ry="18" fill="#f6ad55" />
-  <ellipse cx="420" cy="552" rx="15" ry="6" fill="#cfd8e3" stroke="#7d8b9c" stroke-width="1.2" />
-  <ellipse cx="530" cy="552" rx="15" ry="6" fill="#cfd8e3" stroke="#7d8b9c" stroke-width="1.2" />
-  <ellipse cx="640" cy="552" rx="15" ry="6" fill="#cfd8e3" stroke="#7d8b9c" stroke-width="1.2" />
+    <rect x="24" y="65" width="424" height="118" rx="7" fill="#fefcbf" stroke="#b7791f" />
+    <text class="pt" x="44" y="94">Outer zone</text>
+    <text class="t" x="428" y="94" text-anchor="end"><tspan font-weight="700">~1600</tspan> &#176;C in upper charge</text>
+    <text class="t" x="44" y="130">SiC formation</text>
+    <text class="eq" x="428" y="130" text-anchor="end">SiO + 2 C &#8594; SiC + CO</text>
+    <text class="t" x="44" y="158">Condensation</text>
+    <text class="eq" x="428" y="158" text-anchor="end">2 SiO &#8594; SiO&#8322; + Si</text>
 
-  <!-- the crust of condensate bridging over each crater -->
-  <path class="crust" d="M380,490 Q420,428 460,490" />
-  <path class="crust" d="M490,490 Q530,428 570,490" />
-  <path class="crust" d="M600,490 Q640,428 680,490" />
+    <rect x="480" y="65" width="424" height="118" rx="7" fill="#fed7d7" stroke="#c53030" />
+    <text class="pt" x="500" y="94">Inner zone (crater)</text>
+    <text class="t" x="884" y="94" text-anchor="end"><tspan font-weight="700">~2000</tspan> &#176;C</text>
+    <text class="t" x="500" y="130">SiO release</text>
+    <text class="eq" x="884" y="130" text-anchor="end">2 SiO&#8322; + SiC &#8594; 3 SiO + CO</text>
+    <text class="t" x="500" y="158">Silicon formation</text>
+    <text class="eq" x="884" y="158" text-anchor="end">SiO + SiC &#8594; 2 Si + CO</text>
 
-  <!-- ==================== feed chutes ==================== -->
-  <path class="duct" d="M214,110 L442,270 L468,258 L238,110 Z" />
-  <path class="duct" d="M846,110 L618,270 L592,258 L822,110 Z" />
-  <text class="in" x="196" y="92" text-anchor="middle">Quartz + carbon</text>
-  <text class="s" x="140" y="238" text-anchor="middle">from the silos</text>
+    <path d="M 235 183 V 214 H 692 V 185" fill="none" stroke="#975a16" stroke-width="2.4" marker-end="url(#feed-arrow)" />
+    <rect x="342" y="198" width="244" height="30" rx="5" fill="#f7fafc" />
+    <text class="t" x="464" y="220" text-anchor="middle">SiC in descending charge</text>
+    <path class="gas" d="M 795 183 V 246 H 132 V 185" />
+    <rect x="354" y="231" width="220" height="29" rx="5" fill="#f7fafc" />
+    <text class="t" x="464" y="251" text-anchor="middle">SiO + CO rise into charge</text>
 
-  <!-- ==================== the electrodes, through the roof and into the craters ==================== -->
-  <rect class="rod" x="403" y="96" width="34" height="404" />
-  <rect class="rod" x="513" y="96" width="34" height="404" />
-  <rect class="rod" x="623" y="96" width="34" height="404" />
-  <rect class="clamp" x="397" y="228" width="46" height="16" rx="3" />
-  <rect class="clamp" x="507" y="228" width="46" height="16" rx="3" />
-  <rect class="clamp" x="617" y="228" width="46" height="16" rx="3" />
-  <path class="slip" d="M390,120 L390,168" marker-end="url(#dArrow)" />
-  <path class="slip" d="M670,120 L670,168" marker-end="url(#dArrow)" />
-  <text class="t" x="530" y="48" text-anchor="middle">carbon electrodes, ~1 m across</text>
-  <text class="s" x="530" y="72" text-anchor="middle">consumed and slipping down as the furnace runs</text>
+    <path class="rule" d="M 20 268 H 908" />
+    <text class="pt" x="24" y="294">From the side tap</text>
+    <text class="pt" x="324" y="294">From the exhaust duct</text>
 
-  <!-- ==================== gas rising through the charge ==================== -->
-  <path class="gas" d="M372,545 L372,290" marker-end="url(#fArrow)" />
-  <path class="gas" d="M468,545 L468,290" marker-end="url(#fArrow)" />
-  <path class="gas" d="M565,545 L565,290" marker-end="url(#fArrow)" />
-  <path class="gas" d="M686,545 L686,290" marker-end="url(#fArrow)" />
-  <text class="in" x="752" y="236" text-anchor="middle">Off-gas (CO + SiO)</text>
+    <rect x="24" y="307" width="274" height="61" rx="6" fill="#fbd9b5" stroke="#c05621" />
+    <text class="note" x="38" y="331">Ladle, refining, casting</text>
+    <text class="t" x="38" y="355">MG-Si: 98.5 to 99.5% Si</text>
+    <rect x="324" y="307" width="278" height="61" rx="6" fill="#edf2f7" stroke="#a0aec0" />
+    <text class="note" x="338" y="331">SiO oxidation and filtration</text>
+    <text class="t" x="338" y="355">Silica fume (SiO&#8322;)</text>
+    <rect x="626" y="307" width="278" height="61" rx="6" fill="#b2f5ea" stroke="#285e61" />
+    <text class="note" x="640" y="331">Heat recovery, where fitted</text>
+    <text class="t" x="640" y="355">Hot water or steam</text>
+  </g>
 
-  <!-- ==================== in-drawing labels ==================== -->
-  <text class="in" x="530" y="600" text-anchor="middle">Molten silicon</text>
-  <text class="in" x="300" y="592" text-anchor="end">Charge</text>
-  <path class="lead" d="M304,590 L392,472" />
-  <text class="s" x="600" y="368" text-anchor="middle">crust</text>
-  <path class="lead" d="M600,378 L610,476" />
-  <text class="s" x="300" y="624" text-anchor="end">shell and lining</text>
-  <path class="lead" d="M304,622 L348,610" />
+  <g transform="translate(16 903)">
+    <rect class="panel" width="928" height="254" rx="10" />
+    <circle class="callout" cx="36" cy="27" r="12" />
+    <text class="note" x="36" y="33" text-anchor="middle">B</text>
+    <text class="pt" x="57" y="34">Electrode tip and crater</text>
+    <path class="rule" d="M 20 50 H 908" />
 
-  <!-- ==================== tapping ==================== -->
-  <rect x="694" y="604" width="20" height="12" fill="#c53030" />
-  <text class="s" x="726" y="600">tap hole</text>
-  <path class="pour" d="M708,616 Q742,632 766,644" marker-end="url(#pArrow)" />
-  <rect class="duct" x="730" y="640" width="104" height="50" />
-  <text class="in" x="782" y="664" text-anchor="middle">Ladle</text>
-  <text class="s" x="782" y="684" text-anchor="middle">molten silicon</text>
-  <text class="s" x="842" y="656">Refining, casting</text>
-  <text class="s" x="842" y="678">98.5 to 99.5 % Si</text>
+    <path class="charge" d="M 130 77 H 534 V 211 H 130 Z" />
+    <path class="cavity" d="M 234 211 Q 236 157 253 144 Q 273 127 302 124
+                            Q 357 107 404 139 Q 430 155 450 211 Z" />
+    <path class="roof" d="M 241 163 Q 252 138 289 127 M 350 122 Q 382 122 405 140" />
+    <path class="metal" d="M 130 211 H 534 V 229 H 130 Z" />
+    <path class="carbon" d="M 289 64 H 349 V 181 Q 322 189 289 181 Z" />
+    <path d="M 297 68 V 177" stroke="#718096" stroke-width="1.5" />
+    <path class="arc" d="M 319 186 L 312 194 L 324 197 L 318 211" />
+    <path class="charge-current" d="M 289 104 C 257 102 226 117 215 145 Q 201 180 215 211" />
+    <path class="gas" d="M 411 192 Q 444 168 449 128 Q 450 105 466 84" />
 
-  <!-- ==================== shell dimension ==================== -->
-  <path class="dim" d="M340,668 L340,684 M720,668 L720,684" />
-  <path class="dim" d="M340,676 L720,676" marker-start="url(#dArrow)" marker-end="url(#dArrow)" />
-  <text class="s" x="530" y="702" text-anchor="middle">Shell about <tspan font-weight="700">10 m</tspan> across</text>
+    <path class="lead" d="M 250 143 L 181 111 H 40" />
+    <rect x="22" y="74" width="173" height="29" rx="4" fill="#f7fafc" />
+    <text class="t" x="28" y="96">Condensate roof</text>
+    <text class="note" x="378" y="202" text-anchor="middle">Inner zone</text>
+
+    <path class="rule" d="M 573 70 V 231" />
+    <path class="gas" d="M 605 90 H 650" />
+    <text class="t" x="666" y="95">SiO + CO into charge</text>
+    <path class="arc" d="M 607 133 H 619 L 625 126 L 631 139 L 637 133 H 650" />
+    <text class="t" x="666" y="139">Current through arc</text>
+    <path class="charge-current" d="M 606 177 H 651" />
+    <text class="t" x="666" y="183">Current through charge</text>
+    <rect class="metal" x="606" y="209" width="44" height="13" rx="2" />
+    <text class="t" x="666" y="222">Liquid silicon</text>
+  </g>
 </svg>

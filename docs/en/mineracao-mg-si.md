@@ -110,7 +110,7 @@ A third reaction closes the furnace's loop <Cite id="pv-mfg-polysilicon" />:
 2SiO₂ + SiC → 3SiO (g) + CO (g)
 ```
 
-The silicon monoxide (SiO) and the CO rise through the cooler zones of the charge and recombine, regenerating SiO₂ and carbon that feed the top of the furnace again. That is why the furnace is practically self-sufficient in reactants: it is a major consumer of electricity, but it wastes very little raw material <Cite id="pv-mfg-polysilicon" />.
+SiO and CO rise from the crater through the charge. This flow returns some silicon to the charge <Cite id="pv-mfg-polysilicon" />. Some of the SiO reacts with carbon to form SiC. Some can condense in cooler regions or escape from the top of the charge <Cite id="ringdalen-furnace-gas-2022" />.
 
 The animation below walks through those reactions at the level of the atoms: carbon taking the oxygen out of the quartz, the silicon coming loose, and the gas that rises and turns back into charge.
 
@@ -122,17 +122,17 @@ The drawing is a sketch of the bond changes. The equation of each step is printe
 
 ### The submerged-arc furnace
 
-<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Cross-section of a submerged-arc furnace: three pre-baked electrodes pierce the charge, each with its crater lined by a carbide wall and roofed by a crust, gas rising through the charge to the hood, the pool of liquid silicon at the bottom with the tap hole, and the off-gas going on to the bag filter and heat recovery">
-Cross-section of a submerged-arc furnace. The three pre-baked electrodes, about 1 m across, pierce the charge. Around each tip a crater opens, with a carbide wall and a crust as its roof, where the silica and the carbide react at about 2000 °C. The SiO and the CO that rise are recovered inside the charge itself, and the liquid silicon collects at the bottom, where it is tapped. Author's drawing, from <Cite id="saimm" /> <Cite id="saevarsdottir-2010" /> <Cite id="vangskasen-2013" /> <Cite id="elkem-electrodes" />.
+<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Submerged-arc furnace section through two electrodes, showing the feed inlet, off-gas duct and low side tap into a ladle. The plan locates all three electrodes. A panel traces carbide formation in the charge, silicon formation in the crater, rising gas, and the outputs of metal, silica fume and heat. Detail B distinguishes gas flow from the current paths.">
+The plan marks section A-A and locates the third electrode. The reaction panel follows SiC down with the charge and SiO up from the crater. Some SiO feeds reactions in the charge. The portion that escapes can oxidise and form silica fume <Cite id="ringdalen-furnace-gas-2022" />. Detail B enlarges the electrode tip and condensate roof. Teal arrows follow the gas. Purple lines trace the local alternating-current paths through the arc and the solid charge. Schematic, not to scale. Author's drawing, from <Cite id="saimm" /> <Cite id="saevarsdottir-2010" /> <Cite id="vangskasen-2013" /> <Cite id="elkem-electrodes" />.
 </DiagramFigure>
 
 The furnace is a shell roughly 10 m in diameter, pierced by three pre-baked carbon electrodes about 1 m across, submerged in the charge. They carry a three-phase current and take the material to about 2000 °C <Cite id="saimm" /> <Cite id="elkem-electrodes" />.
 
-A layer of solid material (the outer reaction zone) is kept on top of the molten bath (the inner reaction zone) to raise the silicon yield. That interface is where the SiO that forms can react again before it leaves with the gas <Cite id="saimm" />.
+Solid charge occupies the outer zone. Liquid silicon collects at the bottom of the furnace, where it is tapped <Cite id="saimm" />.
 
-In practice the inside of the furnace has no horizontal layers: each electrode opens a crater in the charge, and the roof of that cavity is a crust of condensate, gluing the grains together and holding up the material above it <Cite id="vangskasen-2013" />. The gas rising from the crater meets the carbon in the charge and turns back into carbide; whatever escapes that reaction condenses in the cooler charge. That internal recycling is what sustains a silicon yield of around 85% in a well-run furnace <Cite id="vangskasen-2013" />. The energy itself comes from the arc at the electrode tip, less than 20 cm long, with currents of the order of 100 kA per phase <Cite id="saevarsdottir-2010" />. The electrodes are **pre-baked** rather than self-baking (*Søderberg*), precisely to avoid the contamination that the latter's metal casing carries into the silicon <Cite id="elkem-electrodes" />.
+In practice the inside of the furnace has no horizontal layers: each electrode opens a crater in the charge, and the roof of that cavity is a crust of condensate, gluing the grains together and holding up the material above it <Cite id="vangskasen-2013" />. Some of the SiO rising from the crater reacts with carbon in the charge to form carbide. Some condenses in the cooler charge. That internal recycling is what sustains a silicon yield of around 85% in a well-run furnace <Cite id="vangskasen-2013" />. The arc at the electrode tip is less than 20 cm long, and some current passes directly from the electrode into the charge, where it produces resistive heating <Cite id="saevarsdottir-2010" />. The electrodes are **pre-baked** rather than self-baking (*Søderberg*), precisely to avoid the contamination that the latter's metal casing carries into the silicon <Cite id="elkem-electrodes" />.
 
-The silicon is then tapped through a hole at the bottom of the furnace and refined by slag treatment or gas purging, which remove inclusions and adjust the composition to the specified value. The metal is left to solidify in a mould and is then crushed to size <Cite id="saimm" />.
+The silicon is then tapped through a hole low on the side of the furnace and refined by slag treatment or gas purging, which remove inclusions and adjust the composition to the specified value. The metal is left to solidify in a mould and is then crushed to size <Cite id="saimm" />.
 
 <YouTubeEmbed id="2LKOG6wrEY8" title="Ferrosilicon Submerged Arc Furnace Smelting Operation, Tapping and Casting (SR Furnace)" />
 
@@ -144,11 +144,11 @@ The resulting MG-Si has a typical specification of 98.5% to 99.5% Si, with carbo
 
 Not everything that enters the furnace leaves as silicon. Each tonne of silicon metal produces 0.2 to 0.4 tonnes of condensed silica fume, an ultrafine dust carried by the gas and collected at the filter plant <Cite id="saimm" />. Far from being waste, silica fume has found a wide array of industrial applications <Cite id="saimm" />.
 
-<DiagramFigure src="/assets/silicon-furnace-balance.svg" alt="Mass and energy balance per tonne of silicon: in go quartz, carbon and electricity, 11 to 13 MWh; out come one tonne of silicon metal, 0.2 to 0.4 tonnes of silica fume and an off-gas whose energy is of the same order as the electricity fed in">
-The balance for one tonne of silicon, from the figures in this chapter: silica fume and off-gas are by-products, not waste <Cite id="saimm" />.
+<DiagramFigure src="/assets/silicon-furnace-balance.svg" alt="Per tonne of silicon metal, the furnace takes quartz, carbon reductants and 11 to 13 MWh of electricity. Metal leaves through the tap. The exhaust carries 0.2 to 0.4 tonnes of silica fume to the filter plant and can supply heat where a recovery system is fitted.">
+Selected flows per tonne of silicon metal. Filters capture the fume carried by the exhaust, and the dashed line shows heat recovery where a system is fitted <Cite id="saimm" />. Arrow widths are schematic.
 </DiagramFigure>
 
-The off-gas is the other relevant by-product. Its energy content is of the same order of magnitude as the electrical energy fed into the furnace <Cite id="saimm" />. Plants usually recover it as hot water or saturated steam for heating, or as superheated steam for electricity <Cite id="saimm" />.
+The off-gas is the other relevant by-product. Its energy content is of the same order of magnitude as the electrical energy fed into the furnace <Cite id="saimm" />. Where heat recovery is fitted, it can supply hot water or saturated steam for heating, or superheated steam for generating electricity <Cite id="saimm" />.
 
 The furnace's own electricity consumption runs at 11 to 13 MWh per tonne of silicon metal, and falls markedly when the end product is an alloy with more iron in it <Cite id="saimm" />. The energy bill decides where MG-Si is produced. It weighs more than the availability of quartz: what matters is cheap electricity, abundant reductants and good quartz deposits <Cite id="saimm" />.
 
@@ -164,7 +164,7 @@ That set of factors decides where a plant is built. The ore alone is not enough 
 Elkem's plant at Salten, in Straumen, northern Norway, has been making ferrosilicon since 1967. Frankemann, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Salten_at_Straumen.jpg" target="_blank" rel="noopener noreferrer">Elkem Salten at Straumen</a> (CC BY-SA 4.0), Wikimedia Commons.
 </DiagramFigure>
 
-<SourceNote label="Sources" :ids="['pv-education', 'pv-mfg-polysilicon', 'sciencedirect-hpq', 'sibelco-hpq', 'quartzcorp-hpq', 'sibelco-spruce-pine-video', 'ntnu-silicon-video', 'abc-silicon-smelter-video', 'elkem', 'elkem-electrodes', 'saevarsdottir-2010', 'vangskasen-2013', 'csiro', 'saimm', 'usgs-mcs-2026']" />
+<SourceNote label="Sources" :ids="['pv-education', 'pv-mfg-polysilicon', 'sciencedirect-hpq', 'sibelco-hpq', 'quartzcorp-hpq', 'sibelco-spruce-pine-video', 'ntnu-silicon-video', 'abc-silicon-smelter-video', 'elkem', 'elkem-electrodes', 'saevarsdottir-2010', 'vangskasen-2013', 'ringdalen-furnace-gas-2022', 'csiro', 'saimm', 'usgs-mcs-2026']" />
 
 <SeeAlso title="See also" :links="[
   { text: 'Introduction', href: '/en/introducao', note: 'world metallurgical silicon production', cite: 'usgs-mcs-2026' },
