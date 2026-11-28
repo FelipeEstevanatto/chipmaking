@@ -108,9 +108,15 @@ Those goals differ by market. AEC-Q100 demonstrates the method with an automotiv
 
 ### Accelerated testing
 
-Nobody can wait ten years. The way to measure a long life is to accelerate the mechanism and extrapolate back with a model. For thermally activated mechanisms the model is **Arrhenius**, with an acceleration factor depending on $\exp[-(E_a/k_B)(1/T_u - 1/T_t)]$, where $u$ and $t$ subscripts are use and test <Cite id="rel-aec-q100" />.
+Nobody can wait ten years. The way to measure a long life is to accelerate the mechanism and extrapolate back with a model. For thermally activated mechanisms the model is **Arrhenius**, with a ratio of test time to use time depending on $\exp[-(E_a/k_B)(1/T_u - 1/T_t)]$, where $u$ and $t$ subscripts are use and test <Cite id="rel-aec-q100" />.
 
 AEC-Q100 fixes the constants for the example: $E_a = 0.7$ eV and $k_B = 8.61733 \times 10^{-5}$ eV/K, arriving at a test duration of 1,393 h for the case shown <Cite id="rel-aec-q100" />. Pushing conditions beyond the reasonable can induce unrealistic failure mechanisms and destroy the extrapolation <Cite id="rel-aec-q100" />. Accelerating means choosing a regime where the *same* mechanism still governs.
+
+The calculator below applies the same expression: choose the activation energy, the use and test temperatures, and the target life, and see how many test hours stand in for that life.
+
+<ClientOnly>
+  <ArrheniusCalculator />
+</ClientOnly>
 
 ## Soft errors
 

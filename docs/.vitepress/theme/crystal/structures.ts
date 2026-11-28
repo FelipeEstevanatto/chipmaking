@@ -2,7 +2,7 @@
  * The five crystals drawn by `CrystalViewer.vue`, and the numbers each one carries.
  *
  * A structure is a cell plus a list of fractional basis sites, exactly as a crystallographic
- * database states it — so the geometry is *derived* from published data rather than hand-placed.
+ * database states it - so the geometry is *derived* from published data rather than hand-placed.
  * `geometry.ts` expands the basis over the symmetry operations, repeats the cell and finds the
  * bonds by distance; nothing here says where an atom sits in the picture.
  *
@@ -33,7 +33,7 @@ export interface Species {
   color: string
   /** Line colour, mixed into the silhouette so a sphere reads as a filled circle with a stroke. */
   ink: string
-  /** Covalent radius in Å — the physical one, used to split a bond and to measure occupancy. */
+  /** Covalent radius in Å - the physical one, used to split a bond and to measure occupancy. */
   covalent: number
 }
 
@@ -261,7 +261,7 @@ export const STRUCTURES: Structure[] = [
     ],
     // α-Si₃N₄, space group P31c, Z = 4: two general silicon sites and four nitrogen sites (two of
     // them special) give the 28 atoms of the cell. The measured occupancies of that specimen
-    // (0.96–0.99) are ignored here — a teaching cell keeps every site filled.
+    // (0.96–0.99) are ignored here - a teaching cell keeps every site filled.
     cell: { a: 7.766, b: 7.766, c: 5.615, alpha: 90, beta: 90, gamma: 120 },
     basis: [
       { at: [0.513, 0.4305, 0.658], species: 'Si' },

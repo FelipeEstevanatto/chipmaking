@@ -3,10 +3,10 @@
  *
  * Two sets, both ordered by date and both sourced:
  *
- *  - `market` — the polysilicon market, on the timeline page. The numbers are the ones the
+ *  - `market` - the polysilicon market, on the timeline page. The numbers are the ones the
  *    `polissilicio` chapter publishes (demand shares from the demand inversion, plant counts and the
  *    Chinese share from the market history, the price extremes from the pork-cycle article);
- *  - `litho` — the photolithography history that closes `historia-fotolitografia`, from the mask in
+ *  - `litho` - the photolithography history that closes `historia-fotolitografia`, from the mask in
  *    contact to EUV in production.
  *
  * Every entry carries the keys of `citations.ts` behind its numbers, so the rail prints the same

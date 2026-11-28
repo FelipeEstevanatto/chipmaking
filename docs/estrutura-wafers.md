@@ -21,10 +21,6 @@ O texto segue essa ordem.
 
 O silício cristalino adota a estrutura cúbica de diamante (*diamond cubic crystal structure*).
 
-<ClientOnly>
-  <CrystalViewer />
-</ClientOnly>
-
 <DiagramFigure src="/pdf-images/p08-2.png" alt="Célula unitária do silício">
 Orientações cristalográficas (&lt;100&gt;, &lt;110&gt;, &lt;001&gt;) e constante de rede a<sub>Si</sub>.
 </DiagramFigure>
@@ -38,6 +34,10 @@ Os índices de Miller descrevem direções e planos cristalográficos. As propri
 <DiagramFigure src="/assets/miller-indices.svg" alt="Índices de Miller em estrutura cúbica">
 Felix Kling (DeepKling), <a href="https://commons.wikimedia.org/wiki/File:Miller_Indices_Felix_Kling.svg" target="_blank" rel="noopener noreferrer">Miller Indices</a> (CC BY 3.0), SVG da Wikimedia Commons.
 </DiagramFigure>
+
+<ClientOnly>
+  <MillerPlaneExplorer />
+</ClientOnly>
 
 Os planos {100} e {111} são os dois que importam no processamento de wafers, e o comportamento do cristal diante de um ataque químico depende de qual deles está exposto. É essa anisotropia que reaparece no ataque alcalino descrito em [Fabricação de wafers](/fabricacao-wafers), onde a escolha do plano rende wafers mais planos.
 
@@ -64,35 +64,34 @@ Um wafer se descreve por quatro eixos, e cada um tem onde ser conferido neste ca
 
 ## Como identificar um wafer pela borda
 
-Uma lâmina redonda não tem "cima". Sem uma referência na borda, nada diz à máquina para onde apontam os eixos do cristal, e é essa referência que permite alinhar máscara e rede cristalina camada após camada. Por isso todo wafer leva um fiducial de orientação: um chanfro plano (*flat*) nos diâmetros menores, ou um entalhe em V (*notch*) a partir de 200 mm <Cite id="semi-m1" />. Ler esse fiducial é a forma mais direta de identificar um wafer que você tem em mãos.
+Uma lâmina redonda não tem "cima". Sem uma referência na borda, nada diz à máquina para onde apontam os eixos do cristal, e é essa referência que permite alinhar máscara e rede cristalina camada após camada. Nos wafers menores, a referência pode ser um chanfro plano (*flat*). Há wafers de 200 mm e 300 mm com um entalhe em V (*notch*) <Cite id="semi-m1" />. Ler esse fiducial é a forma mais direta de identificar um wafer que você tem em mãos.
 
-<DiagramFigure src="/assets/wafer-identification.svg" alt="Quatro wafers com flats mostrando as combinações de tipo e orientação (P 111 sem flat secundário, N 111 a 45 graus, P 100 a 90 graus, N 100 a 180 graus) e, abaixo, um wafer de 300 mm com notch, com o detalhe ampliado do entalhe de 90 graus e 1,00 mm de profundidade">
+<DiagramFigure src="/assets/wafer-identification.svg" alt="Quatro wafers de até 125 mm com flats mostrando as combinações de tipo e orientação (P 111 sem flat secundário, N 111 a 45 graus, P 100 a 90 graus, N 100 a 180 graus) e, abaixo, um wafer de 300 mm com notch, com o detalhe ampliado do entalhe de 90 graus e 1,00 mm de profundidade">
 Como a borda codifica a orientação e, nos wafers menores, também a dopagem. O entalhe está muito ampliado: em escala real são 1,00 mm de profundidade num wafer de 300 mm. Desenho do autor, a partir da SEMI M1 <Cite id="semi-m1" />.
 </DiagramFigure>
 
+<ClientOnly>
+  <WaferEdgeDecoder />
+</ClientOnly>
+
 ### *Flats* (até 150 mm)
 
-Nesses wafers a borda traz dois chanfros de comprimentos diferentes. O primário, mais longo, fica na parte de baixo e é paralelo a um plano {110}: é a referência de orientação. O secundário, mais curto, existe em apenas parte dos wafers, e é a posição angular dele que informa, de uma só vez, a orientação e o tipo de dopagem <Cite id="semi-m1" />.
+Nesses wafers o flat primário pode vir acompanhado de um secundário mais curto. O primário, mais longo, fica na parte de baixo e é paralelo a um plano {110}: é a referência de orientação. O secundário, mais curto, existe em apenas parte dos wafers, e é a posição angular dele que informa, de uma só vez, a orientação e o tipo de dopagem <Cite id="semi-m1" />.
 
-| Ângulo do flat secundário | Tipo | Orientação |
-| --- | --- | --- |
-| ausente | P | &lt;111&gt; |
-| 45° | N | &lt;111&gt; |
-| 90° | P | &lt;100&gt; |
-| 180° | N | &lt;100&gt; |
+<WaferFlatTable />
 
 Existe uma exceção para os wafers de 150 mm do tipo (100) N: o flat secundário fica a 135°; a convenção antiga o punha a 180°. A própria norma registra a mudança com data: ela vale desde 1.º de janeiro de 1990, e wafers fabricados antes disso seguem a convenção antiga <Cite id="semi-m1" />.
 
 ### *Notch*: 200 mm e 300 mm
 
-A partir de 200 mm o chanfro reto é substituído por um único entalhe em V de 90°. A razão é área útil: quanto mais reta a borda, menos pastilhas inteiras cabem dentro do círculo. As dimensões são fixadas pela SEMI M1 <Cite id="semi-m1" />:
+Nas variantes com notch de 200 mm e 300 mm, a borda leva um único entalhe em V de 90°. A razão é área útil: quanto mais reta a borda, menos pastilhas inteiras cabem dentro do círculo. As dimensões são fixadas pela SEMI M1 <Cite id="semi-m1" />:
 
 - profundidade de 1,00 mm (+0,25 / −0,00);
 - ângulo incluído de 90° (+5 / −1);
 - eixo alinhado a &lt;110&gt;, com tolerância de ±1°.
 
 ::: warning
-A partir de 200 mm a borda deixa de dizer se o wafer é **P** ou N. Essa informação passa a vir do certificado do lote ou da marcação a laser no verso (formato SEMI T7, com campo opcional A/N) <Cite id="semi-t7" />.
+Consulte a documentação do lote para saber se um wafer com notch é P ou N. A SEMI T7 especifica o código de identificação no verso dos wafers de 300 mm e 450 mm polidos nas duas faces <Cite id="semi-t7" />.
 :::
 
 Esse é todo o conteúdo informacional do notch: orientação. A norma também define wafers de 200 mm *com* flat, e nesse caso eles vêm explicitamente sem fiducial secundário <Cite id="semi-m1" />.
@@ -103,10 +102,10 @@ Diâmetro e espessura caminham juntos, porque a lâmina precisa continuar rígid
 
 | Diâmetro | Espessura nominal | Fiducial |
 | --- | --- | --- |
-| 100 mm | 525 µm | dois flats |
-| 125 mm | 625 µm | dois flats |
-| 150 mm | 675 µm | dois flats |
-| 200 mm | 725 µm | notch |
+| 100 mm | 525 µm | flat, com secundário opcional |
+| 125 mm | 625 µm | flat, com secundário opcional |
+| 150 mm | 675 µm | flat, com secundário opcional |
+| 200 mm | 725 µm | notch ou flat |
 | 300 mm | 775 µm | notch |
 
 A mesma norma limita a variação de espessura (TTV) a 10 µm e a deformação da lâmina: *bow* e *warp*. Para 200 mm a M1 admite até 65 µm de *bow* e 75 µm de *warp*; para 300 mm o *bow* fica em aberto e o *warp* em 100 µm <Cite id="semi-m1" />. Folhas de especificação de fornecedor costumam trazer números bem mais apertados, porque o limite da norma é o mínimo que um wafer *prime* precisa cumprir; as folhas de fornecedor mostram o que a indústria de fato entrega.
@@ -150,7 +149,7 @@ Há um caso em que a escolha do dopante deixa de ser detalhe de processo e passa
 Tipo P: o boro (B) deixa um buraco. Tipo N: o antimônio (Sb) traz um quinto elétron de valência, livre para se mover. Desenho do autor; a rede real é tridimensional, e o desenho a achata.
 </DiagramFigure>
 
-<SourceNote :ids="['ge-vs-si', 'semi-m1', 'semi-t7', 'nikkei-wafer-share', 'wafer-market', 'eng-450mm', 'intel-450mm', 'asianometry-wafer', 'lid-hallam']" />
+<SourceNote :ids="['ge-vs-si', 'elem-ioffe', 'semi-m1', 'semi-t7', 'nikkei-wafer-share', 'wafer-market', 'eng-450mm', 'intel-450mm', 'asianometry-wafer', 'lid-hallam']" />
 
 <SeeAlso :links="[
   { text: 'Fabricação de wafers', href: '/fabricacao-wafers', note: 'orientação &lt;100&gt; / &lt;111&gt; no CZ' },

@@ -8,8 +8,8 @@
  * Each module of the loop draws the wafer as a **cross-section** and animates the one thing that
  * process does to it, using the numbers the chapter gives:
  *
- *  - oxidation splits the growing oxide around the original silicon surface — about 46 % of the
- *    thickness is silicon consumed below it, about 54 % grows above it — and the thickness follows
+ *  - oxidation splits the growing oxide around the original silicon surface - about 46 % of the
+ *    thickness is silicon consumed below it, about 54 % grows above it - and the thickness follows
  *    Deal–Grove, going linear while the film is thin and parabolic once it thickens;
  *  - deposition pulses an ALD precursor onto a trench and draws the film as a true conformal coat,
  *    clipped to the vacuum side of the surface so wall, floor and top come out the same thickness;
@@ -23,7 +23,7 @@
  *    appear where the pattern is wide or dense;
  *  - metrology bounces polarised light off the stack and resolves the thickness from the reflection.
  *
- * Every stage prints the quantities it is computing — through `readout` — and every drawing carries
+ * Every stage prints the quantities it is computing - through `readout` - and every drawing carries
  * a scale bar, because a 2 nm film and a 300 mm wafer cannot share one ruler.
  */
 
@@ -118,7 +118,7 @@ export const DARK: Palette = {
 const X0 = 120
 const X1 = 780
 const VW = X1 - X0
-/** The nominal top of the silicon — the surface before the loop touched it. */
+/** The nominal top of the silicon - the surface before the loop touched it. */
 const SUF = 330
 /** The bottom of the drawn substrate. */
 const BASE = 496

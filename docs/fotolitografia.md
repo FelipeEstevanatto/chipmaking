@@ -6,7 +6,7 @@ dataAsOf: 2025
 
 # Fotolitografia
 
-A fotolitografia é a etapa que desenha o circuito no wafer. Máquinas da ASML (origem na Philips), com precisão nanométrica, alinham o wafer em equipamentos que projetam luz ultravioleta através de uma máscara (retículo) com o circuito gravado; o fotorresiste reage apenas nos pontos selecionados.
+A fotolitografia é a etapa que desenha o circuito no wafer. Máquinas da ASML (origem na Philips), com precisão nanométrica, alinham o wafer em equipamentos que projetam luz ultravioleta através de uma máscara (retículo) com o circuito gravado; o fotorresiste reage apenas nos pontos selecionados. Este capítulo explica a máquina de hoje; a decisão que levou até ela está em [História da fotolitografia](/historia-fotolitografia).
 
 A mesa de posicionamento do wafer pesa cerca de 15 kg e acelera com força de até 20 G, cerca de três vezes a aceleração de um carro de Fórmula 1. Ela se move com precisão de nanômetros para o multi-padrão: vários retículos em sequência, para linhas menores que as de uma única exposição. Qualquer vibração indesejada pode destruir o padrão.
 
@@ -143,7 +143,7 @@ Chegar a essa potência levou muito mais tempo do que o prometido. Quando o dese
 
 Três obstáculos dominaram esse período <Cite id="asml-euv-podcast" />. O primeiro foi o pré-pulso. O segundo apareceu depois dele: parte da luz voltava refletida para dentro do laser e roubava potência da pulsação seguinte, o que exigiu um "interruptor de luz", um módulo de isolamento óptico. O terceiro foi o estanho sujando o espelho coletor: a explosão jogava detritos em todas as direções, e a refletividade do coletor caía. A solução veio em parte por acaso: a refletividade melhorava depois de cada manutenção, e a causa acabou sendo uma pequena quantidade de oxigênio que limpava o espelho por reação química <Cite id="asml-euv-podcast" />.
 
-<YouTubeEmbed id="EWVJ1Iwa00E" title="Making EUV work: Episode 3 — from lab to fab" />
+<YouTubeEmbed id="EWVJ1Iwa00E" title="Making EUV work: Episode 3 - from lab to fab" />
 
 ## Espelhos em vez de lentes
 

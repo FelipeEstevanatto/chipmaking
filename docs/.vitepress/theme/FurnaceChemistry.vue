@@ -13,7 +13,7 @@ import { DARK, FurnaceScene, LIGHT, SCENE_H, SCENE_W, type Pick, type Tooltip } 
  * drawing in `furnace-scene.ts`, so this file is only the frame: the controls, the localised text,
  * the resize and the loop.
  *
- * It is used inside `<ClientOnly>` — the canvas is drawn on mount and its captions repeat numbers
+ * It is used inside `<ClientOnly>` - the canvas is drawn on mount and its captions repeat numbers
  * that also live in the prose, so keeping it out of the server HTML keeps the glossary audit's
  * "first reachable use" rule about prose.
  *

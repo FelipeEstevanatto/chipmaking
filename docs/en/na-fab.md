@@ -43,7 +43,7 @@ Fabs plan with a different metric, days per mask layer. The average sits between
 | 28 nm | 40 to 50 | ~40 days |
 | 14 / 10 nm | ~60 | ~60 days |
 | 7 nm | 80 to 85 | 80 to 85 days |
-| 5 nm | over 100 | — |
+| 5 nm | over 100 | - |
 
 <Cite id="semieng-cycle-time" />
 

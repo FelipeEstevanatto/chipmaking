@@ -17,7 +17,7 @@ today and page weight is not a problem yet.
 
 ## Why
 
-- The photos and diagrams here *are* the content — readers open and zoom them.
+- The photos and diagrams here *are* the content - readers open and zoom them.
 - The repo is still small, so there are no bytes to win that justify the loss.
 - Downscaling is lossy and irreversible: recovering the original means
   re-downloading it from the source.
@@ -32,7 +32,7 @@ $u = 'https://upload.wikimedia.org/wikipedia/commons/<hash>/<File>.JPG'
 Invoke-WebRequest -Uri $u -Headers @{ 'User-Agent' = $ua } -OutFile $out
 ```
 
-Then credit the file inline in the `figcaption` — author, file, license and a
+Then credit the file inline in the `figcaption` - author, file, license and a
 link to the Commons page. Copy assets into `docs/public/assets/` instead of
 hotlinking a third-party host.
 

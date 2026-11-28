@@ -24,8 +24,8 @@ The sections follow that order.
 | Rung | Unit | Order of magnitude | Source |
 | --- | --- | --- | --- |
 | Metallurgical silicon (MG-Si) | US\$/kg | **a few dollars**, depending on grade and particle size | <Cite id="saimm" /> |
-| Polysilicon — cycle trough | US\$/kg | **6.75** (June 2020, spot price) | <Cite id="bernreuter-pork-cycle" /> |
-| Polysilicon — cycle peak | US\$/kg | **39** (August 2022) | <Cite id="bernreuter-pork-cycle" /> |
+| Polysilicon - cycle trough | US\$/kg | **6.75** (June 2020, spot price) | <Cite id="bernreuter-pork-cycle" /> |
+| Polysilicon - cycle peak | US\$/kg | **39** (August 2022) | <Cite id="bernreuter-pork-cycle" /> |
 | Solar cell | US\$/Wp | **≈ 1** (2011) | <Cite id="saimm" /> |
 | Solar module | US\$/Wp; CNY/W | **≈ 2** for crystalline silicon (2011); **CNY 0.70/W** in 2025 | <Cite id="saimm" /> <Cite id="trendforce-2025" /> |
 | Integrated-circuit test | % of revenue | **under 2 to 3%** | <Cite id="itrs-2015-test" /> |
@@ -46,7 +46,7 @@ Polysilicon is the rung where price behaves like a commodity, and the only one w
 
 That range (nearly 6× between trough and peak) is what decided who built new plants and who closed. The *pork cycle* dynamics and the list of companies that left the market are in the [polysilicon](/en/polissilicio) chapter.
 
-At the other end of the chain, the module price fell for a different reason: scale and efficiency, with cost dropping a fixed fraction for every doubling of cumulative production <Cite id="fraunhofer-pv-report" />. The learning curve is the same: the cell, which sat near US\$ 1/Wp in 2011, is now a fraction of that, and the whole module landed around CNY 0.70/W in 2025 <Cite id="saimm" /> <Cite id="trendforce-2025" />.
+At the other end of the chain, the module price fell for a different reason: scale and efficiency, with cost dropping a fixed fraction for every doubling of cumulative production <Cite id="fraunhofer-pv-report" />. The [learning curve](/en/celulas-solares#scale-efficiency-and-cost) is the same: the cell, which sat near US\$ 1/Wp in 2011, is now a fraction of that, and the whole module landed around CNY 0.70/W in 2025 <Cite id="saimm" /> <Cite id="trendforce-2025" />.
 
 ## The rung nobody publishes
 

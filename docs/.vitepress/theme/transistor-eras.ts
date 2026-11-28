@@ -233,7 +233,7 @@ export const ERAS: Era[] = [
 ]
 
 /**
- * One-line payoff of each generation, keyed by `year` — the "ganho" column the chapter's table
+ * One-line payoff of each generation, keyed by `year` - the "ganho" column the chapter's table
  * carried and the timeline did not. Kept out of `ERAS` because the timeline never renders it.
  */
 export const ERA_GAINS: Record<string, { pt: string; en: string }> = {

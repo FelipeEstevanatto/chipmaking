@@ -27,6 +27,14 @@ import IngotDopingExplorer from './IngotDopingExplorer.vue'
 import RayleighCalculator from './RayleighCalculator.vue'
 import OxidationExplorer from './OxidationExplorer.vue'
 import PolyEnergyCalculator from './PolyEnergyCalculator.vue'
+import PolysiliconRoutes from './PolysiliconRoutes.vue'
+import KerfCalculator from './KerfCalculator.vue'
+import WaferEdgeDecoder from './WaferEdgeDecoder.vue'
+import WaferFlatTable from './WaferFlatTable.vue'
+import ChipletYieldCalculator from './ChipletYieldCalculator.vue'
+import ArrheniusCalculator from './ArrheniusCalculator.vue'
+import MillerPlaneExplorer from './MillerPlaneExplorer.vue'
+import CellStackExplorer from './CellStackExplorer.vue'
 import ReadingProgress from './ReadingProgress.vue'
 import DocMeta from './DocMeta.vue'
 import GlossaryTable from './GlossaryTable.vue'
@@ -63,6 +71,14 @@ export default {
     app.component('RayleighCalculator', RayleighCalculator)
     app.component('OxidationExplorer', OxidationExplorer)
     app.component('PolyEnergyCalculator', PolyEnergyCalculator)
+    app.component('PolysiliconRoutes', PolysiliconRoutes)
+    app.component('KerfCalculator', KerfCalculator)
+    app.component('WaferEdgeDecoder', WaferEdgeDecoder)
+    app.component('WaferFlatTable', WaferFlatTable)
+    app.component('ChipletYieldCalculator', ChipletYieldCalculator)
+    app.component('ArrheniusCalculator', ArrheniusCalculator)
+    app.component('MillerPlaneExplorer', MillerPlaneExplorer)
+    app.component('CellStackExplorer', CellStackExplorer)
     app.component('ReadingProgress', ReadingProgress)
     app.component('DocMeta', DocMeta)
     app.component('GlossaryTable', GlossaryTable)

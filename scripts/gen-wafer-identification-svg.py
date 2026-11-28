@@ -22,7 +22,6 @@ import os
 OUT = os.path.join('docs', 'public', 'assets', 'wafer-identification.svg')
 
 DEG = '&#176;'
-MDASH = '&#8212;'
 PM = '&#177;'
 LT = '&lt;'
 GT = '&gt;'
@@ -106,8 +105,8 @@ ND = 26.0     # notch depth, exaggerated: the true depth is 0.33 % of the radius
 out = []
 add = out.append
 add(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img">')
-add('  <title>How to read a silicon wafer: the primary and secondary flats used up to 150 mm, '
-    'and the orientation notch that replaces them on 200 mm and 300 mm wafers</title>')
+add('  <title>How to read a silicon wafer: the flats used up to 125 mm '
+    'and the orientation notch on a 300 mm wafer</title>')
 add('  <desc>Four wafers with flats and the 300 mm wafer with a notch, plus a magnified view '
     'of the notch and what it does and does not encode. Not to scale.</desc>')
 add(f'  <rect width="{W}" height="{H}" fill="{PAPER}" />')
@@ -127,7 +126,7 @@ add('    .box { fill: none; stroke: #a0aec0; stroke-width: 1.3; }')
 add('  </style>')
 
 # ------------------------------------------------------- flats (150 mm and below)
-add(f'  <text class="h" x="28" y="32">Wafers with flats (150 mm and smaller)</text>')
+add(f'  <text class="h" x="28" y="32">Wafers with flats (125 mm and smaller)</text>')
 
 for (typ, orient, sec_at, desc), cx in zip(configs, CXS):
     flats = [PRIMARY] if sec_at is None else [PRIMARY, (90.0 + sec_at, SEC_HALF)]

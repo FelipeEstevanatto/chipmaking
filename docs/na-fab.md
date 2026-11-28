@@ -43,7 +43,7 @@ As fábricas se planejam com outra métrica, os dias por camada de máscara. A m
 | 28 nm | 40 a 50 | ~40 dias |
 | 14 / 10 nm | ~60 | ~60 dias |
 | 7 nm | 80 a 85 | 80 a 85 dias |
-| 5 nm | acima de 100 | — |
+| 5 nm | acima de 100 | - |
 
 <Cite id="semieng-cycle-time" />
 

@@ -108,9 +108,15 @@ Essas metas variam por mercado. A AEC-Q100 demonstra o método com um perfil aut
 
 ### Teste acelerado
 
-Ninguém pode esperar dez anos. O jeito de medir uma vida longa é **acelerar** o mecanismo e extrapolar de volta com um modelo. Para os mecanismos ativados termicamente, o modelo é **Arrhenius**, com fator de aceleração que depende de $\exp[-(E_a/k_B)(1/T_u - 1/T_t)]$, onde os índices $u$ e $t$ são uso e teste <Cite id="rel-aec-q100" />.
+Ninguém pode esperar dez anos. O jeito de medir uma vida longa é **acelerar** o mecanismo e extrapolar de volta com um modelo. Para os mecanismos ativados termicamente, o modelo é **Arrhenius**, com uma razão entre o tempo de teste e o tempo de uso que depende de $\exp[-(E_a/k_B)(1/T_u - 1/T_t)]$, onde os índices $u$ e $t$ são uso e teste <Cite id="rel-aec-q100" />.
 
 A AEC-Q100 fixa as constantes do exemplo: $E_a = 0{,}7$ eV e $k_B = 8{,}61733 \times 10^{-5}$ eV/K, chegando a uma duração de teste de 1.393 h para o caso demonstrado <Cite id="rel-aec-q100" />. Forçar condições além do razoável pode induzir mecanismos de falha irreais e destruir a extrapolação <Cite id="rel-aec-q100" />. Acelerar é escolher um regime onde o *mesmo* mecanismo ainda governa.
+
+A calculadora abaixo aplica a mesma expressão: escolha a energia de ativação, as temperaturas de uso e de teste e a vida-alvo, e veja quantas horas de teste representam essa vida.
+
+<ClientOnly>
+  <ArrheniusCalculator />
+</ClientOnly>
 
 ## Erros suaves
 

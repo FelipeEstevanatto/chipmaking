@@ -1,14 +1,12 @@
 import { defineConfig } from 'vitepress'
 import type { DefaultTheme } from 'vitepress'
 import { execSync } from 'node:child_process'
-import { fileURLToPath } from 'node:url'
-import { withMermaid } from 'vitepress-plugin-mermaid'
 import { glossaryTooltips } from './glossary-tooltips'
 import { stripMathStyles } from './math-styles'
 
 /**
  * Single source of truth for the GitHub Pages subpath. VitePress rewrites Markdown links and theme
- * asset URLs with it, but **not** raw `head` tags — so those have to be prefixed by hand.
+ * asset URLs with it, but **not** raw `head` tags - so those have to be prefixed by hand.
  */
 const base = '/chipmaking/'
 
@@ -35,7 +33,7 @@ function git(command: string): string {
 
 /**
  * Provenance for the site footer. Resolved once in Node when this config loads, then inlined into
- * the client bundle through Vite's `define` — the footer stays a static string with no runtime cost
+ * the client bundle through Vite's `define` - the footer stays a static string with no runtime cost
  * and no filesystem access from the browser.
  *
  * GitHub Actions exports `GITHUB_SHA`/`GITHUB_REF_NAME`, so a shallow CI checkout needs no git call
@@ -135,7 +133,7 @@ function ptSidebar(): DefaultTheme.SidebarItem[] {
   ]
 }
 
-/** Root-level `themeConfig.search` is required — VitePress builds the index from here (not locale-only). */
+/** Root-level `themeConfig.search` is required - VitePress builds the index from here (not locale-only). */
 const localSearch: { provider: 'local'; options: DefaultTheme.LocalSearchOptions } = {
   provider: 'local',
   options: {
@@ -275,94 +273,82 @@ const enTheme: DefaultTheme.Config = {
   docFooter: { prev: 'Previous', next: 'Next' },
 }
 
-export default withMermaid(
-  defineConfig({
-    ...shared,
-    markdown: {
-      // Equations are delimited with $...$ and $$...$$ and typeset by MathJax at build time. MathJax
-      // renders to self-contained SVG, so no JavaScript or webfont reaches the client.
-      //
-      // This is also the only way the equations survive: markdown-it's inline escape rule strips the
-      // backslash from \, \; \[ \] and every other punctuation escape, so a \[ ... \] equation
-      // arrived at the page as [ ... ] with the thin spaces turned into commas.
-      math: true,
-      // Adds the first-use expansion tooltip to glossary terms across every chapter; see
-      // glossary-tooltips.ts.
-      config: (md) => {
-        // VitePress installs the math plugin before calling this, which is what lets the wrapper find
-        // its renderer rules.
-        md.use(stripMathStyles)
-        md.use(glossaryTooltips)
-      },
+export default defineConfig({
+  ...shared,
+  markdown: {
+    // Equations are delimited with $...$ and $$...$$ and typeset by MathJax at build time. MathJax
+    // renders to self-contained SVG, so no JavaScript or webfont reaches the client.
+    //
+    // This is also the only way the equations survive: markdown-it's inline escape rule strips the
+    // backslash from \, \; \[ \] and every other punctuation escape, so a \[ ... \] equation
+    // arrived at the page as [ ... ] with the thin spaces turned into commas.
+    math: true,
+    // Adds the first-use expansion tooltip to glossary terms across every chapter; see
+    // glossary-tooltips.ts.
+    config: (md) => {
+      // VitePress installs the math plugin before calling this, which is what lets the wrapper find
+      // its renderer rules.
+      md.use(stripMathStyles)
+      md.use(glossaryTooltips)
     },
-    vite: {
-      resolve: {
-        alias: {
-          // Keep the plugin's ```mermaid fence handling, but swap in a renderer that loads
-          // mermaid lazily. The plugin's own component imports mermaid statically, which adds
-          // ~450 kB of JavaScript (plus katex/cytoscape diagram chunks) to every page.
-          'vitepress-plugin-mermaid/Mermaid.vue': fileURLToPath(
-            new URL('./theme/mermaid-async.ts', import.meta.url),
-          ),
-        },
-      },
-      define: {
-        // Read by theme/BuildFooter.vue; see buildInfoForClient above.
-        __BUILD_INFO__: JSON.stringify(buildInfoForClient),
-      },
+  },
+  vite: {
+    define: {
+      // Read by theme/BuildFooter.vue; see buildInfoForClient above.
+      __BUILD_INFO__: JSON.stringify(buildInfoForClient),
     },
-    /**
-     * The social tags, which VitePress does not derive from the frontmatter. Without them a shared
-     * link arrives as a bare URL: no title, no summary and no picture, on the one page shape people
-     * actually pass around.
-     */
-    transformHead({ title, description, pageData }) {
-      const relative = pageData.relativePath
-      const isEnglish = relative.startsWith('en/')
-      const slug = relative
-        .replace(/^en\//, '')
-        .replace(/(^|\/)index\.md$/, '$1')
-        .replace(/\.md$/, '')
-      const url = `${siteUrl}${base}${isEnglish ? 'en/' : ''}${slug ? slug + '.html' : ''}`
-      const image = `${siteUrl}${base}og.jpg`
-      const locale = isEnglish ? 'en_US' : 'pt_BR'
-      return [
-        ['meta', { property: 'og:type', content: 'article' }],
-        ['meta', { property: 'og:site_name', content: isEnglish ? 'Silicon — Chip Making' : 'Silício — Chip Making' }],
-        ['meta', { property: 'og:title', content: title }],
-        ['meta', { property: 'og:description', content: description }],
-        ['meta', { property: 'og:url', content: url }],
-        ['meta', { property: 'og:image', content: image }],
-        ['meta', { property: 'og:image:width', content: '1200' }],
-        ['meta', { property: 'og:image:height', content: '630' }],
-        ['meta', { property: 'og:locale', content: locale }],
-        ['meta', { property: 'og:locale:alternate', content: isEnglish ? 'pt_BR' : 'en_US' }],
-        ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-        ['meta', { name: 'twitter:title', content: title }],
-        ['meta', { name: 'twitter:description', content: description }],
-        ['meta', { name: 'twitter:image', content: image }],
-      ]
+  },
+  /**
+   * The social tags, which VitePress does not derive from the frontmatter. Without them a shared
+   * link arrives as a bare URL: no title, no summary and no picture, on the one page shape people
+   * actually pass around.
+   */
+  transformHead({ title, description, pageData }) {
+    const relative = pageData.relativePath
+    const isEnglish = relative.startsWith('en/')
+    const slug = relative
+      .replace(/^en\//, '')
+      .replace(/(^|\/)index\.md$/, '$1')
+      .replace(/\.md$/, '')
+    const url = `${siteUrl}${base}${isEnglish ? 'en/' : ''}${slug ? slug + '.html' : ''}`
+    const image = `${siteUrl}${base}og.jpg`
+    const locale = isEnglish ? 'en_US' : 'pt_BR'
+    return [
+      ['meta', { property: 'og:type', content: 'article' }],
+      ['meta', { property: 'og:site_name', content: isEnglish ? 'Silicon - Chip Making' : 'Silício - Chip Making' }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: url }],
+      ['meta', { property: 'og:image', content: image }],
+      ['meta', { property: 'og:image:width', content: '1200' }],
+      ['meta', { property: 'og:image:height', content: '630' }],
+      ['meta', { property: 'og:locale', content: locale }],
+      ['meta', { property: 'og:locale:alternate', content: isEnglish ? 'pt_BR' : 'en_US' }],
+      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ['meta', { name: 'twitter:title', content: title }],
+      ['meta', { name: 'twitter:description', content: description }],
+      ['meta', { name: 'twitter:image', content: image }],
+    ]
+  },
+  themeConfig: {
+    search: localSearch,
+  },
+  locales: {
+    root: {
+      label: 'Português',
+      lang: 'pt-BR',
+      title: 'Silício - Chip Making',
+      description:
+        'Da mineração de quartzo aos transistores GAA: cadeia do silício para solar e semicondutores.',
+      themeConfig: ptTheme,
     },
-    themeConfig: {
-      search: localSearch,
+    en: {
+      label: 'English',
+      lang: 'en-US',
+      link: '/en/',
+      title: 'Silicon - Chip Making',
+      description: 'From quartz mining to GAA transistors: the silicon supply chain.',
+      themeConfig: enTheme,
     },
-    locales: {
-      root: {
-        label: 'Português',
-        lang: 'pt-BR',
-        title: 'Silício — Chip Making',
-        description:
-          'Da mineração de quartzo aos transistores GAA: cadeia do silício para solar e semicondutores.',
-        themeConfig: ptTheme,
-      },
-      en: {
-        label: 'English',
-        lang: 'en-US',
-        link: '/en/',
-        title: 'Silicon — Chip Making',
-        description: 'From quartz mining to GAA transistors: the silicon supply chain.',
-        themeConfig: enTheme,
-      },
-    },
-  }),
-)
+  },
+})

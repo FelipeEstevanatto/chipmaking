@@ -3,8 +3,8 @@
  *
  * A sphere of radius 1 at the origin and a cylinder of radius 1 running from y = 0 to y = 1, both
  * indexed and centred on their own axes, so an instance can be placed by a single centre (plus, for
- * the cylinder, two endpoints) and a scale. Everything the viewer shows — atoms, bonds, the frame
- * around the block — comes out of these two.
+ * the cylinder, two endpoints) and a scale. Everything the viewer shows - atoms, bonds, the frame
+ * around the block - comes out of these two.
  */
 
 export interface Mesh {

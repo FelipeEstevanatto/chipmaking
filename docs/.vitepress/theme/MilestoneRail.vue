@@ -12,7 +12,7 @@ import Cite from './Cite.vue'
  * photolithography history.
  *
  * It replaces the mermaid timelines those pages used to carry. Mermaid draws the periods in the
- * order given — so the polysilicon diagram ran 1995 → 2014 → 2004 → 2010 — and a diagram cannot hold
+ * order given - so the polysilicon diagram ran 1995 → 2014 → 2004 → 2010 - and a diagram cannot hold
  * a `<Cite>`; a rail can do both, and it does not overflow the prose column.
  */
 

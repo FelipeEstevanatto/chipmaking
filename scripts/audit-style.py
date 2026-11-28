@@ -366,7 +366,7 @@ def audit_svg(path: str) -> list[tuple[str, int, str]]:
         text = " ".join("".join(element.itertext()).split())
         if not text:
             continue
-        if "—" in text:
+        if chr(0x2014) in text:
             findings.append(("svg-emdash", 0, text))
         head, _, tail = text.partition(": ")
         # "reticle limit: ~830 mm2" and "abrupt junction: peak field" are labels with a value; a
@@ -383,12 +383,13 @@ THEME = os.path.join(REPO, "docs", ".vitepress", "theme")
 COPY_MODULES = [
     "fab-stages.ts", "furnace-stages.ts", "milestones.ts", "transistor-eras.ts", "home-sections.ts",
     "chain.ts", "yield-presets.ts", "chokepoints.ts", "yield-references.ts",
+    "kerf-model.ts", "wafer-edge.ts", "miller-planes.ts", "cell-layers.ts",
     os.path.join("charts", "specs.ts"),
 ]
 # A locale string: `pt: '...'`, `en: "..."`, or the `descPt`/`descEn`, `productsPt`/`productsEn`,
 # `altPt`/`altEn` and `namePt`/`nameEn` pairs that `transistor-eras.ts` uses.
 COPY_RE = re.compile(
-    r"""\b(?:pt|en|descPt|descEn|productsPt|productsEn|altPt|altEn|namePt|nameEn|titlePt|titleEn|notePt|noteEn)"""
+    r"""\b(?:pt|en|descPt|descEn|productsPt|productsEn|altPt|altEn|namePt|nameEn|titlePt|titleEn|notePt|noteEn|labelPt|labelEn|rolePt|roleEn|stepPt|stepEn)"""
     r"""\s*:\s*(?:'((?:[^'\\\n]|\\.)*)'|"((?:[^"\\\n]|\\.)*)"|`([^`]*)`)"""
 )
 
@@ -400,7 +401,7 @@ def audit_copy(path: str) -> list[tuple[str, int, str]]:
             text = next(g for g in match.groups() if g is not None)
             if len(text.split()) < 3:
                 continue
-            if "\u2014" in text:
+            if chr(0x2014) in text:
                 findings.append(("copy-emdash", number, text[:80]))
             if "**" in text:
                 findings.append(("copy-bold", number, text[:80]))

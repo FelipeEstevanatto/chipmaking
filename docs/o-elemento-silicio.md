@@ -100,7 +100,7 @@ Para a indústria, a consequência prática é outra. O núcleo do ²⁹Si, cerc
 - Ele forma um óxido nativo estável, isolante e insolúvel em água, que serve de máscara e de dielétrico de porta, o que o germânio não faz <Cite id="ge-vs-si" />.
 - E ele tem uma temperatura de fusão que a metalurgia comum alcança, 1414 °C, o que permite reduzi-lo em fornos elétricos antes de qualquer química fina <Cite id="saimm" />.
 
-Nenhuma dessas propriedades é a melhor possível isoladamente. É a combinação delas, mais a cadeia industrial construída em volta, que sustenta a posição do silício: a mesma conclusão a que chega o capítulo de [células e módulos solares](/celulas-solares).
+Nenhuma dessas propriedades é a melhor possível isoladamente. É a combinação delas, mais a cadeia industrial construída em volta, que sustenta a posição do silício: a mesma conclusão a que chega o capítulo de [células e módulos solares](/celulas-solares). O argumento completo, com o germânio como contraponto, está em [Estrutura e tipos de wafer](/estrutura-wafers#por-que-silicio-e-nao-germanio).
 
 <SourceNote :ids="['elem-ioffe', 'elem-sze', 'elem-ciaaw', 'zulehner-2000', 'saimm', 'ge-vs-si', 'wbg-si28-qubit', 'wbg-ioffe-sic', 'intel-strain', 'struct-quartz-levien', 'struct-si3n4-kohatsu']" />
 

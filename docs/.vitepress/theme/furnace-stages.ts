@@ -11,7 +11,7 @@
  *  - actors are matched by `id` across stages, so an atom that carries over keeps travelling
  *    instead of blinking out and back in. A stage that introduces an actor gives it a `from` point;
  *    a stage that consumes one gives it `vanishAt`, and the actor fades where it stands;
- *  - each stage is choreographed in three moves — the reactants travel (`delay`), the swap happens
+ *  - each stage is choreographed in three moves - the reactants travel (`delay`), the swap happens
  *    (`vanishAt` and `appearAt` on the same millisecond), the products leave. Nothing is
  *    simultaneous, which is what makes the beat readable;
  *  - the drawing is a schematic of the bond changes, not a balanced atom count. The equation under
@@ -99,7 +99,7 @@ function along(centre: Point, angleDeg: number, distance: number): Point {
 
 /**
  * The silica fragment the three reactions work on: two silicon atoms joined through a bridging
- * oxygen, with one terminal oxygen each — the corner-sharing tetrahedra of quartz, flattened.
+ * oxygen, with one terminal oxygen each - the corner-sharing tetrahedra of quartz, flattened.
  */
 function silica(siA: Point, siB: Point, bridge: Point, outA: Point, outB: Point): ActorSpec[] {
   return [

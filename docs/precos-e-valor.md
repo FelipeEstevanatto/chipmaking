@@ -24,8 +24,8 @@ As seções seguem essa ordem.
 | Degrau | Unidade | Ordem de grandeza | Fonte |
 | --- | --- | --- | --- |
 | Silício metalúrgico (MG-Si) | US\$/kg | **poucos dólares**, conforme qualidade e granulometria | <Cite id="saimm" /> |
-| Polissilício — fundo do ciclo | US\$/kg | **6,75** (junho de 2020, preço à vista) | <Cite id="bernreuter-pork-cycle" /> |
-| Polissilício — pico do ciclo | US\$/kg | **39** (agosto de 2022) | <Cite id="bernreuter-pork-cycle" /> |
+| Polissilício - fundo do ciclo | US\$/kg | **6,75** (junho de 2020, preço à vista) | <Cite id="bernreuter-pork-cycle" /> |
+| Polissilício - pico do ciclo | US\$/kg | **39** (agosto de 2022) | <Cite id="bernreuter-pork-cycle" /> |
 | Célula solar | US\$/Wp | **≈ 1** (2011) | <Cite id="saimm" /> |
 | Módulo solar | US\$/Wp; CNY/W | **≈ 2** de silício cristalino (2011); **CNY 0,70/W** em 2025 | <Cite id="saimm" /> <Cite id="trendforce-2025" /> |
 | Teste do circuito integrado | % da receita | **menos de 2 a 3%** | <Cite id="itrs-2015-test" /> |
@@ -46,7 +46,7 @@ O polissilício é o degrau da cadeia em que o preço se comporta como commodity
 
 Esse intervalo (quase 6× entre fundo e pico) é o que decidiu quem construiu planta nova e quem fechou. A dinâmica do *pork cycle* e a lista de empresas que saíram do mercado estão no capítulo de [polissilício](/polissilicio).
 
-Do outro lado da cadeia, o preço do módulo desceu por um motivo diferente: escala e eficiência, com o custo caindo uma fração fixa a cada duplicação da produção acumulada <Cite id="fraunhofer-pv-report" />. A curva de aprendizado é a mesma: a célula, que se aproximava de 1 US\$/Wp em 2011, é hoje uma fração disso, e o módulo inteiro ficou em torno de CNY 0,70/W em 2025 <Cite id="saimm" /> <Cite id="trendforce-2025" />.
+Do outro lado da cadeia, o preço do módulo desceu por um motivo diferente: escala e eficiência, com o custo caindo uma fração fixa a cada duplicação da produção acumulada <Cite id="fraunhofer-pv-report" />. A [curva de aprendizado](/celulas-solares#escala-eficiencia-e-custo) é a mesma: a célula, que se aproximava de 1 US\$/Wp em 2011, é hoje uma fração disso, e o módulo inteiro ficou em torno de CNY 0,70/W em 2025 <Cite id="saimm" /> <Cite id="trendforce-2025" />.
 
 ## O degrau que não se publica
 

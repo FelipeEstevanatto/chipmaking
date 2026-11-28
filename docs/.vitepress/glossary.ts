@@ -171,7 +171,7 @@ export const GLOSSARY: GlossaryEntry[] = [
     pt: 'Notação de planos e direções cristalográficas',
     en: 'Notation for crystallographic planes and directions',
     chapter: '/estrutura-wafers',
-    // A person's name, not an abbreviation — nothing to expand.
+    // A person's name, not an abbreviation - nothing to expand.
     tooltip: false,
   },
 

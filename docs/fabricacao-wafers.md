@@ -119,9 +119,15 @@ Nos wafers de fab, o objetivo do corte é a planura. É no ramo fotovoltaico, qu
 
 | Tecnologia | Abrasivo | Fatias por corte | Perda de kerf |
 | --- | --- | --- | --- |
-| Serra de disco interno (ID) | abrasivo na face interna do anel <Cite id="pv-tech-dws" /> | uma <Cite id="pv-tech-dws" /> | — |
+| Serra de disco interno (ID) | abrasivo na face interna do anel <Cite id="pv-tech-dws" /> | uma <Cite id="pv-tech-dws" /> | - |
 | Fio com lama de SiC | carbeto de silício em óleo mineral <Cite id="pv-tech-dws" /> | todas as do lingote, de uma vez <Cite id="pv-tech-dws" /> | cerca de 30% <Cite id="saimm" /> |
 | Fio diamantado | diamante fixo no fio <Cite id="pv-tech-dws" /> | todas as do lingote, de uma vez <Cite id="pv-tech-dws" /> | menor que a lama de SiC <Cite id="pv-tech-dws" /> |
+
+A calculadora usa um exemplo de corte para wafers solares. Varie a espessura do wafer e a fração perdida no kerf para ver quantas fatias cabem no mesmo comprimento de lingote.
+
+<ClientOnly>
+  <KerfCalculator />
+</ClientOnly>
 
 ## Arredondamento de bordas e lapidação
 
@@ -227,7 +233,7 @@ A indústria fotovoltaica migrou para áreas maiores ao longo do tempo: do padr�
 | Espessura | 775 µm (300 mm) <Cite id="semi-m1" /> | abaixo de 200 µm <Cite id="saimm" /> |
 | Cristal | monocristalino <Cite id="saimm" /> | mono ou multicristalino <Cite id="saimm" /> |
 | Objetivo do corte | planura <Cite id="semi-m1" /> | espessura mínima <Cite id="saimm" /> |
-| Kerf | — | cerca de 30% <Cite id="saimm" /> |
+| Kerf | - | cerca de 30% <Cite id="saimm" /> |
 
 <SourceNote :ids="['zulehner-2000', 'moller-2012', 'runnels-1994', 'kern-1990', 'saimm', 'semi-m1', 'iucr-czochralski', 'nae-teal', 'chm-grown-junction', 'teal-buehler-1952', 'pv-tech-dws', 'asianometry-wafer', 'pv-mfg-cz', 'lid-hallam', 'itrpv-2024', 'pfann-1952']" />
 

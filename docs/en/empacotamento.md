@@ -12,8 +12,8 @@ The [fab](/en/na-fab) delivers a wafer holding thousands of finished chips, and 
 
 This is the part of the chain that usually gets left out of explanations, and that is a mistake. In value it is small; in capacity it has become the bottleneck of the AI industry. And it is where some of the most interesting technology bets in the sector live: the memory that had to move next to the processor, the chips that started being assembled like a puzzle, and the connection that does away with solder.
 
-<DiagramFigure src="/assets/back-end-flow.svg" alt="The sequence after the fab: wafer test, dicing, packaging with wire bonding, encapsulation and final test of the assembled part">
-The wafer enters on the left as a single piece and leaves on the right as individual parts, tested and ready to be soldered onto a board.
+<DiagramFigure src="/assets/back-end-flow.svg" alt="Six views from wafer to component: intact wafer, probe test, dicing, die attach and wire bonding, moulding, and final test in a socket">
+The sequence starts with an intact wafer and ends in the test socket. The two package cross-sections show the die during wire bonding and after moulding. Schematic, not to scale.
 </DiagramFigure>
 
 The chapter's order is the production line's order:
@@ -38,8 +38,8 @@ The reason is purely economic: packaging costs money, and there is no sense spen
 
 The manufacturing sequence therefore runs: fab → wafer test → packaging → final test <Cite id="semiprobe-wafer-test" />.
 
-<DiagramFigure src="/assets/wafer-probe.svg" alt="Cross-section of a wafer on a chuck, with a probe card above it whose needles touch the pads of one die; a neighbouring die is marked pass and another fail">
-A probe card's needles land on the pads of one die while the tester checks it; the result is recorded die by die across the wafer. Author's diagram, not to scale.
+<DiagramFigure src="/assets/wafer-probe.svg" alt="Cross-section of a wafer on a chuck, with probe needles touching the pads of one die. The adjacent wafer map distinguishes passing, failing and untested dies.">
+The die in blue appears in cross-section beneath the needles and at the corresponding position in the wafer map. The map records each die's test result. Schematic, not to scale.
 </DiagramFigure>
 
 ### The probe card is a bespoke part
@@ -234,9 +234,15 @@ Every defect kills an entire die. The larger the die, the more defects it runs i
 
 The alternative is to split the product into smaller chips. Instead of one large monolithic die, several *chiplets* are fabricated and then assembled together in the same package, communicating over fast interconnects rather than internal wiring.
 
-AMD's arithmetic, presented at Hot Chips 2017, is the classic example. Replacing a hypothetical 777 mm² monolithic die with four 213 mm² dies (totalling 852 mm², that is, about 10% more silicon) produced a cost of roughly 0.59 times the monolithic one <Cite id="amd-chiplet-economics" />. The result is more total area and 41% less cost.
+AMD compared its four-die EPYC, with 213 mm² per die, to a hypothetical 777 mm² monolith. Based on historical fabrication yields, AMD estimated that the 852 mm² set would cost about 59% as much as the monolithic die <Cite id="amd-chiplet-economics" />.
 
 The reason is exactly the one in the figure: the four small dies each yield much better individually, and only the working ones go on to assembly.
+
+Change the total area, defect density and chiplet count to compare the yield per die and the silicon area needed to obtain a set of working dies.
+
+<ClientOnly>
+  <ChipletYieldCalculator />
+</ClientOnly>
 
 ### UCIe and the standardisation of the interface
 
@@ -304,7 +310,7 @@ And there is a third, more recent figure that explains why the subject stopped b
 
 A bottleneck that is small in value can be large in consequence. That is what happened to packaging: for decades the cheap step at the end of the line, it is now the step that decides how many AI chips the world can assemble.
 
-<SourceNote label="Sources" :ids="['semiprobe-wafer-test', 'cadence-kgd', 'advantest-ir', 'itrs-2015-test', 'itrs-2013-test', 'teradyne-slt', 'ku-dicing-sop', 'disco-dad3221', 'disco-thin-wafer', 'ectc-2016-dicing', 'mdpi-singulation-hbm', 'hamamatsu-stealth', 'imaps-plasma-dicing', 'pdbg-dicing', 'ieee-die-strength', 'semieng-wirebond', 'semieng-wirebond2', 'pmc-bonding-wire', 'inseto-wire-guide', 'imaps-cu-wire', 'semi-gspmo-2020', 'gold-bulletin-ball-bonds', 'wiley-packaging-ch3', 'totta-flipchip', 'springer-flipchip-history', 'semieng-flipchip-bumps', 'synopsys-cu-pillar', 'fue-packaging-roadmap', 'tsmc-cowos', 'tsmc-2x-cowos', 'semieng-tsv', 'semieng-bump-pitch', 'imec-hybrid-bonding', 'imec-d2w-hb', 'intel-foveros-direct', 'jedec-hbm2', 'jedec-hbm3', 'jedec-hbm4', 'anandtech-hbm1', 'skhynix-hbm2e', 'micron-hbm3e', 'rambus-hbm', 'semianalysis-hbm', 'ectc-cowos-s5', 'amd-chiplet-economics', 'ucie-formation', 'ucie-3', 'anysilicon-wafer-sort', 'mil-std-883', 'semieng-burnin', 'ieee-burnin', 'semieng-binning', 'bit-tech-binning', 'gamersnexus-binning', 'siliconlottery-stats', 'tomshardware-8086k', 'macworld-binning', 'extremetech-rx460', 'semiaccurate-fermi-clusters', 'semiaccurate-fermi-yields', 'semiaccurate-fermi-silicon', 'semiaccurate-fermi-clocks', 'anandtech-gtx480', 'anandtech-gtx580', 'cset-packaging', 'itrs-assembly', 'yole-advanced-packaging', 'tsmc-q3-2024']" />
+<SourceNote label="Sources" :ids="['semiprobe-wafer-test', 'cadence-kgd', 'advantest-ir', 'leachman-yield', 'itrs-2015-test', 'itrs-2013-test', 'teradyne-slt', 'ku-dicing-sop', 'disco-dad3221', 'disco-thin-wafer', 'ectc-2016-dicing', 'mdpi-singulation-hbm', 'hamamatsu-stealth', 'imaps-plasma-dicing', 'pdbg-dicing', 'ieee-die-strength', 'semieng-wirebond', 'semieng-wirebond2', 'pmc-bonding-wire', 'inseto-wire-guide', 'imaps-cu-wire', 'semi-gspmo-2020', 'gold-bulletin-ball-bonds', 'wiley-packaging-ch3', 'totta-flipchip', 'springer-flipchip-history', 'semieng-flipchip-bumps', 'synopsys-cu-pillar', 'fue-packaging-roadmap', 'tsmc-cowos', 'tsmc-2x-cowos', 'semieng-tsv', 'semieng-bump-pitch', 'imec-hybrid-bonding', 'imec-d2w-hb', 'intel-foveros-direct', 'jedec-hbm2', 'jedec-hbm3', 'jedec-hbm4', 'anandtech-hbm1', 'skhynix-hbm2e', 'micron-hbm3e', 'rambus-hbm', 'semianalysis-hbm', 'ectc-cowos-s5', 'amd-chiplet-economics', 'ucie-formation', 'ucie-3', 'anysilicon-wafer-sort', 'mil-std-883', 'semieng-burnin', 'ieee-burnin', 'semieng-binning', 'bit-tech-binning', 'gamersnexus-binning', 'siliconlottery-stats', 'tomshardware-8086k', 'macworld-binning', 'extremetech-rx460', 'semiaccurate-fermi-clusters', 'semiaccurate-fermi-yields', 'semiaccurate-fermi-silicon', 'semiaccurate-fermi-clocks', 'anandtech-gtx480', 'anandtech-gtx580', 'cset-packaging', 'itrs-assembly', 'yole-advanced-packaging', 'tsmc-q3-2024']" />
 
 <SeeAlso title="See also" :links="[
   { text: 'In the fab', href: '/en/na-fab', note: 'where the processed wafer comes from' },

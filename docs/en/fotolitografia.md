@@ -6,7 +6,7 @@ dataAsOf: 2025
 
 # Photolithography
 
-Photolithography is the step that draws the circuit on the wafer. ASML machines (which grew out of Philips), with nanometre precision, align the wafer in equipment that projects ultraviolet light through a mask (reticle) carrying the printed circuit; the photoresist reacts only at selected points.
+Photolithography is the step that draws the circuit on the wafer. ASML machines (which grew out of Philips), with nanometre precision, align the wafer in equipment that projects ultraviolet light through a mask (reticle) carrying the printed circuit; the photoresist reacts only at selected points. This chapter explains today's machine; the decision that led to it is in [History of photolithography](/en/historia-fotolitografia).
 
 The wafer positioning stage weighs about 15 kg and can accelerate with a force of up to 20 G, roughly three times the acceleration of a Formula 1 car. It moves with nanometre precision for multi-patterning: several reticles in sequence, for lines smaller than a single exposure allows. Any unwanted vibration can destroy the pattern.
 
@@ -143,7 +143,7 @@ Getting there took far longer than promised. When industrial development began t
 
 Three obstacles dominated that period <Cite id="asml-euv-podcast" />. The first was the pre-pulse. The second appeared because of it: some of the light came reflected back into the laser and stole power from the next pulse, which called for a "light switch", an optical isolation module. The third was tin fouling the collector mirror: the explosion threw debris in every direction and the mirror's reflectivity dropped. The fix came partly by accident: reflectivity improved after every maintenance session, and the cause turned out to be a small amount of oxygen chemically cleaning the mirror <Cite id="asml-euv-podcast" />.
 
-<YouTubeEmbed id="EWVJ1Iwa00E" title="Making EUV work: Episode 3 — from lab to fab" />
+<YouTubeEmbed id="EWVJ1Iwa00E" title="Making EUV work: Episode 3 - from lab to fab" />
 
 ## Mirrors instead of lenses
 

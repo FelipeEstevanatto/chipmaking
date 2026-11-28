@@ -34,22 +34,7 @@ Silicon is purified as a gas. Turned into trichlorosilane, which boils at 31.8 �
 
 MG-Si has more than one way forward, and what separates the routes is the use of chlorine in the next step <Cite id="saimm" />:
 
-```mermaid
-flowchart TD
-    Q["Quartz"] --> CR["Carbothermal reduction<br/>about 2000 °C"]
-    CR --> MG["MG-Si<br/>98.5 to 99.5 % Si"]
-
-    MG --> CQ["Chemical route<br/>chlorination and distillation"]
-    MG --> PM["Metallurgical route<br/>chlorine-free refining"]
-
-    CQ --> PS["Polysilicon"]
-    PM --> SG["Solar grade (UMG)"]
-
-    PS --> LF["Ingot and slicing"]
-    SG --> LF
-    LF --> WA["Mono or multicrystalline wafers"]
-    WA --> CEL["Crystalline silicon solar cells"]
-```
+<PolysiliconRoutes />
 
 This page follows the chemical route, which dominates the market and is the only one that reaches electronic grade. The metallurgical route, which produces upgraded metallurgical-grade (UMG) solar silicon without touching chlorine, is covered further down.
 
@@ -283,15 +268,15 @@ Seven orders of magnitude separate the metal that leaves the furnace from the cl
 | Element | MG-Si (ppm) | Solar grade (ppm) | Polycrystalline solar grade | Electronic grade (ppm) |
 | --- | --- | --- | --- | --- |
 | **Si** (mass fraction) | 99 % | 99.9999 % | 99.99999 % | 99.999999999 % |
-| Fe | 2,000–3,000 | < 0.3 | — | < 0.01 |
-| Al | 1,500–4,000 | < 0.1 | — | < 0.0008 |
-| Ca | 500–600 | < 0.1 | — | < 0.003 |
-| B | 40–80 | < 0.3 | — | < 0.0002 |
-| P | 20–50 | < 0.1 | — | < 0.0008 |
-| C | 600 | < 3 | — | < 0.5 |
-| O | 3,000 | < 10 | — | — |
-| Ti | 160–200 | < 0.01 | — | < 0.003 |
-| Cr | 50–200 | < 0.1 | — | — |
+| Fe | 2,000–3,000 | < 0.3 | - | < 0.01 |
+| Al | 1,500–4,000 | < 0.1 | - | < 0.0008 |
+| Ca | 500–600 | < 0.1 | - | < 0.003 |
+| B | 40–80 | < 0.3 | - | < 0.0002 |
+| P | 20–50 | < 0.1 | - | < 0.0008 |
+| C | 600 | < 3 | - | < 0.5 |
+| O | 3,000 | < 10 | - | - |
+| Ti | 160–200 | < 0.01 | - | < 0.003 |
+| Cr | 50–200 | < 0.1 | - | - |
 
 Reading the table explains why chemical purification exists at all. Iron, the dominant impurity in MG-Si, drops from thousands of ppm to below 0.01 ppm at electronic grade. Boron, which MG-Si carries in the tens of ppm, has to reach below 0.0002 ppm, a fall of more than five orders of magnitude. No metallurgy achieves that; only the distillation of a gas does <Cite id="saimm" />.
 

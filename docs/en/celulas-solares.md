@@ -30,6 +30,12 @@ A finished cell comes out of seven steps, in this order:
 
 The choice of p-type dopant (boron or gallium) runs through the third step and became a subsection inside it: it changed the product; the process sequence stayed the same. These seven steps build the classic p-type cell; the n-type designs that replaced it in mass production are covered in [current cells](#current-cells).
 
+Select a cell layer to see what it does and where it forms in the process.
+
+<ClientOnly>
+  <CellStackExplorer />
+</ClientOnly>
+
 ### Saw damage removal
 
 The wafer leaves the saw with a surface that has been damaged and contaminated. At the start of the process, **10 to 20 µm** are etched from both sides, typically with alkaline solutions, followed by a rinse in de-ionised water <Cite id="saimm" />.

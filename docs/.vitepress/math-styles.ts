@@ -6,7 +6,7 @@ import type MarkdownIt from 'markdown-it'
  *
  * The plugin renders each equation as `<style>…</style><mjx-container>…</mjx-container>`. VitePress
  * compiles every chapter into a Vue component template, and Vue discards `<style>` and `<script>` tags
- * found inside one — so the rules never applied, `vite` logged `Tags with side effect are ignored in
+ * found inside one - so the rules never applied, `vite` logged `Tags with side effect are ignored in
  * client component templates` once per equation, and every page carried a copy of a stylesheet that did
  * nothing. The rules the pages need live in `theme/custom.css`.
  *
@@ -15,7 +15,7 @@ import type MarkdownIt from 'markdown-it'
  * begins with the stylesheet and a `<span id="mjx-…">` wrapper instead of the container.
  *
  * Register with `md.use(stripMathStyles)` from `markdown.config`, which VitePress applies *after* it
- * installs the math plugin — the rule being wrapped has to exist first.
+ * installs the math plugin - the rule being wrapped has to exist first.
  */
 
 /** Both types are derived from the engine, so nothing here depends on markdown-it's internals. */

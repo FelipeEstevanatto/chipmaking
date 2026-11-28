@@ -17,8 +17,8 @@ This script checks both invariants on the rendered HTML, after `bun run build`:
   3. each entry's first use *that the plugin can reach* is the annotated one;
   4. mirrored pages annotate the same terms, and both glossary tables render the same entries.
 
-Occurrences the plugin deliberately cannot reach — code, link labels, headings, `figcaption` and the
-text Vue components render from props — do not count as first use, so a term may legitimately appear
+Occurrences the plugin deliberately cannot reach - code, link labels, headings, `figcaption` and the
+text Vue components render from props - do not count as first use, so a term may legitimately appear
 bare near the top of a page and only be annotated further down.
 
 Usage:
@@ -86,8 +86,7 @@ class Annotated(HTMLParser):
         # MathJax renders an equation to SVG plus an accessibility copy in MathML, and
         # markdown-it-mathjax3 writes a <style> block beside each one. All three carry text that no
         # author wrote, so they must not count as a term's first use; only the svg was covered before.
-        if any(t in ("pre", "code", "svg", "script", "style", "mjx-container") for t in tags) \
-                or "mermaid" in classes:
+        if any(t in ("pre", "code", "svg", "script", "style", "mjx-container") for t in tags):
             return "code"
         if any(c in classes for c in ("transistor-timeline", "transistor-facts",
                                       "milestone-rail",
@@ -95,6 +94,7 @@ class Annotated(HTMLParser):
                                       "data-chart", "furnace-chemistry", "crystal-viewer",
                                       "fab-process",
                                       "yield-explorer", "chokepoint-map", "scale-explorer", "ingot-explorer", "rayleigh-calc", "ox-explorer", "poly-energy",
+                                      "kerf-calc", "wafer-edge", "wafer-flat-table", "polysilicon-routes", "chiplet-yield", "arrhenius", "miller-plane", "cell-stack",
                                       "usgs-production-table", "home-sections", "chain-flow")):
             return "foreign"
         if "a" in tags:

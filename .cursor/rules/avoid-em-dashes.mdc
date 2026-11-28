@@ -1,13 +1,11 @@
 ---
-description: Avoid em dashes in written text; they read as machine-written prose
+description: Ban em dashes throughout the repository
 alwaysApply: true
 ---
 
-# Avoid em dashes
+# Never use em dashes
 
-Do not write em dashes in prose. Rewrite them into a comma, parentheses, a colon, or a second
-sentence. Swapping the dash for a semicolon keeps the same habit in different clothes.
-
-Data dashes stay untouched: empty-cell placeholders in tables, bibliography separators, dashes
-inside a cited title, dashes in URLs and file names, and site or page titles such as
-`Silício — Chip Making`.
+The ban on U+2014 in `AGENTS.md` applies to every repository file and commit message, including
+source code, comments, titles, references, table placeholders and artwork. Encoded em dashes are
+also banned. Use a comma, parentheses or a new sentence in prose. Use a plain hyphen for missing
+table values.

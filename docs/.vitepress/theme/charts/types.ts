@@ -17,7 +17,7 @@ export type ChartText = { pt: string; en: string }
 
 /**
  * A category label. A number is its own label in either language; a word carries both locales, so a
- * chart cannot draw Portuguese under an English caption — the type is what enforces that.
+ * chart cannot draw Portuguese under an English caption - the type is what enforces that.
  */
 export type ChartLabel = number | ChartText
 

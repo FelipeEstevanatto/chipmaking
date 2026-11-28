@@ -100,7 +100,7 @@ For the industry the practical consequence is different. The ²⁹Si nucleus, ab
 - It forms a stable, insulating, water-insoluble native oxide, which serves as a mask and as a gate dielectric, something germanium does not do <Cite id="ge-vs-si" />.
 - And its melting point, 1414 °C, is within reach of ordinary metallurgy, which allows it to be reduced in electric furnaces before any fine chemistry <Cite id="saimm" />.
 
-None of those properties is the best possible on its own. It is the combination, plus the industrial chain built around them, that sustains silicon's position: the same conclusion [solar cells and modules](/en/celulas-solares) reaches.
+None of those properties is the best possible on its own. It is the combination, plus the industrial chain built around them, that sustains silicon's position: the same conclusion [solar cells and modules](/en/celulas-solares) reaches. The full argument, with germanium as the counterpoint, is in [Crystal structure and wafer types](/en/estrutura-wafers#why-silicon-and-not-germanium).
 
 <SourceNote label="Sources" :ids="['elem-ioffe', 'elem-sze', 'elem-ciaaw', 'zulehner-2000', 'saimm', 'ge-vs-si', 'wbg-si28-qubit', 'wbg-ioffe-sic', 'intel-strain', 'struct-quartz-levien', 'struct-si3n4-kohatsu']" />
 

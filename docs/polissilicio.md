@@ -34,22 +34,7 @@ O silício se purifica como gás. Convertido em triclorossilano, que ferve a 31,
 
 O MG-Si tem mais de um caminho adiante, e o que separa as rotas é o uso de cloro na etapa seguinte <Cite id="saimm" />:
 
-```mermaid
-flowchart TD
-    Q["Quartzo"] --> CR["Redução carbotérmica<br/>cerca de 2000 °C"]
-    CR --> MG["MG-Si<br/>98,5 a 99,5 % Si"]
-
-    MG --> CQ["Rota química<br/>cloração e destilação"]
-    MG --> PM["Rota metalúrgica<br/>refino sem cloro"]
-
-    CQ --> PS["Polissilício"]
-    PM --> SG["Grau solar (UMG)"]
-
-    PS --> LF["Lingote e fatiamento"]
-    SG --> LF
-    LF --> WA["Wafers mono ou multicristalinos"]
-    WA --> CEL["Células solares de silício"]
-```
+<PolysiliconRoutes />
 
 Esta página percorre a rota química, que domina o mercado e é a única que chega ao grau eletrônico. A rota metalúrgica, que produz o silício de grau solar *upgraded* (UMG) sem passar por cloro, é tratada mais adiante.
 
@@ -283,15 +268,15 @@ Sete ordens de grandeza separam o metal que sai do forno do quartzo mais limpo. 
 | Elemento | MG-Si (ppm) | Grau solar (ppm) | Grau solar policristalino | Grau eletrônico (ppm) |
 | --- | --- | --- | --- | --- |
 | **Si** (fração mássica) | 99 % | 99,9999 % | 99,99999 % | 99,999999999 % |
-| Fe | 2.000–3.000 | < 0,3 | — | < 0,01 |
-| Al | 1.500–4.000 | < 0,1 | — | < 0,0008 |
-| Ca | 500–600 | < 0,1 | — | < 0,003 |
-| B | 40–80 | < 0,3 | — | < 0,0002 |
-| P | 20–50 | < 0,1 | — | < 0,0008 |
-| C | 600 | < 3 | — | < 0,5 |
-| O | 3.000 | < 10 | — | — |
-| Ti | 160–200 | < 0,01 | — | < 0,003 |
-| Cr | 50–200 | < 0,1 | — | — |
+| Fe | 2.000–3.000 | < 0,3 | - | < 0,01 |
+| Al | 1.500–4.000 | < 0,1 | - | < 0,0008 |
+| Ca | 500–600 | < 0,1 | - | < 0,003 |
+| B | 40–80 | < 0,3 | - | < 0,0002 |
+| P | 20–50 | < 0,1 | - | < 0,0008 |
+| C | 600 | < 3 | - | < 0,5 |
+| O | 3.000 | < 10 | - | - |
+| Ti | 160–200 | < 0,01 | - | < 0,003 |
+| Cr | 50–200 | < 0,1 | - | - |
 
 A leitura da tabela explica por que a purificação química existe. O ferro, impureza dominante no MG-Si, cai de milhares de ppm para menos de 0,01 ppm no grau eletrônico. O boro, que o MG-Si carrega em dezenas de ppm, precisa chegar a menos de 0,0002 ppm, uma queda de mais de cinco ordens de grandeza. Nenhuma metalurgia faz isso; só a destilação de um gás <Cite id="saimm" />.
 

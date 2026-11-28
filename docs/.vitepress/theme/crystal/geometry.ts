@@ -8,7 +8,7 @@
  * Two conventions are worth stating up front:
  *
  *  - The block spans `[0, n]` cells along each axis, faces included. A cell drawn at n = 1 is
- *    therefore the textbook picture — 18 atoms for diamond cubic, the four inside it showing all
+ *    therefore the textbook picture - 18 atoms for diamond cubic, the four inside it showing all
  *    four of their bonds and the ones on the faces showing only the bonds that stay inside. A cut
  *    crystal has surfaces; this is what they look like.
  *  - The frame is drawn cell by cell, not only around the block, so the extent control shows what it
@@ -184,7 +184,7 @@ function cellSeed(i: number, j: number, k: number): number {
 /**
  * Which of a cell's sites the substituting element takes over: exactly `round(sites × fraction)` of
  * them, chosen at random, so the picture agrees with the metric the panel prints. A per-atom coin
- * flip would drift — one cell showing 1 site in 8, the next 3 — and the number would be a claim the
+ * flip would drift - one cell showing 1 site in 8, the next 3 - and the number would be a claim the
  * drawing does not keep.
  */
 function substitutedSites(count: number, fraction: number, seed: number): Set<number> {
@@ -257,7 +257,7 @@ export function buildCell(structure: Structure): BuiltCrystal {
   }
 }
 
-/** Bonds and bounds — everything the two builders do after the atoms are placed. */
+/** Bonds and bounds - everything the two builders do after the atoms are placed. */
 function assemble(structure: Structure, atoms: Atom[], outline: Edge[]): BuiltCrystal {
   const bonds: Bond[] = []
   for (let i = 0; i < atoms.length; i += 1) {
@@ -303,7 +303,7 @@ export interface Occupancy {
  * The model is the one the number depends on, so the panel states it: the spheres touch along the
  * bond, and two bonded atoms share that bond in the ratio of their covalent radii. For silicon this
  * reproduces the textbook packing fraction of diamond cubic (34%), and for quartz it is the number
- * that makes the point — a silica network is mostly empty space.
+ * that makes the point - a silica network is mostly empty space.
  *
  * The composition comes from the cell contents rather than from the drawn block, so the alloy's
  * random draw cannot leak into a percentage.

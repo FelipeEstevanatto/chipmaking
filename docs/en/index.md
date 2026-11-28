@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Silicon — Chip Making
+title: Silicon - Chip Making
 description: "From quartz mining to GAA transistors: the silicon chain for solar energy and semiconductors."
 hero:
   name: Silicon

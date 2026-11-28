@@ -4,30 +4,25 @@
 The rules come from the no-ai-slop skill. Most of them need a reader; three do not, and they are the
 three that drifted:
 
-  prose-emdash    an em dash in running prose. The repo bans it (AGENTS.md, and the always-on
-                  `.cursor/rules/avoid-em-dashes.mdc`): it reads as machine-written, and there is
-                  always a better mark, whether a comma, parentheses, a colon or a second sentence.
+  em-dash         an em dash in a repository path or text file, including encoded forms.
   prose-banned    a word from the banned list (delve, robust, leverage, ...).
   prose-empty     an often-empty phrase ("it is worth noting", "in order to", "vale notar", ...).
 
-Data dashes are exempt, exactly as AGENTS.md lists them: empty-cell placeholders in tables, the
-bibliography separators and dashes inside a cited title in `referencias.md`, dashes in URLs or file
-names, and site or page titles (a component tag's props are markup, so a video's own title is left
-as published; likewise a page's frontmatter `title`). The auditor therefore skips fenced code
-(including the Mermaid blocks), table rows, standalone tags and `title` fields, and never looks at
-ASCII hyphens, only at U+2014. A page's frontmatter `description` is audited: it is the summary the
-reader sees in search results and link previews.
+The em-dash check covers Git-tracked and unignored files. The banned-word and empty-phrase checks
+apply to chapter prose and frontmatter descriptions.
 
 Usage:
     python scripts/audit-prose.py            # check, exit 1 on a violation
-    python scripts/audit-prose.py --list     # per-file em-dash counts, for working the backlog
+    python scripts/audit-prose.py --list     # per-file findings
 """
 from __future__ import annotations
 
 import glob
 import os
 import re
+import subprocess
 import sys
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -37,10 +32,19 @@ PAGES = sorted(
     + glob.glob(os.path.join(REPO, "docs", "en", "*.md"))
 )
 
-# A bibliography, not prose: separators and dashes inside cited titles are data.
+# The bibliography is checked for em dashes with the rest of the repository.
 SKIP_FILES = {"referencias.md"}
 
-EM_DASH = "\u2014"
+EM_DASH_CODE = 0x2014
+EM_DASH_HEX = f"{EM_DASH_CODE:x}"
+EM_DASH_RE = re.compile(
+    chr(EM_DASH_CODE)
+    + rf"|&[m]dash\b;?|&#0*{EM_DASH_CODE}(?!\d);?|&#x0*{EM_DASH_HEX}(?![0-9a-f]);?"
+    + rf"|\\u{EM_DASH_HEX}|\\u\{{{EM_DASH_HEX}\}}|\\U{EM_DASH_CODE:08x}"
+    + "|"
+    + "".join(f"%{byte:02x}" for byte in chr(EM_DASH_CODE).encode("utf-8")),
+    re.IGNORECASE,
+)
 
 BANNED = [
     "delve", "foster", "leverage", "utilize", "facilitate", "empower", "streamline", "robust",
@@ -87,12 +91,34 @@ def prose_lines(path: str):
             continue
         if fence or stripped.startswith("|") or stripped.startswith("<!--"):
             continue
-        # A line that is nothing but an HTML or Vue tag is markup: its props are data, such as a
-        # video's own published title (`<YouTubeEmbed … title="… — …" />`), which must not be
-        # reworded. The caption that follows the tag is prose and is still audited.
+        # Standalone markup does not count as prose for the word and phrase checks.
         if stripped.startswith("<") and stripped.endswith(">"):
             continue
         yield n + 1, lines[n]
+
+
+def em_dash_findings():
+    """Yield path, line number and match count for the repository-wide check."""
+    filenames = subprocess.check_output(
+        ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], cwd=REPO
+    )
+    for filename in sorted(set(filenames.decode("utf-8").split("\0")) - {""}):
+        path = Path(REPO, filename)
+        if not path.is_file():
+            continue
+        if EM_DASH_RE.search(filename):
+            yield filename, 0, 1
+        data = path.read_bytes()
+        if b"\0" in data:
+            continue
+        try:
+            source = data.decode("utf-8")
+        except UnicodeDecodeError:
+            continue
+        for number, line in enumerate(source.splitlines(), 1):
+            matches = EM_DASH_RE.findall(line)
+            if matches:
+                yield filename, number, len(matches)
 
 
 def main() -> int:
@@ -104,15 +130,16 @@ def main() -> int:
     problems: list[tuple[str, str, int, str]] = []
     per_file: dict[str, int] = {}
 
+    for rel, number, count in em_dash_findings():
+        per_file[rel] = per_file.get(rel, 0) + count
+        problems.append(("em-dash", rel, number, "U+2014 or equivalent encoding"))
+
     for path in PAGES:
         if os.path.basename(path) in SKIP_FILES:
             continue
         rel = os.path.relpath(path, REPO).replace("\\", "/")
         hits = 0
         for number, line in prose_lines(path):
-            if EM_DASH in line:
-                hits += line.count(EM_DASH)
-                problems.append(("prose-emdash", rel, number, line.strip()[:110]))
             for match in BANNED_RE.finditer(line):
                 hits += 1
                 problems.append(("prose-banned", rel, number, match.group(0)))
@@ -120,7 +147,7 @@ def main() -> int:
                 hits += 1
                 problems.append(("prose-empty", rel, number, match.group(0)))
         if hits:
-            per_file[rel] = hits
+            per_file[rel] = per_file.get(rel, 0) + hits
 
     if listing:
         print("per file (worst first):")
@@ -149,7 +176,7 @@ def main() -> int:
             print("  ... and %d more (run --list for the per-file counts)" % (len(problems) - 80))
         return 1
 
-    print("\nOK: the prose keeps the house rules.")
+    print("\nOK: no em dashes in repository files and no chapter prose violations.")
     return 0
 
 

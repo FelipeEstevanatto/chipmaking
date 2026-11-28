@@ -119,9 +119,15 @@ For fab wafers, the goal of slicing is **flatness**. It is in photovoltaics, whi
 
 | Technology | Abrasive | Wafers per cut | Kerf loss |
 | --- | --- | --- | --- |
-| Inner-diameter (ID) saw | abrasive on the inner face of a ring <Cite id="pv-tech-dws" /> | one <Cite id="pv-tech-dws" /> | — |
+| Inner-diameter (ID) saw | abrasive on the inner face of a ring <Cite id="pv-tech-dws" /> | one <Cite id="pv-tech-dws" /> | - |
 | SiC slurry wire | silicon carbide in mineral oil <Cite id="pv-tech-dws" /> | the whole ingot at once <Cite id="pv-tech-dws" /> | about 30% <Cite id="saimm" /> |
 | Diamond wire | diamond fixed to the wire <Cite id="pv-tech-dws" /> | the whole ingot at once <Cite id="pv-tech-dws" /> | less than SiC slurry <Cite id="pv-tech-dws" /> |
+
+The calculator starts with a solar-wafer example. Change the wafer thickness and the fraction lost to kerf to see how many slices fit in the same length of ingot.
+
+<ClientOnly>
+  <KerfCalculator />
+</ClientOnly>
 
 ## Edge profiling and lapping
 
@@ -227,7 +233,7 @@ The photovoltaic industry has migrated to larger areas over time: from the 10 ×
 | Thickness | 775 µm (300 mm) <Cite id="semi-m1" /> | below 200 µm <Cite id="saimm" /> |
 | Crystal | monocrystalline <Cite id="saimm" /> | mono- or multicrystalline <Cite id="saimm" /> |
 | Slicing goal | flatness <Cite id="semi-m1" /> | minimum thickness <Cite id="saimm" /> |
-| Kerf | — | about 30% <Cite id="saimm" /> |
+| Kerf | - | about 30% <Cite id="saimm" /> |
 
 <SourceNote label="Sources" :ids="['zulehner-2000', 'moller-2012', 'runnels-1994', 'kern-1990', 'saimm', 'semi-m1', 'iucr-czochralski', 'nae-teal', 'chm-grown-junction', 'teal-buehler-1952', 'pv-tech-dws', 'asianometry-wafer', 'pv-mfg-cz', 'lid-hallam', 'itrpv-2024', 'pfann-1952']" />
 

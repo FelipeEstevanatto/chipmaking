@@ -6,8 +6,8 @@
  * true: the alternative, hand-maintaining a CSV next to each chart, is exactly the drift the
  * citation registry and the glossary were built to avoid.
  *
- * Headers and labels are written in English. One file serves both locales — the `/dados` page links
- * the same path from the Portuguese and from the English side — so the CSV follows the rule the
+ * Headers and labels are written in English. One file serves both locales - the `/dados` page links
+ * the same path from the Portuguese and from the English side - so the CSV follows the rule the
  * drawings follow: a shared artefact carries English technical terms and keeps the decimal point,
  * and there is one file to keep in step instead of two.
  *

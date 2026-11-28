@@ -3,12 +3,12 @@
  *
  * The same shape as `furnace-stages.ts`, but the drawing is different: instead of a cast of atoms,
  * each module animates a **cross-section of the wafer**, so what the reader sees is the layer stack
- * itself changing. The choreography of each beat — which way the beam travels, how the oxide splits
- * around the original surface, how the ALD film follows a trench wall — lives in `fab-scene.ts`,
+ * itself changing. The choreography of each beat - which way the beam travels, how the oxide splits
+ * around the original surface, how the ALD film follows a trench wall - lives in `fab-scene.ts`,
  * keyed by `mode`. This file carries only the words and the order.
  *
  * Every number a stage prints is a physical quantity (a temperature, a thickness, a depth). Values
- * are locale-free on purpose — a formula, a count, a unit — so that a Portuguese word cannot reach
+ * are locale-free on purpose - a formula, a count, a unit - so that a Portuguese word cannot reach
  * the English page. The prose that explains them is localised here and rendered by the component.
  */
 

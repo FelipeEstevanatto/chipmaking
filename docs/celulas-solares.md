@@ -30,6 +30,12 @@ A célula pronta sai de sete etapas, nesta ordem:
 
 A escolha do dopante tipo p (boro ou gálio) atravessa a terceira etapa e virou subseção dentro dela: mudou o produto; a sequência do processo ficou igual. Essas sete etapas constroem a célula clássica tipo p; os desenhos tipo n que a substituíram na produção em massa estão em [células atuais](#celulas-atuais).
 
+Selecione uma camada da célula para ver sua função e a etapa em que ela é formada.
+
+<ClientOnly>
+  <CellStackExplorer />
+</ClientOnly>
+
 ### Remoção da camada danificada
 
 O wafer sai do corte com uma superfície danificada e contaminada pela serra. No início do processo, **10 a 20 µm** são atacados quimicamente de ambos os lados, tipicamente com soluções alcalinas, seguidos de enxágue em água deionizada <Cite id="saimm" />.

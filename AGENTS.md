@@ -79,15 +79,15 @@ by the type, which stops the locales from drifting), the chapter that explains i
 `variants`, and `tooltip: false` for spellings too ambiguous to annotate in running prose.
 `theme/GlossaryTable.vue` renders `/glossario` and `/en/glossario` from it; never write the table by
 hand. `glossary-tooltips.ts` annotates the first occurrence of each term per page, but it cannot reach
-code (including Mermaid), link labels, headings, `figcaption`, equations, or text a component builds
+code, link labels, headings, `figcaption`, equations, or text a component builds
 from props. A term may therefore appear bare near the top and be annotated further down, and a term
 first used inside an equation is annotated at its first prose mention. Any component that renders
 prose from props goes on the audit's ignore list.
 
 ## Chronologies
 
-`theme/milestones.ts` holds the site's chronologies as data — `market` (polysilicon) and `litho`
-(lithography) — rendered by `MilestoneRail.vue`: one dated entry per row, each carrying the
+`theme/milestones.ts` holds the site's chronologies as data - `market` (polysilicon) and `litho`
+(lithography) - rendered by `MilestoneRail.vue`: one dated entry per row, each carrying the
 `citations.ts` keys behind its numbers, so the rail prints the same `[n]` markers as the prose. A new
 chronology is a data entry, never a hand-built list or a diagram. The market rail sits on the timeline
 page; the lithography rail closes `historia-fotolitografia`, because a chronology is reference
@@ -207,10 +207,8 @@ Own schematics live in `docs/public/assets/*.svg`; PDF-extracted figures in `doc
 ## Embeds
 
 `YouTubeEmbed` (youtube-nocookie.com) and `VideoPressEmbed` (the PV-Manufacturing.org player) are 16:9
-and lazy-loaded; credit the source in the text and in the references. Mermaid fences render in the
-client through `theme/Mermaid.vue`, with the renderer swapped for an async import so the ~680 kB
-library is not preloaded on pages without a diagram. The only diagram left is the flowchart on
-`polissilicio`; the site's chronologies are `MilestoneRail.vue` and need no diagram library.
+and lazy-loaded. Credit the source in the text and in the references. `PolysiliconRoutes.vue` renders
+the two refining routes in both locales. The site's chronologies use `MilestoneRail.vue`.
 
 ## Equations
 
@@ -323,17 +321,10 @@ burnt up" are captions at best and kickers at worst.
 
 ## Em dashes
 
-The `no-ai-slop` skill lets the appositive dash stay; this repo does not. Avoid the em dash: it
-has become a tell of machine-written prose, and there is always a better mark, whether a comma,
-parentheses, a colon, or a second sentence. Rewrite the dash out; do not trade it for a semicolon,
-which only dresses the same habit differently.
-
-Never touch an em dash that is data:
-
-- empty-cell placeholders in tables (`| O | 3 000 | < 10 | — | — |`);
-- bibliography separators and dashes inside a cited title in `referencias.md`;
-- dashes in URLs, file names, or slugs;
-- site and page titles (`Silício — Chip Making`), which are names rather than prose.
+Never use an em dash (U+2014) anywhere in this repository. The rule covers prose, titles, references,
+tables, UI strings, artwork, source code, comments, filenames and commit messages. It also covers
+encoded forms such as HTML entities and Unicode escapes. In prose, use a comma, parentheses or a new
+sentence. For missing table values, use a plain hyphen.
 
 ## Fundamentals
 
@@ -354,14 +345,12 @@ Never touch an em dash that is data:
 
 ## Before you finish
 
-- `bun run build` — VitePress must build clean.
-- `bun run audit` — runs every check below in one pass. All of them must print `OK`, except
+- `bun run build` - VitePress must build clean.
+- `bun run audit` - runs every check below in one pass. All of them must print `OK`, except
   `audit-numbers`, which is a report to read rather than a gate. CI runs the same list on every push.
-- `python scripts/audit-prose.py` — the writing rules of this file, mechanically: no em dash in prose,
-  no banned word, no often-empty phrase. It skips the data dashes listed above, and a page's
-  frontmatter `description` counts as prose because a reader sees it in search results, while a
-  frontmatter `title` does not.
-- `python scripts/audit-style.py` — the shapes the word lists miss: bold in running prose, bold that
+- `python scripts/audit-prose.py` checks for em dashes throughout the repo. It also checks chapter
+  prose and frontmatter descriptions for banned words and often-empty phrases.
+- `python scripts/audit-style.py` - the shapes the word lists miss: bold in running prose, bold that
   runs across a clause, "Topic: subtitle" headings ("1960: MOSFET" is a chronology label and is
   exempt), "not X, but Y", commentary that grades a fact (striking, elegant, "that difference
   matters"), the source check narrated to the reader, five-word paragraph endings, and em dashes or
@@ -369,19 +358,19 @@ Never touch an em dash that is data:
   `scripts/style-baseline.json` holds each file's count per rule and the check fails when one rises.
   After a cleanup, run it with `--update-baseline` to lower the ratchet; never raise the baseline to
   pass. `--list` prints the per-chapter table and `--show <file>` the lines.
-- `python scripts/audit-svgs.py` — must print `OK` (structure, title/desc, background, long text,
+- `python scripts/audit-svgs.py` - must print `OK` (structure, title/desc, background, long text,
   Portuguese labels, named entities).
-- `python scripts/audit-glossary.py` — after the build; must print `OK` (annotations, first use, PT/EN
+- `python scripts/audit-glossary.py` - after the build; must print `OK` (annotations, first use, PT/EN
   parity).
-- `python scripts/audit-math.py` — after the build; must print `OK` (maths renders only on the pages
+- `python scripts/audit-math.py` - after the build; must print `OK` (maths renders only on the pages
   that declare it).
-- `python scripts/audit-links.py` — after the build; must print `OK` (every internal `href#fragment`
+- `python scripts/audit-links.py` - after the build; must print `OK` (every internal `href#fragment`
   resolves, which is how a renamed heading is caught in the locale it was not renamed in).
-- `python scripts/audit-citations.py` — must print `OK` (every `<Cite>`, `SourceNote`, `sourceIds` and
+- `python scripts/audit-citations.py` - must print `OK` (every `<Cite>`, `SourceNote`, `sourceIds` and
   `processCite` resolves; no duplicate key or number; no unused entry; no `utm_` or malformed URL).
-- `python scripts/audit-syntax.py` — must print `OK` (no sentence over 60 words, and no sentence over
+- `python scripts/audit-syntax.py` - must print `OK` (no sentence over 60 words, and no sentence over
   45 words that still carries a colon or semicolon). It also prints cleft density per file as a
   report, not a gate.
-- `python scripts/audit-numbers.py` — the numbers a chapter and its translation do not share. Read it;
+- `python scripts/audit-numbers.py` - the numbers a chapter and its translation do not share. Read it;
   it is not a gate, because the two languages legitimately write a quantity differently (PT `50 mil`
   against EN `50,000`). Add `--strict` to make it fail.

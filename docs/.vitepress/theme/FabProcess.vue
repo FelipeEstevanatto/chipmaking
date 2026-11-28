@@ -8,14 +8,14 @@ import { DARK, FabScene, LIGHT, SCENE_H, SCENE_W } from './fab-scene'
 /**
  * The fab loop, as an animated cross-section of the wafer.
  *
- * Each module of the loop gets its own drawing of what the process does to the wafer — the oxide
+ * Each module of the loop gets its own drawing of what the process does to the wafer - the oxide
  * splitting around the original surface, the ALD film following a trench wall, the RIE ions cutting
  * a vertical wall, the implant beam tilted 7°, the pad erasing the relief, the ellipsometer reading
- * the film back — with the quantities the chapter cites printed underneath. The script lives in
+ * the film back - with the quantities the chapter cites printed underneath. The script lives in
  * `fab-stages.ts` and the drawing in `fab-scene.ts`, so this file is only the frame: controls, text,
  * resize and the loop.
  *
- * It is used inside `<ClientOnly>` — the canvas is drawn on mount and its captions repeat numbers
+ * It is used inside `<ClientOnly>` - the canvas is drawn on mount and its captions repeat numbers
  * that also live in the prose, so keeping it out of the server HTML keeps the glossary audit's
  * "first reachable use" rule about prose.
  *

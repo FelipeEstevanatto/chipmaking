@@ -78,7 +78,7 @@ function toggleExpanded(which: 'stage' | 'cell') {
 const structure = computed(() => getStructure(selected.value))
 const crystal = computed(() => buildCrystal(structure.value, size.value))
 const legend = computed(() => legendFor(crystal.value))
-/** The cell on its own, and how full of matter it is — both independent of the extent control. */
+/** The cell on its own, and how full of matter it is - both independent of the extent control. */
 const cell = computed(() => buildCell(structure.value))
 const fill = computed(() => occupancy(structure.value, cell.value))
 const percent = computed(() => Math.round(fill.value.fraction * 100))

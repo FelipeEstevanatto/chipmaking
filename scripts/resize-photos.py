@@ -1,6 +1,6 @@
 """Downscale oversized photo assets in docs/public/assets.
 
-DEFERRED HELPER — do not run this yet. See .cursor/rules/prefer-original-images.mdc
+DEFERRED HELPER - do not run this yet. See .cursor/rules/prefer-original-images.mdc
 
 This repo deliberately keeps original high-resolution images: the photos and
 diagrams are the content, readers zoom into them, and the repository is still

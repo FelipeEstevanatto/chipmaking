@@ -32,13 +32,39 @@ const WORDS_PER_MINUTE = 200
 const minutes = ref(0)
 const figures = ref(0)
 
+/** Diagrams, charts and interactive explorers all count as a visual on the page. */
+const FIGURE_SELECTOR = [
+  '.diagram-figure',
+  '.data-chart',
+  '.chart-panel',
+  '.crystal-viewer',
+  '.yield-explorer',
+  '.fab-process',
+  '.ox-explorer',
+  '.rayleigh-calc',
+  '.ingot-explorer',
+  '.poly-energy',
+  '.polysilicon-routes',
+  '.chokepoint-map',
+  '.transistor-timeline',
+  '.milestone-rail',
+  '.scale-explorer',
+  '.furnace-chemistry',
+  '.kerf-calc',
+  '.wafer-edge',
+  '.chiplet-yield',
+  '.arrhenius',
+  '.miller-plane',
+  '.cell-stack',
+].join(',')
+
 function measure() {
   const root = document.querySelector('.vp-doc')
   if (!root) return
 
   const words = (root.textContent ?? '').trim().split(/\s+/).filter(Boolean).length
   minutes.value = Math.max(1, Math.round(words / WORDS_PER_MINUTE))
-  figures.value = root.querySelectorAll('.diagram-figure').length
+  figures.value = root.querySelectorAll(FIGURE_SELECTOR).length
 }
 
 let frame = 0

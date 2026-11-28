@@ -24,8 +24,7 @@ Warnings (reported, do not fail):
   svg-font          a font-size below the readable floor for its viewBox
   svg-color         a hex colour outside the shared palette
 
-Third-party files are exempt from the label/sentence rules, because we ship
-them as drawn; they still have to satisfy the structural rules.
+Third-party files retain their original labels and colours. Structural checks still apply.
 """
 
 from __future__ import annotations
@@ -279,7 +278,7 @@ def check(path: Path) -> tuple[list[str], list[str]]:
             color = "#" + "".join(c * 2 for c in color[1:])
         used.add(color)
     off = sorted(c for c in used if c not in PALETTE)
-    if off:
+    if off and not third_party:
         warnings.append("svg-color  outside palette: " + " ".join(off))
 
     return errors, warnings

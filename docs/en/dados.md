@@ -51,12 +51,6 @@ The second chart is the Poisson model of yield, evaluated from the equation the 
 
 Doubling a die's area costs more than twice as much per good die: at D₀ = 0.1 defect/cm², yield falls from 90% to 82% when the area doubles from 1 to 2 cm². That is the economic reason large dies are rare and the reason the industry moved to [chiplets](/en/empacotamento#chiplets) instead of continuing to enlarge the monolithic die. The Poisson model is conservative at large areas, as the chapter itself records, and the correction the industry uses is the negative binomial distribution <Cite id="murphy-1964" />.
 
-The chart above is a curve; clustering shows up in a map. The two controls below move the die area and the clustering factor α of the negative binomial. At α = ∞ defects land at random across the wafer and the model is the Poisson law itself. As α falls they arrive in clumps: most dies come out clean and the failures concentrate in a few. The Poisson model does not capture that, which is why it understates the yield of a real wafer; the gap between the two bars is the size of the error.
-
-<ClientOnly>
-  <YieldExplorer />
-</ClientOnly>
-
 ## Binning by frequency
 
 Yield tells you how many dies survive; binning tells you what each one sells for. An independent binning house, Silicon Lottery, measured every processor it resold and published the distribution of highest stable frequency <Cite id="siliconlottery-stats" />. The chart compares two models of the same Coffee Lake die: the 8086K is the batch Intel hand-picked, with a 5.0 GHz floor, against the 17% of the 8700K batch that never reach it <Cite id="tomshardware-8086k" />.
@@ -94,6 +88,20 @@ Every chart on the site also exists as a data file, generated from the same defi
 
 The script `scripts/export-chart-data.ts` rewrites all of them from `docs/.vitepress/theme/charts/specs.ts`, so the chart and the CSV cannot drift apart.
 
+<SeeAlso title="Chapters behind the data" :links="[
+  { text: 'In the fab', href: '/en/na-fab#yield', note: 'yield simulator, oxide growth, sampling and low-k dielectrics' },
+  { text: 'Silicon, the element', href: '/en/o-elemento-silicio', note: 'band gap and lattice constant' },
+  { text: 'Transistor evolution', href: '/en/transistores', note: 'transistor counts and node dimensions' },
+  { text: 'The chokepoint map', href: '/en/gargalos', note: 'concentration by stage and advanced packaging shares' },
+  { text: 'Solar cells and modules', href: '/en/celulas-solares', note: 'PV efficiency and cell technologies' },
+  { text: 'Fab inputs', href: '/en/insumos-fab', note: 'TSMC water consumption' },
+  { text: 'Reliability', href: '/en/confiabilidade', note: 'bathtub curve, FIT, MTTF and AEC-Q100 grades' },
+  { text: 'Packaging and test', href: '/en/empacotamento', note: 'frequency binning and HBM bandwidth' },
+  { text: 'Prices and value', href: '/en/precos-e-valor', note: 'breakdown of chip value' },
+  { text: 'Polysilicon', href: '/en/polissilicio', note: 'demand by sector and chlorosilane boiling points' },
+  { text: 'References', href: '/en/referencias', note: 'complete list of sources' },
+]" />
+
 ## The freshness stamp
 
 Not every chapter is equally recent, and until now a reader had no way to know. The [solar cells and modules](/en/celulas-solares) chapter uses 2011 figures for the industry's scale and cost, which its own text admits are outdated, and its stamp points at the most recent datum the chapter cites. The 2011 figures stay in the text, marked as old. [Crystal structure](/en/estrutura-wafers), by contrast, cites a 2024 survey published in 2025.
@@ -101,9 +109,3 @@ Not every chapter is equally recent, and until now a reader had no way to know. 
 That is why each chapter declares, below its title, the year of the most recent data it cites. It is a reading aid: it tells you the age of the data. A 2011 number may still be the best reference for what it describes, but the reader is entitled to know they are reading 2011.
 
 <SourceNote :ids="['dados-transistor-count', 'intel-4004', 'apple-m1', 'apple-m4', 'apple-m6', 'nvidia-ada-whitepaper', 'nvidia-blackwell-whitepaper', 'leachman-yield', 'murphy-1964', 'siliconlottery-stats', 'tomshardware-8086k', 'intel-chip-timeline']" />
-
-<SeeAlso title="See also" :links="[
-  { text: 'In the fab', href: '/en/na-fab', note: 'where the yield equation comes from' },
-  { text: 'Prices and value', href: '/en/precos-e-valor', note: 'the price rungs of the chain' },
-  { text: 'References', href: '/en/referencias', note: 'the complete list of sources' },
-]" />

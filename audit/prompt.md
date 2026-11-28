@@ -1,4 +1,4 @@
-# Chapter audit — reusable prompt
+# Chapter audit - reusable prompt
 
 Paste the section below into a fresh agent, replacing `<slugs>` with the chapters to audit (one pair
 per slug: `docs/<slug>.md` + `docs/en/<slug>.md`). The agent reads, verifies and reports. It does not
@@ -13,20 +13,20 @@ silicon supply chain, from quartz mining to transistors. Read `AGENTS.md` at the
 start: it is the contract for sources, structure, glossary, charts, drawings and prose. Everything
 below extends that contract; nothing overrides it.
 
-**Chapters to audit:** `<slugs>` — for each, both `docs/<slug>.md` and `docs/en/<slug>.md`.
+**Chapters to audit:** `<slugs>` - for each, both `docs/<slug>.md` and `docs/en/<slug>.md`.
 
 ### Mission
 
 Three passes over every chapter pair, plus a fourth for ideas:
 
-1. **Language and pacing** — grammar, spelling, agreement, register, rhythm. PT-BR must read as
+1. **Language and pacing** - grammar, spelling, agreement, register, rhythm. PT-BR must read as
    native PT-BR; EN must be a translation of the sentence, not a transliteration of the PT.
-2. **Facts, dates and values** — every number, unit, date, name and superlative, checked against
+2. **Facts, dates and values** - every number, unit, date, name and superlative, checked against
    the cited source and against the rest of the site.
-3. **Structure and coverage** — compliance with `AGENTS.md` (spine, figures, citations rules,
+3. **Structure and coverage** - compliance with `AGENTS.md` (spine, figures, citations rules,
    glossary first use, chart/link/math rules), and whether the section actually delivers what its
    heading promises.
-4. **New material** — lesser-known facts and images worth adding, with a lead on where to verify
+4. **New material** - lesser-known facts and images worth adding, with a lead on where to verify
    or source them.
 
 ### Ground rules
@@ -43,7 +43,7 @@ Three passes over every chapter pair, plus a fourth for ideas:
   and read files freely, and `fetch` a cited URL when a specific number is at stake. If `fetch` is
   unavailable or fails, record the URL to check instead.
 
-### Pass 1 — Language and pacing
+### Pass 1 - Language and pacing
 
 Read the PT and EN files side by side.
 
@@ -53,22 +53,22 @@ Read the PT and EN files side by side.
   formatted for the wrong locale is a finding.
 - Untranslated leftovers: a PT word left in the EN file or vice versa.
 - Pacing, per `AGENTS.md` § How it reads: banned words, binary contrasts, colon reveals, rhetorical
-  setups, summary-recap endings, em-dash clusters (two or more em dashes on one line; the `— …,`
-  sequence is always wrong), robotic rhythm (repeated sentence shapes), sections that pad instead
+  setups, summary-recap endings, em dashes in any context, robotic rhythm (repeated sentence shapes),
+  sections that pad instead
   of informing. Flag the pattern with a quote and a suggested rewrite of that sentence.
 - Register consistency: the site explains to a curious non-specialist; a sentence that suddenly
   becomes a textbook or a press release is a pacing finding.
 - Dead or misdirected links: raw `<a href="/...">` instead of `SeeAlso` breaks the `/chipmaking/`
   base; anchor links to headings that do not exist; `SeeAlso` entries pointing at the wrong note.
 
-### Pass 2 — Facts, dates and values
+### Pass 2 - Facts, dates and values
 
 Build a list of every numeral, unit, date, percentage, range and superlative in both locales, then
 check each one:
 
 - **Against its source.** Find the `<Cite id="…" />` on the sentence (or the page's `<SourceNote>`)
   and read the entry in `docs/.vitepress/theme/citations.ts`. Does the claim match what the title,
-  publisher, year and URL can plausibly say? Check the URL year against the years in the prose — a
+  publisher, year and URL can plausibly say? Check the URL year against the years in the prose - a
   `mcs2023` URL cannot support 2025 estimates. When the repo's own rule applies ("a number derived
   from an already-cited table cites that table"), check that no new source was invented for a
   derived number.
@@ -94,7 +94,7 @@ check each one:
 For each numeric finding, state the value as written, where it came from, and what the correct
 value should be *or* the exact lookup that would settle it.
 
-### Pass 3 — Structure and coverage (`AGENTS.md` compliance)
+### Pass 3 - Structure and coverage (`AGENTS.md` compliance)
 
 - **Spine.** Does the chapter open with the ordered list of what it explains (intro sentence, list,
   closing sentence; the list points at the sections, it does not summarise them)? If not, quote
@@ -123,7 +123,7 @@ value should be *or* the exact lookup that would settle it.
 - **Section promises.** A heading like "O que fica" or "Os números de hoje" must actually answer
   its promise with concrete content; a section that only restates is a structure finding.
 
-### Pass 4 — New material (ideas)
+### Pass 4 - New material (ideas)
 
 For each chapter, propose 1–3 additions, flagged as ideas, not corrections:
 
@@ -141,10 +141,10 @@ For each chapter, propose 1–3 additions, flagged as ideas, not corrections:
 Write your report to `audit/reports/<your-assigned-name>.md`:
 
 ```markdown
-# Report — <pages>
+# Report - <pages>
 
 ## <slug>
-### <slug>-01 — <short title>
+### <slug>-01 - <short title>
 - where: docs/<slug>.md:L12 (and docs/en/<slug>.md:L14)
 - category: fact | grammar | pacing | parity | structure | figure | source | link | idea
 - severity: blocker | major | minor | idea
@@ -158,14 +158,14 @@ Write your report to `audit/reports/<your-assigned-name>.md`:
 Rules for the report:
 
 - IDs are sequential per chapter: `<slug>-01`, `<slug>-02`, …
-- One paragraph per field, no nested bullets — the report is merged mechanically later.
+- One paragraph per field, no nested bullets - the report is merged mechanically later.
 - Order findings by severity inside each chapter.
 - **Severity**: `blocker` = wrong fact, broken link, rule violation that audits would catch;
   `major` = grammar/parity/structure defect a reader would notice; `minor` = polish;
   `idea` = new material.
 - Merge repeated issues into one finding ("this construction recurs 6 times, lines …").
 - Cap the report at ~25 findings per chapter pair. Cut nitpicks that carry no reader impact.
-- End the report with `## Coverage summary` — one line per chapter: spine present (yes/no),
+- End the report with `## Coverage summary` - one line per chapter: spine present (yes/no),
   figure count, `dataAsOf`, and the single thing most worth fixing next.
 
 Return as your final message only: page list, finding counts by severity, and the 5 most important

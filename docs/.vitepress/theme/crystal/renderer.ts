@@ -3,7 +3,7 @@
  *
  * Everything is instanced: one draw call for every atom, one for every bond and cell edge. The
  * geometry that reaches the GPU is three small meshes (a sphere, a cylinder) plus two flat
- * instance buffers, so the cost is set by the number of atoms and not by their detail — 280 atoms
+ * instance buffers, so the cost is set by the number of atoms and not by their detail - 280 atoms
  * at the largest size is a few hundred thousand triangles, which any phone from the last decade
  * draws without dropping a frame.
  *
@@ -21,7 +21,7 @@
  *    and each fragment works out where the eye ray first touches the sphere-and-cell solid. Clipping
  *    the sphere and trusting the depth buffer instead leaves the atom's far inside wall visible
  *    where it was cut away, and the exact intersection costs one `gl_FragDepth` write, which is early
- *    depth testing for the atoms — a few hundred thousand fragments, and not worth a second program.
+ *    depth testing for the atoms - a few hundred thousand fragments, and not worth a second program.
  *  - **Nothing runs when nothing moves.** The animation loop stops when the canvas leaves the
  *    viewport or when the scene is still, and a lost context is rebuilt rather than left frozen.
  */

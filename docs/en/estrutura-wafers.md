@@ -21,10 +21,6 @@ The text follows that order.
 
 Crystalline silicon adopts the diamond cubic crystal structure.
 
-<ClientOnly>
-  <CrystalViewer />
-</ClientOnly>
-
 <DiagramFigure src="/pdf-images/p08-2.png" alt="Silicon unit cell">
 Crystallographic orientations (&lt;100&gt;, &lt;110&gt;, &lt;001&gt;) and the lattice constant a<sub>Si</sub>.
 </DiagramFigure>
@@ -38,6 +34,10 @@ Miller indices describe crystallographic directions and planes. Plane properties
 <DiagramFigure src="/assets/miller-indices.svg" alt="Miller indices in a cubic structure">
 Felix Kling (DeepKling), <a href="https://commons.wikimedia.org/wiki/File:Miller_Indices_Felix_Kling.svg" target="_blank" rel="noopener noreferrer">Miller Indices</a> (CC BY 3.0), SVG from Wikimedia Commons.
 </DiagramFigure>
+
+<ClientOnly>
+  <MillerPlaneExplorer />
+</ClientOnly>
 
 The {100} and {111} planes are the two that matter in wafer processing, and how the crystal behaves under a chemical etch depends on which of them is exposed. That anisotropy reappears in the alkaline etch described in [Wafer fabrication](/en/fabricacao-wafers), where the choice of plane yields flatter wafers.
 
@@ -64,35 +64,34 @@ A wafer is described by four axes, and each one has somewhere to be checked in t
 
 ## Reading a wafer by its edge
 
-A round slice has no "up". Without a reference on the edge, nothing tells the tooling which way the crystal axes point, and that reference is what lets mask and lattice be aligned layer after layer. Every wafer therefore carries an orientation fiducial: a straight *flat* at the smaller diameters, or a V-shaped notch from 200 mm upwards <Cite id="semi-m1" />. Reading that fiducial is the most direct way to identify a wafer in your hand.
+A round slice has no "up". Without a reference on the edge, nothing tells the tooling which way the crystal axes point, and that reference is what lets mask and lattice be aligned layer after layer. Smaller wafers can use a straight *flat* as a reference. Some 200 mm and 300 mm wafers use a V-shaped notch <Cite id="semi-m1" />. Reading that fiducial is the most direct way to identify a wafer in your hand.
 
-<DiagramFigure src="/assets/wafer-identification.svg" alt="Four wafers with flats showing the orientation and doping combinations (P 111 with no secondary flat, N 111 at 45 degrees, P 100 at 90 degrees, N 100 at 180 degrees) and, below, a 300 mm wafer with a notch, with a magnified detail of the 90 degree, 1.00 mm deep groove">
+<DiagramFigure src="/assets/wafer-identification.svg" alt="Four wafers up to 125 mm with flats showing the orientation and doping combinations (P 111 with no secondary flat, N 111 at 45 degrees, P 100 at 90 degrees, N 100 at 180 degrees) and, below, a 300 mm wafer with a notch, with a magnified detail of the 90 degree, 1.00 mm deep groove">
 How the edge encodes orientation and, on smaller wafers, doping type as well. The notch is magnified: at true scale it is 1.00 mm deep on a 300 mm wafer. Author's drawing, after SEMI M1 <Cite id="semi-m1" />.
 </DiagramFigure>
 
+<ClientOnly>
+  <WaferEdgeDecoder />
+</ClientOnly>
+
 ### Flats (up to 150 mm)
 
-These wafers carry two flats of different lengths. The primary flat, the longer one, sits at the bottom and is parallel to a {110} plane: it is the orientation reference. The secondary flat, the shorter one, exists on only some wafers, and its **angular position** is what reports orientation and doping type together <Cite id="semi-m1" />.
+These wafers can have a short secondary flat in addition to the primary flat. The primary flat, the longer one, sits at the bottom and is parallel to a {110} plane: it is the orientation reference. The secondary flat, the shorter one, exists on only some wafers, and its **angular position** is what reports orientation and doping type together <Cite id="semi-m1" />.
 
-| Secondary flat angle | Type | Orientation |
-| --- | --- | --- |
-| none | P | &lt;111&gt; |
-| 45° | N | &lt;111&gt; |
-| 90° | P | &lt;100&gt; |
-| 180° | N | &lt;100&gt; |
+<WaferFlatTable />
 
 There is one exception for 150 mm (100) N-type wafers: the secondary flat sits at 135°; the older convention put it at 180°. The standard records the change with a date: it applies from 1 January 1990, and wafers made before that follow the older convention <Cite id="semi-m1" />.
 
 ### Notch: 200 mm and 300 mm
 
-From 200 mm upwards the straight flat gives way to a single V-shaped notch with a 90° included angle. The reason is usable area: the straighter the edge, the fewer whole dies fit inside the circle. The dimensions are fixed by SEMI M1 <Cite id="semi-m1" />:
+Notched 200 mm and 300 mm wafers have a single V-shaped cut with a 90° included angle. The reason is usable area: the straighter the edge, the fewer whole dies fit inside the circle. The dimensions are fixed by SEMI M1 <Cite id="semi-m1" />:
 
 - depth of 1.00 mm (+0.25 / −0.00);
 - included angle of 90° (+5 / −1);
 - axis aligned to &lt;110&gt;, within ±1°.
 
 ::: warning
-From 200 mm upwards the edge stops telling you whether the wafer is **P** or N. That information moves to the lot certificate or to the laser mark on the back (SEMI T7 format, with an optional A/N field) <Cite id="semi-t7" />.
+Check the lot documentation to determine whether a notched wafer is P- or N-type. SEMI T7 specifies the identification code on the back of double-side polished 300 mm and 450 mm wafers <Cite id="semi-t7" />.
 :::
 
 That is the notch's entire informational payload: orientation. The standard also defines 200 mm wafers *with* a flat, and those come explicitly without a secondary fiducial <Cite id="semi-m1" />.
@@ -103,10 +102,10 @@ Diameter and thickness move together, because the slice has to stay stiff as it 
 
 | Diameter | Nominal thickness | Fiducial |
 | --- | --- | --- |
-| 100 mm | 525 µm | two flats |
-| 125 mm | 625 µm | two flats |
-| 150 mm | 675 µm | two flats |
-| 200 mm | 725 µm | notch |
+| 100 mm | 525 µm | flat, with optional secondary |
+| 125 mm | 625 µm | flat, with optional secondary |
+| 150 mm | 675 µm | flat, with optional secondary |
+| 200 mm | 725 µm | notch or flat |
 | 300 mm | 775 µm | notch |
 
 The same standard caps thickness variation (TTV) at 10 µm and the wafer's shape deviation: *bow* and *warp*. For 200 mm, M1 allows up to 65 µm of bow and 75 µm of warp; for 300 mm, bow is left open and warp is **100 µm** <Cite id="semi-m1" />. Supplier datasheets usually quote much tighter numbers, because the standard's limit is the floor a prime wafer must meet; supplier sheets show what the industry actually ships.
@@ -150,7 +149,7 @@ There is one case where the choice of dopant stops being a process detail and st
 P-type: boron (B) leaves a hole. N-type: antimony (Sb) brings a fifth valence electron, free to move. Author's drawing; the real lattice is three-dimensional and the drawing flattens it.
 </DiagramFigure>
 
-<SourceNote label="Sources" :ids="['ge-vs-si', 'semi-m1', 'semi-t7', 'nikkei-wafer-share', 'wafer-market', 'eng-450mm', 'intel-450mm', 'asianometry-wafer', 'lid-hallam']" />
+<SourceNote label="Sources" :ids="['ge-vs-si', 'elem-ioffe', 'semi-m1', 'semi-t7', 'nikkei-wafer-share', 'wafer-market', 'eng-450mm', 'intel-450mm', 'asianometry-wafer', 'lid-hallam']" />
 
 <SeeAlso title="See also" :links="[
   { text: 'Wafer fabrication', href: '/en/fabricacao-wafers', note: '&lt;100&gt; / &lt;111&gt; orientation in CZ growth' },

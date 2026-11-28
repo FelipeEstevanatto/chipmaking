@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img">
   <title>What one tonne of silicon takes out of the submerged-arc furnace</title>
-  <desc>Inputs &#8212; quartz, carbon and 11 to 13 MWh of electricity &#8212; against the outputs of one tonne of silicon: the metal itself, 0.2 to 0.4 tonnes of condensed silica fume, and an off-gas whose energy content is of the same order as the electricity fed in. Balance diagram from published figures, not a plant measurement.</desc>
+  <desc>Inputs (quartz, carbon and 11 to 13 MWh of electricity) against the outputs of one tonne of silicon: the metal itself, 0.2 to 0.4 tonnes of condensed silica fume, and an off-gas whose energy content is of the same order as the electricity fed in. Balance diagram from published figures, not a plant measurement.</desc>
   <rect width="960" height="360" fill="#ffffff" />
   <style>
     .h { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }

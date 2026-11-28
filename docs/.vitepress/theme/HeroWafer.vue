@@ -18,7 +18,7 @@ import { useIsEnglish } from './locale'
  * One requestAnimationFrame loop drives the pose: a pointer event only records where the pointer
  * is, and the loop eases the drawing towards it by a fixed time constant. That keeps the follow
  * tight while the pointer moves, smooth across frame rates, and away from the two things that made
- * it judder before — a CSS transition restarting on every event, and a `drop-shadow` filter whose
+ * it judder before - a CSS transition restarting on every event, and a `drop-shadow` filter whose
  * offsets changed per frame. The shadow is now its own layer that only ever moves by `transform`,
  * so its blur rasterises once.
  */
@@ -209,7 +209,7 @@ const tiltStyle = computed(() => ({
 
 /**
  * The cast shadow follows the disc's shift and adds its own opposite lean, on top of the 20 px
- * drop that keeps it under the disc — the same relationship the old `drop-shadow` had.
+ * drop that keeps it under the disc - the same relationship the old `drop-shadow` had.
  */
 const shadowStyle = computed(() => {
   const x = pose.leanX + pose.shadowX

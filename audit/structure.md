@@ -1,4 +1,4 @@
-# Structure review — proposals
+# Structure review - proposals
 
 These are proposals, not applied changes; each one names the files it would touch and how to verify
 it first. They come out of the 2026-09 audit (`audit/findings.md`) and a read of `config.ts`,
@@ -88,7 +88,7 @@ check and produced the audit's most repeated defects.
 
 ### 2.1 Link/anchor audit (fixes the most repeated blocker class)
 
-Seven blockers in this audit are internal links whose fragment resolves to nothing — six of them EN
+Seven blockers in this audit are internal links whose fragment resolves to nothing - six of them EN
 links carrying PT anchors (`insumos-fab-01`, `gargalos-01`, `precos-e-valor-01`, `dados-02`,
 `empacotamento-09`). Reimplementing VitePress slugging is fragile; auditing the build output is not:
 after `bun run build`, parse `docs/.vitepress/dist/**/*.html`, and for every internal `href` with a
@@ -99,7 +99,7 @@ Files: `scripts/audit-links.py` (new), run in the same pass as the other audits.
 
 `AGENTS.md` says every spine item needs a figure; the audit found chapters where four of nine
 (`na-fab-03`), four of seven (`celulas-solares-11`) or all (`alem-do-silicio-02`, `insumos-fab-03`)
-spine items have none. Decide first what counts as a figure — today `DocMeta` counts only
+spine items have none. Decide first what counts as a figure - today `DocMeta` counts only
 `.diagram-figure`, so `DataChart`, mermaid, `TransistorTimeline`, `CrystalViewer` and
 `FurnaceChemistry` are invisible to the count. Then either:
 
@@ -154,7 +154,7 @@ Either way the "fifteen generations" fix (`linha-do-tempo-01`) and the mermaid o
 
 ### 3.4 Group "Dados e números" with the sources
 
-`dados.md` explains the citation rules, the data files and the freshness stamp — it is a
+`dados.md` explains the citation rules, the data files and the freshness stamp - it is a
 methodology page, not a panorama. Moving it next to `referencias` under a "Fontes" group (or
 renaming the group to "Fontes e dados") makes the sidebar say what it is. Optional; pure IA.
 Effort S.
@@ -163,7 +163,7 @@ Effort S.
 
 The sidebar's numbered chain is 1–6 (mining → fab → packaging), then three unnumbered sections.
 "Fotovoltaica" is a branch off the wafer step (the home mermaid draws it as a fork). Renaming the
-group "Ramal fotovoltaico" (or "Fotovoltaica — o outro destino do wafer") makes the numbering
+group "Ramal fotovoltaico" (or "Fotovoltaica - o outro destino do wafer") makes the numbering
 honest. Effort S.
 
 ## 4. Suggested order

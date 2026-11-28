@@ -9,12 +9,12 @@ import { tooltipTerms, type TooltipTerm } from './glossary'
  * document-level notion: it needs the whole token stream in order, and it has to survive the text
  * being split across paragraphs, list items, table cells and figure captions.
  *
- * An `<abbr>` is used rather than a JS tooltip on purpose — the expansion becomes the accessible
+ * An `<abbr>` is used rather than a JS tooltip on purpose - the expansion becomes the accessible
  * name of the abbreviation, so assistive tech reads it out, nothing has to hydrate, and the page
  * still reads correctly if JavaScript never runs.
  *
  * Terms are matched with an alphanumeric-and-hyphen boundary, so `SOI` is not annotated inside
- * `FD-SOI` and `CZ` is not annotated inside `RCz`. That rules out the worst failure mode — a
+ * `FD-SOI` and `CZ` is not annotated inside `RCz`. That rules out the worst failure mode - a
  * tooltip attached to the wrong span of characters. The cost is that compounds like `CZ-Si` are
  * simply left alone.
  */
@@ -137,7 +137,7 @@ export function glossaryTooltips(md: MarkdownIt) {
     // An empty path is a context this rule has no business rewriting (includes, generated pages).
     if (!relativePath) return
     // On the glossary and reference pages every term sits right next to its own expansion, or is a
-    // citation label — annotating there is pure noise.
+    // citation label - annotating there is pure noise.
     if (/glossario|referencias/.test(relativePath)) return
 
     const terms = tooltipTerms(relativePath.startsWith('en/'))
@@ -148,7 +148,7 @@ export function glossaryTooltips(md: MarkdownIt) {
 
     for (const block of state.tokens) {
       // Heading text doubles as the outline label the reader is already scanning, and VitePress
-      // copies it into the sidebar — an annotation there would leak into navigation.
+      // copies it into the sidebar - an annotation there would leak into navigation.
       if (block.type === 'heading_open') {
         inHeading = true
         continue
