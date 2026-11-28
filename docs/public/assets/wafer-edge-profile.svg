@@ -1,56 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
-  <title>Cross-section of a wafer edge: an as-cut sharp corner that chips and holds microcracks, against a rounded and polished SEMI M1 edge profile</title>
-  <desc>Two edge cross-sections: an as-cut sharp corner, and a rounded, polished profile inside the SEMI M1 contour. Not to scale.</desc>
-  <rect width="960" height="540" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="384" viewBox="0 0 960 384" role="img">
+  <title>Wafer edge before and after profiling</title>
+  <desc>Aligned radial sections through the same wafer edge. The as-sliced section has a chipped corner and branching microcracks. In the profiled section, hatching marks the silicon ground away from both corners to form front and back bevels and a rounded apex. Edge detail exaggerated, not to scale.</desc>
+  <rect width="960" height="384" fill="#ffffff" />
+  <defs>
+    <linearGradient id="silicon" x2="0" y2="1">
+      <stop stop-color="#edf2f7" />
+      <stop offset="0.55" stop-color="#cfd8e3" />
+      <stop offset="1" stop-color="#a0aec0" />
+    </linearGradient>
+    <pattern id="removed" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#fbd9b5" fill-opacity="0.46" />
+      <path d="M 0 0 V 7" stroke="#b7791f" stroke-width="2" />
+    </pattern>
+    <marker id="sequence" markerWidth="8" markerHeight="8" refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#718096" />
+    </marker>
+  </defs>
   <style>
-    .h { font: 600 21px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .t { font: 600 19px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .l { font: 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .s { font: 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2d3748; }
-    .sm { font: 16.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #3d4756; }
-    .si { fill: #cfd8e3; stroke: #7d8b9c; stroke-width: 1.6; }
-    .crack { fill: none; stroke: #c53030; stroke-width: 1.7; stroke-linejoin: round; }
+    .h { font: 650 27px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .t { font: 650 21px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .l { font: 18px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .sm { font: 16.5px system-ui, "Segoe UI", sans-serif; fill: #3d4756; }
+    .si { fill: url(#silicon); stroke: #7d8b9c; stroke-width: 1.8; stroke-linejoin: round; }
     .lead { fill: none; stroke: #718096; stroke-width: 1.2; stroke-dasharray: 4 3; }
-    .bad { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #c53030; }
-    .good { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #276749; }
+    .ghost { fill: none; stroke: #8a94a6; stroke-width: 1.4; stroke-dasharray: 5 4; }
+    .damage { fill: none; stroke: #c53030; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
   </style>
 
-  <text class="h" x="40" y="36">Wafer edge, as-cut and rounded</text>
+  <text class="h" x="28" y="47">Wafer edge profiling</text>
+  <g aria-hidden="true">
+    <path d="M 744 35 A 20 20 0 1 1 727 55 L 730 51 L 733 55 A 20 20 0 0 1 744 35 Z"
+          fill="#f0f4f8" stroke="#8a94a6" stroke-width="1.3" />
+    <path d="M 748 42 V 62" stroke="#718096" stroke-width="1.2" stroke-dasharray="3 2" />
+    <path d="M 748 55 H 768" stroke="#2b6cb0" stroke-width="2" />
+    <circle cx="768" cy="55" r="3.6" fill="#2b6cb0" />
+  </g>
+  <text class="sm" x="782" y="61">Radial section</text>
 
-  <!-- ===================== top: as-cut ===================== -->
-  <text class="t" x="40" y="100">As-cut</text>
-  <text class="bad" x="130" y="100">sharp corner, damaged surface</text>
+  <rect x="28" y="89" width="438" height="267" rx="12" fill="#f7fafc" stroke="#dbe3ec" />
+  <rect x="494" y="89" width="438" height="267" rx="12" fill="#f7fafc" stroke="#dbe3ec" />
+  <text class="t" x="54" y="124">As-sliced edge</text>
+  <text class="t" x="520" y="124">Ground and polished edge</text>
+  <path d="M 470 231 H 490" stroke="#718096" stroke-width="1.5" marker-end="url(#sequence)" />
 
-  <!-- slab, with a chip bitten out of the top face and a chipped corner at the edge -->
-  <path class="si" d="M 40,150 L 423,150 A 17,17 0 0 0 457,150 L 556,150 L 580,172 L 580,216 L 40,216 Z" />
+  <path class="si" d="M 64 182 H 346 L 353 185 L 357 194 L 365 199 L 376 200 V 286 H 64 Z" />
+  <path d="M 346 182 H 376 V 200" class="ghost" />
+  <path class="damage" d="M 353 185 L 357 194 L 365 199 L 376 200
+                          M 366 199 L 355 209 L 341 214 L 332 226
+                          M 355 209 L 351 223 L 344 231
+                          M 376 227 L 365 231 L 351 244 L 339 241
+                          M 365 231 L 361 248 L 351 253" />
+  <text class="l" x="64" y="164">Front face</text>
+  <text class="l" x="311" y="164">Chipped corner</text>
+  <path class="lead" d="M 361 170 L 363 192" />
+  <text class="sm" x="78" y="240">Bulk silicon</text>
+  <text class="l" x="64" y="327">Back face</text>
+  <text class="l" x="265" y="327">Microcracks</text>
+  <path class="lead" d="M 351 311 L 393 272 L 366 233" />
 
-  <!-- subsurface microcracks left by slicing and lapping -->
-  <path class="crack" d="M 566,160 L 548,166 L 530,161" />
-  <path class="crack" d="M 574,181 L 550,189 L 528,183" />
-  <path class="crack" d="M 580,198 L 556,206 L 534,200" />
-  <path class="crack" d="M 580,210 L 562,215 L 546,212" />
-
-  <text class="l" x="426" y="130" text-anchor="middle">chip</text>
-  <path class="lead" d="M 426,134 L 440,150" />
-
-  <text class="bad" x="600" y="204">microcracks</text>
-  <path class="lead" d="M 596,200 L 583,203" />
-
-
-  <!-- ===================== bottom: rounded ===================== -->
-  <text class="t" x="40" y="330">Rounded and polished</text>
-  <text class="good" x="272" y="330">contour within the SEMI M1 template</text>
-
-  <!-- slab with a rounded, polished nose instead of a vertical edge -->
-  <path class="si" d="M 40,374 L 480,374 Q 560,374 584,390 Q 596,407 584,424 Q 560,440 480,440 L 40,440 Z" />
-
-  <text class="l" x="452" y="354" text-anchor="middle">front bevel</text>
-  <path class="lead" d="M 486,358 L 534,378" />
-
-  <text class="l" x="616" y="402">crown (apex)</text>
-  <path class="lead" d="M 612,404 L 594,407" />
-
-  <text class="l" x="616" y="432">back bevel</text>
-  <path class="lead" d="M 612,430 L 556,434" />
-
+  <rect x="530" y="182" width="312" height="104" fill="url(#removed)" />
+  <rect x="530" y="182" width="312" height="104" class="ghost" />
+  <path class="si" d="M 530 182 H 704 C 721 182 738 186 754 192 L 813 215
+                      C 831 222 842 225 842 234 C 842 243 831 246 813 253
+                      L 754 276 C 738 282 721 286 704 286 H 530 Z" />
+  <path d="M 704 182 C 721 182 738 186 754 192 L 813 215 C 831 222 842 225 842 234
+           C 842 243 831 246 813 253 L 754 276 C 738 282 721 286 704 286"
+        fill="none" stroke="#2b6cb0" stroke-width="2.5" />
+  <text class="l" x="688" y="164">Front bevel</text>
+  <path class="lead" d="M 762 168 L 780 202" />
+  <text class="l" x="858" y="238">Apex</text>
+  <path class="lead" d="M 844 234 H 853" />
+  <text class="l" x="740" y="327">Back bevel</text>
+  <path class="lead" d="M 789 310 L 781 265" />
+  <rect x="530" y="311" width="19" height="17" rx="2" fill="url(#removed)" stroke="#b7791f" />
+  <text class="sm" x="558" y="325">Silicon removed</text>
 </svg>

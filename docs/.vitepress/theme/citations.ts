@@ -2377,6 +2377,14 @@ const list: Citation[] = [
     url: 'https://doi.org/10.1007/s11837-022-05431-9',
     short: 'Ringdalen et al. (2022)',
   },
+  {
+    key: 'tokuda-1989-dlts',
+    num: 295,
+    title: 'Deep-level transient spectroscopy studies of thermal donor annihilation in silicon by rapid thermal annealing',
+    publisher: 'Y. Tokuda et al. - Journal of Materials Research, 4(2), 241–243 (1989)',
+    url: 'https://doi.org/10.1557/JMR.1989.0241',
+    short: 'Tokuda et al. (1989, JMR)',
+  },
 ]
 
 export const citationsByKey = Object.fromEntries(list.map((c) => [c.key, c])) as Record<

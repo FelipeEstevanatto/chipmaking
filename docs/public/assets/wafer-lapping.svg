@@ -1,84 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
-  <title>Double-side lapping: wafers held between two counter-rotating plates with an abrasive slurry, and the flatness it restores</title>
-  <desc>Left: a wafer batch between two counter-rotating lapping plates with abrasive slurry. Right: waviness before and parallel faces after. Not to scale.</desc>
-  <rect width="960" height="540" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img">
+  <title>Double-side wafer lapping</title>
+  <desc>A cross-section shows an upper plate applying load while the two plates move in opposite directions. Carriers keep the wafers in one plane. Alumina slurry reaches both faces through the working gap. At right the same wafer section before and after lapping shows the removed material and the flatter, more nearly parallel faces. Thickness, waviness and working gaps are exaggerated; not to scale.</desc>
+  <rect width="960" height="414" fill="#ffffff" />
+  <defs>
+    <linearGradient id="plate" x2="0" y2="1">
+      <stop stop-color="#e2e8f0" />
+      <stop offset="1" stop-color="#a0aec0" />
+    </linearGradient>
+    <pattern id="slurry" width="11" height="8" patternUnits="userSpaceOnUse">
+      <rect width="11" height="8" fill="#fbd9b5" fill-opacity="0.46" />
+      <circle cx="3" cy="2" r="1.2" fill="#975a16" />
+      <circle cx="8" cy="6" r="0.9" fill="#975a16" />
+    </pattern>
+    <pattern id="removed" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#fbd9b5" fill-opacity="0.46" />
+      <path d="M 0 0 V 7" stroke="#b7791f" stroke-width="2" />
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2b6cb0" />
+    </marker>
+    <marker id="feed" markerWidth="8" markerHeight="8" refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#975a16" />
+    </marker>
+    <path id="as-sawn" d="M 615 171 C 650 170 664 190 704 177 S 755 165 785 179
+                         S 827 183 851 173 S 882 169 897 174
+                         L 897 228 C 875 222 866 227 847 237 S 811 243 785 232
+                         S 740 237 706 240 S 662 229 634 233 L 615 236 Z" />
+  </defs>
   <style>
-    .h { font: 600 21px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .t { font: 600 19px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .l { font: 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .sm { font: 16.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #3d4756; }
-    .m { font: 600 16.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1a202c; }
+    .h { font: 650 27px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .t { font: 650 21px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .l { font: 18px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .sm { font: 16.5px system-ui, "Segoe UI", sans-serif; fill: #3d4756; }
     .si { fill: #cfd8e3; stroke: #7d8b9c; stroke-width: 1.5; }
-    .plate { fill: #a0aec0; stroke: #718096; stroke-width: 1.5; }
-    .slurry { fill: #b7791f; }
-    .ref { stroke: #a0aec0; stroke-width: 1.1; stroke-dasharray: 6 4; }
+    .plate { fill: url(#plate); stroke: #718096; stroke-width: 1.5; }
+    .carrier { fill: #e9d8fd; stroke: #805ad5; stroke-width: 1.4; }
     .lead { fill: none; stroke: #718096; stroke-width: 1.2; stroke-dasharray: 4 3; }
-    .flow { fill: none; stroke: #c53030; stroke-width: 2.2; }
+    .ref { fill: none; stroke: #718096; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .motion { fill: none; stroke: #2b6cb0; stroke-width: 2; marker-end: url(#arrow); }
   </style>
 
+  <text class="h" x="28" y="47">Double-side wafer lapping</text>
+  <rect x="28" y="77" width="530" height="311" rx="12" fill="#f7fafc" stroke="#dbe3ec" />
+  <rect x="580" y="77" width="352" height="311" rx="12" fill="#f7fafc" stroke="#dbe3ec" />
+  <text class="t" x="51" y="112">Lapping stack</text>
+  <text class="t" x="605" y="112">Wafer cross-section</text>
 
-  <!-- ===================== left: the process ===================== -->
-  <text class="t" x="40" y="100">Double-side lapping</text>
+  <text class="l" x="96" y="152" text-anchor="middle">Slurry feed</text>
+  <text class="l" x="251" y="152" text-anchor="middle">Applied load</text>
+  <path class="motion" d="M 251 160 V 190" />
 
-  <!-- load, applied from both sides -->
-  <text class="m" x="70" y="142" text-anchor="middle">load</text>
-  <path class="flow" d="M 70,150 L 70,164 M 63,156 L 70,165 L 77,156" />
-  <path class="flow" d="M 70,400 L 70,384 M 63,392 L 70,383 L 77,392" />
+  <rect class="plate" x="58" y="201" width="328" height="41" rx="3" />
+  <rect class="plate" x="58" y="284" width="328" height="41" rx="3" />
+  <path d="M 58 236 H 386 M 58 290 H 386" stroke="#718096" stroke-width="1.2" />
+  <rect x="58" y="242" width="328" height="42" fill="url(#slurry)" stroke="#b7791f" />
+  <path d="M 96 201 V 242" stroke="#fbd9b5" stroke-width="12" />
+  <path d="M 96 160 V 248" fill="none" stroke="#975a16" stroke-width="2" marker-end="url(#feed)" />
+  <path class="motion" d="M 171 218 H 320" />
+  <path class="motion" d="M 320 306 H 171" />
 
-  <!-- plates -->
-  <rect class="plate" x="90" y="170" width="320" height="26" />
-  <rect class="plate" x="90" y="350" width="320" height="26" />
+  <g class="carrier">
+    <rect x="60" y="255" width="22" height="16" />
+    <rect x="159" y="255" width="26" height="16" />
+    <rect x="262" y="255" width="26" height="16" />
+    <rect x="365" y="255" width="19" height="16" />
+  </g>
+  <g class="si">
+    <rect x="86" y="251" width="69" height="24" rx="3" />
+    <rect x="189" y="251" width="69" height="24" rx="3" />
+    <rect x="292" y="251" width="69" height="24" rx="3" />
+  </g>
 
-  <!-- counter-rotation, shown as the opposite shear of the two plates -->
-  <path class="flow" d="M 150,158 L 290,158 M 278,151 L 291,158 L 278,165" />
-  <path class="flow" d="M 290,388 L 150,388 M 162,381 L 149,388 L 162,395" />
+  <text class="l" x="406" y="219">Upper plate</text>
+  <path class="lead" d="M 401 214 H 387" />
+  <text class="l" x="406" y="253">Wafer</text>
+  <path class="lead" d="M 401 248 H 382 L 354 255" />
+  <text class="l" x="406" y="279">Carrier</text>
+  <path class="lead" d="M 401 274 L 378 266" />
+  <text class="l" x="406" y="313">Lower plate</text>
+  <path class="lead" d="M 401 308 H 387" />
+  <rect x="58" y="347" width="20" height="16" rx="2" fill="url(#slurry)" stroke="#b7791f" />
+  <text class="sm" x="87" y="361">Alumina slurry on both faces</text>
 
-  <!-- wafers, coplanar, in a row -->
-  <rect class="si" x="110" y="262" width="70" height="16" />
-  <rect class="si" x="205" y="262" width="70" height="16" />
-  <rect class="si" x="300" y="262" width="70" height="16" />
+  <text class="l" x="615" y="153">As-sliced</text>
+  <use href="#as-sawn" fill="url(#removed)" stroke="#b7791f" stroke-width="1.5" />
+  <rect class="si" x="615" y="192" width="282" height="32" />
+  <path class="ref" d="M 604 192 H 909 M 604 224 H 909" />
 
-  <!-- abrasive slurry, above and below the wafers and in the gaps between them -->
-  <circle class="slurry" cx="120" cy="214" r="2.6" /><circle class="slurry" cx="165" cy="238" r="2.6" />
-  <circle class="slurry" cx="210" cy="208" r="2.6" /><circle class="slurry" cx="255" cy="246" r="2.6" />
-  <circle class="slurry" cx="300" cy="218" r="2.6" /><circle class="slurry" cx="345" cy="240" r="2.6" />
-  <circle class="slurry" cx="390" cy="212" r="2.6" /><circle class="slurry" cx="150" cy="222" r="2.6" />
-  <circle class="slurry" cx="285" cy="232" r="2.6" /><circle class="slurry" cx="375" cy="250" r="2.6" />
-  <circle class="slurry" cx="125" cy="300" r="2.6" /><circle class="slurry" cx="170" cy="330" r="2.6" />
-  <circle class="slurry" cx="215" cy="292" r="2.6" /><circle class="slurry" cx="260" cy="338" r="2.6" />
-  <circle class="slurry" cx="305" cy="302" r="2.6" /><circle class="slurry" cx="350" cy="332" r="2.6" />
-  <circle class="slurry" cx="395" cy="298" r="2.6" /><circle class="slurry" cx="200" cy="318" r="2.6" />
-  <circle class="slurry" cx="340" cy="312" r="2.6" /><circle class="slurry" cx="110" cy="336" r="2.6" />
-  <circle class="slurry" cx="192" cy="270" r="2.6" /><circle class="slurry" cx="287" cy="270" r="2.6" />
-
-  <text class="l" x="440" y="191">lapping plate</text>
-  <path class="lead" d="M 436,186 L 412,186" />
-
-  <text class="l" x="440" y="230">abrasive slurry</text>
-  <path class="lead" d="M 436,225 L 380,222" />
-
-  <text class="l" x="440" y="272">wafers</text>
-  <path class="lead" d="M 436,268 L 372,270" />
-
-  <text class="l" x="440" y="392">plates counter-rotate</text>
-  <path class="lead" d="M 436,388 L 300,388" />
-
-  <!-- ===================== right: what it fixes ===================== -->
-  <text class="t" x="660" y="100">What it fixes</text>
-
-  <text class="l" x="780" y="152" text-anchor="middle">as-sliced</text>
-  <line class="ref" x1="650" y1="186" x2="912" y2="186" />
-  <line class="ref" x1="650" y1="228" x2="912" y2="228" />
-  <path class="si" d="M 660,182 C 690,170 720,198 750,186 C 780,174 810,202 840,188 C 865,177 885,193 900,184 L 900,224 C 885,235 865,219 840,230 C 810,244 780,216 750,228 C 720,240 690,212 660,224 Z" />
-
-  <text class="l" x="780" y="272" text-anchor="middle">waviness and thickness variation</text>
-  <path class="lead" d="M 780,264 L 780,240" />
-
-  <rect class="si" x="660" y="340" width="240" height="38" />
-  <line class="ref" x1="650" y1="340" x2="912" y2="340" />
-  <line class="ref" x1="650" y1="378" x2="912" y2="378" />
-
-  <text class="l" x="780" y="412" text-anchor="middle">after lapping: parallel faces</text>
-  <path class="lead" d="M 780,404 L 780,382" />
-
+  <path class="motion" d="M 756 249 V 274" />
+  <text class="l" x="615" y="275">After lapping</text>
+  <use href="#as-sawn" transform="translate(0 114)" class="ref" />
+  <rect class="si" x="615" y="306" width="282" height="32" />
+  <path d="M 615 306 H 897 M 615 338 H 897" fill="none" stroke="#2b6cb0" stroke-width="2" />
+  <rect x="615" y="363" width="19" height="16" rx="2" fill="url(#removed)" stroke="#b7791f" />
+  <text class="sm" x="643" y="377">Silicon removed from both faces</text>
 </svg>

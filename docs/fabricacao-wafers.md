@@ -123,8 +123,6 @@ Nos wafers de fab, o objetivo do corte é a planura. É no ramo fotovoltaico, qu
 | Fio com lama de SiC | carbeto de silício em óleo mineral <Cite id="pv-tech-dws" /> | todas as do lingote, de uma vez <Cite id="pv-tech-dws" /> | cerca de 30% <Cite id="saimm" /> |
 | Fio diamantado | diamante fixo no fio <Cite id="pv-tech-dws" /> | todas as do lingote, de uma vez <Cite id="pv-tech-dws" /> | menor que a lama de SiC <Cite id="pv-tech-dws" /> |
 
-A calculadora usa um exemplo de corte para wafers solares. Varie a espessura do wafer e a fração perdida no kerf para ver quantas fatias cabem no mesmo comprimento de lingote.
-
 <ClientOnly>
   <KerfCalculator />
 </ClientOnly>
@@ -137,12 +135,12 @@ Contornar a borda reduz exatamente esses lascamentos e ainda limita o excesso de
 
 Depois vem a lapidação (lapping): um lote de wafers é prensado entre duas placas de metal que giram em sentidos opostos, com lama abrasiva de alumina injetada entre elas. Como as duas faces são atacadas ao mesmo tempo, a operação corrige espessura, paralelismo e as ondulações deixadas pelo corte <Cite id="pei-2005" />.
 
-<DiagramFigure src="/assets/wafer-edge-profile.svg" alt="Corte transversal da borda do wafer: acima, a aresta viva do corte, com lasca e microtrincas; abaixo, o perfil arredondado e polido, com coroa no ápice e chanfros frontal e traseiro">
-Perfil da borda. Acima, a aresta viva que sai do corte: o canto concentra tensão, lasca e guarda microtrincas. Abaixo, o perfil arredondado (coroa e chanfros) que reparte a carga pelo contorno inteiro e, uma vez polido, não oferece vales para reter partículas. Desenho do autor, a partir de SEMI M1 e SEMI MF928 <Cite id="semi-mf928" /> <Cite id="prostek-edge" />.
+<DiagramFigure src="/assets/wafer-edge-profile.svg" alt="Dois cortes radiais alinhados da borda do wafer. À esquerda, o canto serrado tem uma lasca e microtrincas. À direita, o hachurado marca o silício removido para formar os chanfros e o ápice arredondado.">
+Perfil da borda antes e depois da retificação e do polimento. O hachurado mostra o silício retirado dos cantos. Entre os chanfros frontal e traseiro fica o ápice, também chamado de coroa. Desenho esquemático do autor, com base em SEMI MF928 <Cite id="semi-mf928" /> e na análise de bordas da ProStEK <Cite id="prostek-edge" />.
 </DiagramFigure>
 
-<DiagramFigure src="/assets/wafer-lapping.svg" alt="Lapidação de dupla face: à esquerda, o corte transversal com dois pratos girando em sentidos opostos e lama abrasiva entre eles, com três wafers no meio; à direita, acima um wafer ondulado e abaixo um wafer com faces paralelas depois da lapidação">
-Lapidação de dupla face. À esquerda, o princípio: os wafers ficam coplanares entre dois pratos que giram em sentidos opostos, e a lama abrasiva de alumina trabalha as duas faces ao mesmo tempo. À direita, o que se ganha: a ondulação do corte some e as faces ficam paralelas. Desenho do autor, a partir de Pei et al. (2005) <Cite id="pei-2005" />.
+<DiagramFigure src="/assets/wafer-lapping.svg" alt="Lapidação de dupla face em corte. À esquerda, os porta-wafers mantêm as lâminas entre dois pratos sob carga, e a lama de alumina chega às duas faces. À direita, o hachurado mostra a remoção de silício das faces onduladas.">
+Lapidação de dupla face. Os porta-wafers mantêm as lâminas no mesmo plano entre pratos que giram em sentidos opostos. A lama de alumina trabalha as duas faces. O hachurado à direita mostra o material removido para reduzir a ondulação e deixar as faces mais paralelas. Desenho esquemático do autor, a partir de Pei et al. (2005) <Cite id="pei-2005" />.
 </DiagramFigure>
 
 A lapidação, porém, tem custo: é lenta, gasta muito abrasivo, carrega e descarrega wafers à mão e deixa dano subsuperficial que precisa ser removido depois. Por isso, as linhas modernas a substituem pela retificação simultânea de duas faces (SDSG), em que um único wafer passa entre dois rebolos de diamante: mais rendimento, menos consumível, mais automação e bem menos lama descartada <Cite id="pei-2005" />.
@@ -153,18 +151,18 @@ Corte e lapidação deixam uma camada danificada (microfraturas, deformação e 
 
 O ataque ácido (HF + HNO₃ + CH₃COOH) é **isotrópico** (remove silício na mesma velocidade em todas as direções, sem olhar para a orientação do cristal) e é usado justamente para tirar a camada danificada deixada por corte, chanfro e lapidação, com remoções de poucos a algumas dezenas de micrômetros <Cite id="us-6346485" />. O ataque alcalino (KOH ou NaOH) depende da orientação do cristal e rende wafers mais planos, melhor geometria de face traseira e menos risco de deposição metálica, vantagens que o levaram a substituir o ácido na remoção de dano em muitas linhas de produção <Cite id="dyer-1989" />.
 
-<DiagramFigure src="/assets/wafer-damage-etch.svg" alt="Dois cortes transversais na mesma escala de profundidade: à esquerda, a camada danificada por corte e lapidação com microtrincas até 20 micrômetros; à direita, a mesma superfície depois do ataque, com a região removida marcada em tracejado">
-Antes e depois do ataque, na mesma escala de profundidade (em micrômetros abaixo da superfície original). O ataque ácido come o silício danificado nas duas faces até a camada de microtrincas desaparecer; o alcalino faz o mesmo, mas seguindo a orientação do cristal. Desenho do autor, a partir de US 6.346.485 e Dyer et al. (1989) <Cite id="us-6346485" /> <Cite id="dyer-1989" />.
+<DiagramFigure src="/assets/wafer-damage-etch.svg" alt="Cortes alinhados antes e depois do ataque químico. À esquerda, microtrincas partem das duas faces originais. À direita, o hachurado mostra o silício removido e as linhas azuis marcam as novas faces.">
+O ataque químico remove a camada danificada das duas faces. O hachurado marca uma remoção ilustrativa de 20 µm por face, e as linhas azuis mostram onde ficam as novas superfícies. Desenho esquemático do autor, com base na patente US 6.346.485 <Cite id="us-6346485" /> e em Dyer et al. (1989) <Cite id="dyer-1989" />.
 </DiagramFigure>
 
 ## Tratamento térmico e RTP
 
 O oxigênio dissolvido no cristal Czochralski não é inerte. Mantido por horas por volta de 450 °C, ele forma pequenos aglomerados que doam elétrons, os doadores térmicos, e desviam a resistividade do wafer do valor que se queria. O tratamento existe para desfazer isso: um recozimento rápido (**RTP**, *Rapid Thermal Processing*), com lâmpadas levando o wafer a 800–1000 °C por cerca de 10 segundos, aniquila os doadores térmicos e devolve ao cristal a resistividade que eles haviam deslocado <Cite id="tokuda-1989" /> <Cite id="stein-1986" />.
 
-O que separa o RTP do forno é o tempo. O forno levaria horas na mesma faixa; em segundos, o wafer recebe o mesmo efeito sobre os doadores sem dar tempo para o boro e o fósforo já implantados difundirem. É a esse produto "temperatura × tempo" que a indústria chama de orçamento térmico <Cite id="tokuda-1989" />.
+A exposição térmica depende da temperatura ao longo de todo o ciclo. O recozimento rápido limita o tempo em alta temperatura <Cite id="tokuda-1989" />.
 
-<DiagramFigure src="/assets/rtp-thermal-budget.svg" alt="Dois gráficos de temperatura por tempo: à esquerda, um forno que sobe a mil graus e mantém por horas; à direita, o RTP, que atinge a mesma temperatura por cerca de dez segundos, com uma faixa horizontal marcando os 450 graus onde os doadores térmicos se formam">
-Orçamento térmico. Um passo de forno se mede em horas; o RTP, em segundos. Os dois passam pela mesma faixa de temperatura, e a faixa em torno de 450 °C, marcada em laranja, é justamente onde o oxigênio do Czochralski monta os doadores térmicos. Desenho do autor, a partir de Tokuda et al. (1989) e Stein et al. (1986) <Cite id="tokuda-1989" /> <Cite id="stein-1986" />.
+<DiagramFigure src="/assets/rtp-thermal-budget.svg" alt="Dois gráficos com a mesma escala de temperatura e escalas de tempo diferentes. O patamar de forno a 450 graus Celsius dura 10 horas. No recozimento rápido, o patamar a 800 graus dura 10 segundos.">
+No ensaio de Tokuda et al., os doadores térmicos se formaram após 10 h a 450 °C, e seu sinal elétrico desapareceu após 10 s a 800 °C <Cite id="tokuda-1989-dlts" />. Os gráficos usam escalas de tempo diferentes, e as rampas tracejadas são esquemáticas. Desenho do autor, com base em Tokuda et al. (1989) <Cite id="tokuda-1989" /> e Stein et al. (1986) <Cite id="stein-1986" />.
 </DiagramFigure>
 
 ## Polimento químico-mecânico (CMP)

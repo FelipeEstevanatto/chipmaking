@@ -1,86 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
-  <title>Cross-section of the wafer surface before and after chemical etching: the microcracked layer left by slicing and lapping, and the same surface once 10 to 30 micrometres have been etched away</title>
-  <desc>Two surface cross-sections to the same depth scale: the microcracked layer after slicing and lapping, and the surface after etching 10 to 20 um away. Not to scale across the two panels.</desc>
-  <rect width="960" height="540" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="432" viewBox="0 0 960 432" role="img">
+  <title>Chemical etching removes the damaged layer from both wafer faces</title>
+  <desc>Aligned wafer sections before and after etching. Microcracks start near both original faces. After etching, the outlined and hatched bands are empty and the new faces sit deeper in the silicon. The illustrative removal is 20 micrometres per face. Most of the bulk thickness is omitted; not to scale.</desc>
+  <rect width="960" height="432" fill="#ffffff" />
   <defs>
-    <pattern id="dmg" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="9" height="9" fill="#fed7d7" />
-      <line x1="0" y1="0" x2="0" y2="9" stroke="#fed7d7" stroke-width="1.7" />
+    <pattern id="removed" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#fbd9b5" fill-opacity="0.43" />
+      <path d="M 0 0 V 8" stroke="#b7791f" stroke-width="2" />
     </pattern>
+    <linearGradient id="bulk" x2="0" y2="1">
+      <stop stop-color="#e2e8f0" />
+      <stop offset="1" stop-color="#cfd8e3" />
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#718096" />
+    </marker>
+    <path id="break" d="M 0 257 L 25 251 L 50 257 L 75 251 L 100 257 L 125 251
+                        L 150 257 L 175 251 L 200 257 L 225 251 L 250 257 L 275 251 L 300 257" />
   </defs>
   <style>
-    .h { font: 600 21px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .t { font: 600 19px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .l { font: 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .sm { font: 16.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #3d4756; }
-    .m { font: 600 16.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1a202c; }
-    .si { fill: #cfd8e3; stroke: #7d8b9c; stroke-width: 1.5; }
-    .band { fill: url(#dmg); stroke: #e53e3e; stroke-width: 1.3; }
-    .ghost { fill: none; stroke: #a0aec0; stroke-width: 1.3; stroke-dasharray: 6 4; }
-    .crack { fill: none; stroke: #c53030; stroke-width: 1.6; stroke-linejoin: round; }
-    .front { stroke: #b7791f; stroke-width: 1.6; stroke-dasharray: 7 5; }
-    .axis { stroke: #4a5568; stroke-width: 1.3; }
-    .etch { fill: none; stroke: #2b6cb0; stroke-width: 2; }
+    .h { font: 650 27px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .t { font: 650 21px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .l { font: 18px system-ui, "Segoe UI", sans-serif; fill: #1a202c; }
+    .sm { font: 16.5px system-ui, "Segoe UI", sans-serif; fill: #3d4756; }
+    .si { fill: url(#bulk); stroke: #7d8b9c; stroke-width: 1.6; }
     .lead { fill: none; stroke: #718096; stroke-width: 1.2; stroke-dasharray: 4 3; }
+    .dim { fill: none; stroke: #718096; stroke-width: 1.2; }
+    .damage { fill: #fed7d7; stroke: #e53e3e; stroke-width: 1.25; }
+    .crack { fill: none; stroke: #c53030; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .surface { stroke: #2b6cb0; stroke-width: 2.6; }
+    .cut { fill: none; stroke: #f7fafc; stroke-width: 7; }
   </style>
 
-  <text class="h" x="40" y="36">Etching away the damaged layer</text>
+  <text class="h" x="28" y="47">Etching the wafer surface</text>
+  <rect x="28" y="77" width="438" height="330" rx="12" fill="#f7fafc" stroke="#dbe3ec" />
+  <rect x="494" y="77" width="438" height="330" rx="12" fill="#f7fafc" stroke="#dbe3ec" />
+  <text class="t" x="54" y="112">After slicing and lapping</text>
+  <text class="t" x="520" y="112">After chemical etching</text>
+  <path d="M 470 251 H 490" class="dim" marker-end="url(#arrow)" />
 
-  <!-- ===================== left: before ===================== -->
-  <text class="t" x="40" y="106">After slicing and lapping</text>
+  <path class="lead" d="M 368 166 H 529 M 368 346 H 529" />
+  <rect x="64" y="166" width="300" height="180" class="si" />
+  <rect x="64" y="166" width="300" height="46" class="damage" />
+  <rect x="64" y="300" width="300" height="46" class="damage" />
+  <path class="crack" d="M 97 166 L 110 180 L 105 192 L 117 203 M 110 180 L 126 187
+                          M 172 166 L 162 182 L 174 194 L 172 202 M 162 182 L 143 190
+                          M 242 166 L 239 178 L 253 190 L 249 203
+                          M 300 166 L 286 181 L 289 195 M 286 181 L 272 189
+                          M 340 166 L 342 177 L 330 191
+                          M 123 346 L 126 332 L 109 322 L 105 313 M 126 332 L 140 324
+                          M 180 346 L 185 331 L 174 318 L 182 307
+                          M 248 346 L 234 333 L 238 318 M 234 333 L 221 326
+                          M 318 346 L 322 329 L 309 318 L 315 310 M 322 329 L 339 321" />
 
-  <line class="axis" x1="100" y1="170" x2="100" y2="290" />
-  <line class="axis" x1="94" y1="170" x2="106" y2="170" />
-  <line class="axis" x1="94" y1="210" x2="106" y2="210" />
-  <line class="axis" x1="94" y1="250" x2="106" y2="250" />
-  <line class="axis" x1="94" y1="290" x2="106" y2="290" />
-  <text class="m" x="88" y="175" text-anchor="end">0</text>
-  <text class="m" x="88" y="215" text-anchor="end">10</text>
-  <text class="m" x="88" y="255" text-anchor="end">20</text>
-  <text class="m" x="88" y="295" text-anchor="end">30</text>
+  <rect x="530" y="212" width="300" height="88" class="si" />
+  <path d="M 530 212 V 166 H 830 V 212 Z M 530 300 V 346 H 830 V 300 Z" fill="url(#removed)" />
+  <path class="lead" d="M 530 212 V 166 H 830 V 212 M 530 300 V 346 H 830 V 300" />
+  <path class="surface" d="M 530 212 H 830 M 530 300 H 830" />
+  <g class="cut">
+    <use href="#break" x="64" />
+    <use href="#break" x="530" />
+  </g>
 
-  <rect class="si" x="130" y="170" width="330" height="120" />
-  <rect class="band" x="130" y="170" width="330" height="80" />
-  <line class="front" x1="130" y1="250" x2="460" y2="250" />
+  <text class="l" x="64" y="151">Original faces</text>
+  <text class="l" x="530" y="151">Removed silicon</text>
+  <text class="l" x="79" y="242">Bulk silicon</text>
+  <text class="l" x="545" y="241">New surface</text>
+  <path class="lead" d="M 648 236 H 677 L 690 214" />
+  <text class="sm" x="64" y="378">Microcracked layers</text>
+  <path class="lead" d="M 215 371 H 232 L 243 338" />
+  <text class="sm" x="530" y="378">Bulk thickness omitted</text>
 
-  <path class="crack" d="M 180,172 L 192,198 L 184,222" />
-  <path class="crack" d="M 250,172 L 262,206 L 254,236" />
-  <path class="crack" d="M 320,172 L 334,200 L 326,230" />
-  <path class="crack" d="M 390,172 L 400,208 L 392,238" />
-  <path class="crack" d="M 210,196 L 232,190 L 244,202" />
-
-  <text class="l" x="295" y="150" text-anchor="middle">damaged layer</text>
-  <path class="lead" d="M 295,156 L 295,182" />
-
-  <text class="l" x="295" y="322" text-anchor="middle">bulk silicon</text>
-  <path class="lead" d="M 295,314 L 295,272" />
-
-  <!-- ===================== right: after ===================== -->
-  <text class="t" x="555" y="106">After the etch</text>
-
-  <line class="axis" x1="530" y1="170" x2="530" y2="290" />
-  <line class="axis" x1="524" y1="170" x2="536" y2="170" />
-  <line class="axis" x1="524" y1="210" x2="536" y2="210" />
-  <line class="axis" x1="524" y1="250" x2="536" y2="250" />
-  <line class="axis" x1="524" y1="290" x2="536" y2="290" />
-  <text class="m" x="518" y="175" text-anchor="end">0</text>
-  <text class="m" x="518" y="215" text-anchor="end">10</text>
-  <text class="m" x="518" y="255" text-anchor="end">20</text>
-  <text class="m" x="518" y="295" text-anchor="end">30</text>
-
-  <rect class="ghost" x="560" y="170" width="330" height="80" />
-  <rect class="si" x="560" y="250" width="330" height="40" />
-
-  <!-- the etchant attacks both faces and keeps going until the damage is gone -->
-  <path class="etch" d="M 620,196 L 620,232 M 615,224 L 620,234 L 625,224" />
-  <path class="etch" d="M 690,196 L 690,232 M 685,224 L 690,234 L 695,224" />
-  <path class="etch" d="M 760,196 L 760,232 M 755,224 L 760,234 L 765,224" />
-  <path class="etch" d="M 830,196 L 830,232 M 825,224 L 830,234 L 835,224" />
-
-  <text class="l" x="725" y="150" text-anchor="middle">removed by the etch</text>
-  <path class="lead" d="M 725,156 L 725,182" />
-
-  <text class="l" x="725" y="322" text-anchor="middle">new surface</text>
-  <path class="lead" d="M 725,314 L 725,252" />
-
+  <path class="dim" d="M 834 166 H 856 M 834 212 H 856 M 850 168 V 210
+                       M 834 300 H 856 M 834 346 H 856 M 850 302 V 344" />
+  <text class="l" x="864" y="195"><tspan font-weight="650">20</tspan> &#181;m</text>
+  <text class="l" x="864" y="329"><tspan font-weight="650">20</tspan> &#181;m</text>
 </svg>

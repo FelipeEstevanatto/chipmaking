@@ -123,8 +123,6 @@ For fab wafers, the goal of slicing is **flatness**. It is in photovoltaics, whi
 | SiC slurry wire | silicon carbide in mineral oil <Cite id="pv-tech-dws" /> | the whole ingot at once <Cite id="pv-tech-dws" /> | about 30% <Cite id="saimm" /> |
 | Diamond wire | diamond fixed to the wire <Cite id="pv-tech-dws" /> | the whole ingot at once <Cite id="pv-tech-dws" /> | less than SiC slurry <Cite id="pv-tech-dws" /> |
 
-The calculator starts with a solar-wafer example. Change the wafer thickness and the fraction lost to kerf to see how many slices fit in the same length of ingot.
-
 <ClientOnly>
   <KerfCalculator />
 </ClientOnly>
@@ -137,12 +135,12 @@ Contouring the edge reduces exactly that chipping and also limits edge crown (ex
 
 Then comes lapping: a batch of wafers is pressed between two metal plates rotating in opposite directions, with an alumina slurry injected between them. Because both faces are attacked at once, the operation corrects thickness, parallelism and the waviness left by the cut <Cite id="pei-2005" />.
 
-<DiagramFigure src="/assets/wafer-edge-profile.svg" alt="Cross-section of a wafer edge: above, the sharp as-cut corner with a chip and microcracks; below, the rounded and polished profile with a crown at the apex and front and back bevels">
-Edge profile. Above, the sharp corner the saw leaves behind: the corner concentrates stress, chips and holds microcracks. Below, the rounded profile (crown and bevels) which spreads the load over the whole contour and, once polished, offers no valleys to trap particles. Author's drawing, after SEMI M1 and SEMI MF928 <Cite id="semi-mf928" /> <Cite id="prostek-edge" />.
+<DiagramFigure src="/assets/wafer-edge-profile.svg" alt="Aligned radial sections through a wafer edge. At left, the sawn corner has a chip and microcracks. At right, hatching marks the silicon removed to form the bevels and rounded apex.">
+Wafer edge before and after grinding and polishing. Hatching shows the silicon removed from the corners. The apex, also called the crown, sits between the front and back bevels. Author's schematic, based on SEMI MF928 <Cite id="semi-mf928" /> and ProStEK's wafer edge analysis <Cite id="prostek-edge" />.
 </DiagramFigure>
 
-<DiagramFigure src="/assets/wafer-lapping.svg" alt="Double-side lapping: on the left, a cross-section with two plates rotating in opposite directions and abrasive slurry between them, with three wafers in the middle; on the right, a wavy wafer above and a wafer with parallel faces after lapping below">
-Double-side lapping. On the left, the principle: the wafers sit coplanar between two plates that rotate in opposite directions, and the alumina slurry works both faces at the same time. On the right, what it buys: the waviness of the cut is gone and the faces are parallel. Author's drawing, after Pei et al. (2005) <Cite id="pei-2005" />.
+<DiagramFigure src="/assets/wafer-lapping.svg" alt="Cross-section through a double-side lapping machine. At left, carriers hold wafers between two plates under load, and alumina slurry reaches both faces. At right, hatching shows silicon removed from the wavy faces.">
+Double-side lapping. Carriers keep the wafers in one plane between plates that rotate in opposite directions. Alumina slurry works both faces. Hatching on the right shows the material removed to reduce waviness and leave the faces more nearly parallel. Author's schematic, after Pei et al. (2005) <Cite id="pei-2005" />.
 </DiagramFigure>
 
 Lapping has a cost, though: it is slow, consumes a great deal of abrasive, loads and unloads wafers by hand and leaves subsurface damage that must be removed afterwards. For that reason, modern lines replace it with simultaneous double-side grinding (SDSG), in which a single wafer passes between two diamond cup wheels: higher throughput, fewer consumables, more automation and far less slurry to dispose of <Cite id="pei-2005" />.
@@ -153,18 +151,18 @@ Slicing and lapping leave a damaged layer (microfractures, strain and residual s
 
 The acid etch (HF + HNO₃ + CH₃COOH) is **isotropic** (it removes silicon at the same rate in every direction, ignoring crystal orientation) and is used precisely to strip the damaged layer left by slicing, chamfering and lapping, with removals of a few to a few tens of micrometres <Cite id="us-6346485" />. The alkaline etch (KOH or NaOH) depends on crystal orientation and yields flatter wafers, better back-side geometry and less risk of metal plating, advantages that led it to replace acid in damage removal on many production lines <Cite id="dyer-1989" />.
 
-<DiagramFigure src="/assets/wafer-damage-etch.svg" alt="Two cross-sections on the same depth scale: on the left, the layer damaged by slicing and lapping with microcracks down to 20 micrometres; on the right, the same surface after etching, with the removed region marked in dashed outline">
-Before and after the etch, on the same depth scale (in micrometres below the original surface). The acid etch eats the damaged silicon on both faces until the microcracked layer is gone; the alkaline etch does the same, but following the crystal orientation. Author's drawing, after US 6,346,485 and Dyer et al. (1989) <Cite id="us-6346485" /> <Cite id="dyer-1989" />.
+<DiagramFigure src="/assets/wafer-damage-etch.svg" alt="Aligned cross-sections before and after chemical etching. At left, microcracks start at both original faces. At right, hatching shows the silicon removed and blue lines mark the new faces.">
+Chemical etching removes the damaged layer from both faces. Hatching marks an illustrative removal of 20 µm per face, and blue lines show where the new surfaces lie. Author's schematic, based on US Patent 6,346,485 <Cite id="us-6346485" /> and Dyer et al. (1989) <Cite id="dyer-1989" />.
 </DiagramFigure>
 
 ## Thermal treatment and RTP
 
 The oxygen dissolved in a Czochralski crystal is not inert. Held for hours at around 450 °C, it forms small clusters that donate electrons, thermal donors, and pull the wafer's resistivity away from the value that was wanted. The treatment exists to undo that: a rapid anneal (**RTP**, *Rapid Thermal Processing*), with lamps taking the wafer to 800–1000 °C for about 10 seconds, annihilates the thermal donors and restores the resistivity they had shifted <Cite id="tokuda-1989" /> <Cite id="stein-1986" />.
 
-What separates RTP from a furnace is time. A furnace would take hours in the same range; in seconds the wafer gets the same effect on the donors without giving the boron and phosphorus already implanted any time to diffuse. It is this "temperature × time" product that the industry calls the thermal budget <Cite id="tokuda-1989" />.
+Thermal exposure depends on how temperature changes over the entire cycle. Rapid annealing limits the time spent at high temperature <Cite id="tokuda-1989" />.
 
-<DiagramFigure src="/assets/rtp-thermal-budget.svg" alt="Two temperature-versus-time plots: on the left, a furnace ramping to a thousand degrees and holding for hours; on the right, RTP reaching the same temperature for about ten seconds, with a horizontal band marking the 450 degrees where thermal donors form">
-Thermal budget. A furnace step is measured in hours; RTP is measured in seconds. Both pass through the same temperature range, and the band around 450 °C, shaded orange, is exactly where the Czochralski oxygen builds thermal donors. Author's drawing, after Tokuda et al. (1989) and Stein et al. (1986) <Cite id="tokuda-1989" /> <Cite id="stein-1986" />.
+<DiagramFigure src="/assets/rtp-thermal-budget.svg" alt="Two plots with a shared temperature scale and separate time scales. The furnace holds at 450 degrees Celsius for 10 hours. The rapid anneal holds at 800 degrees for 10 seconds.">
+In Tokuda et al.'s experiment, thermal donors formed after 10 h at 450 °C and their electrical signal disappeared after 10 s at 800 °C <Cite id="tokuda-1989-dlts" />. The plots use separate time scales, and the dashed ramps are schematic. Author's drawing, based on Tokuda et al. (1989) <Cite id="tokuda-1989" /> and Stein et al. (1986) <Cite id="stein-1986" />.
 </DiagramFigure>
 
 ## Chemical-mechanical polishing (CMP)
