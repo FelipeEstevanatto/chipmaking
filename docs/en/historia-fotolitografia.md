@@ -55,7 +55,7 @@ In 1995 the industry set up a committee to choose Next Generation Lithography (N
 | **Electron beam direct write** | Beam writes directly on the wafer, no mask | Discarded |
 | **157 nm (F₂)** | The last possible optical wavelength | Abandoned in 2003 |
 
-International SEMATECH's programme, created in 1996, existed precisely to narrow the options by global consensus, with reviews of technical plans, error-budget analysis, cost of ownership and schedule, plus an opinion survey at the end of each annual workshop <Cite id="sematech-ngl" />. The goal was to narrow the candidates by the end of 1997 and have pilot lines in 2002, in time for the 130/100 nm node, with production in 2004. The press nicknamed the process “the decision of the century” <Cite id="asianometry-euv" />.
+International SEMATECH's programme, created in 1996, existed precisely to narrow the options by global consensus, with reviews of technical plans, error-budget analysis, cost of ownership and schedule, plus an opinion survey at the end of each annual workshop <Cite id="sematech-ngl" />. The goal was to narrow the candidates by the end of 1997 and have pilot lines in 2002, in time for the 130/100 nm node, with production in 2004. The process was nicknamed “the decision of the century” <Cite id="asianometry-euv" />.
 
 ## The decision of the century
 
@@ -67,7 +67,7 @@ EUV was not anointed alone in 2001. EPL was abandoned because of throughput, whi
 
 ## Why the runners-up lost
 
-Proximity X-ray had no projection optics, so the mask had to be the same size as the final pattern: unworkable once features reached 100 nm. The mask must be thin so it neither absorbs nor distorts, but too thin and the X-rays pass straight through. And the smaller the features, the closer the mask has to sit to the wafer, eventually requiring gaps below 10 µm, with the wafer moving rapidly during exposure. IBM built a dedicated facility costing around US\$500 million and was already demonstrating 0.33 µm exposures in 1991, but the programme never reached commercial production <Cite id="asianometry-euv" />.
+Proximity X-ray had no projection optics, so the mask had to be the same size as the final pattern: unworkable once features reached 100 nm. The mask must be thin so it neither absorbs nor distorts, but too thin and the X-rays pass straight through. And the smaller the features, the closer the mask has to sit to the wafer, eventually requiring gaps below 10 µm, with the wafer moving rapidly during exposure. IBM commissioned its own synchrotron, a machine costing on the order of US\$25 million, and invested more than US\$1 billion in X-ray lithography by the 1990s without taking the technique to commercial production <Cite id="construction-physics-euv" />.
 
 The reason is on the record from IBM's own researchers: fab managers always prefer incremental optical improvement to a drastic technology swap, and the migration would only come when optics hit its limit <Cite id="asianometry-euv" />. X-ray never did the whole job.
 

@@ -170,7 +170,8 @@ function goTo(index: number) {
 
 /** Starts the clock. A module that already ran to its end replays from the beginning. */
 function play() {
-  if (!reduced.value && scene.progress() >= 1) goTo(stage.value)
+  if (reduced.value) return
+  if (scene.progress() >= 1) goTo(stage.value)
   playing.value = true
   stageStartedAt = performance.now()
 }
@@ -257,7 +258,7 @@ function frame(now: number) {
     }
   }
 
-  if (playing.value && now - stageStartedAt > dwell()) step(1)
+  if (!reduced.value && playing.value && now - stageStartedAt > dwell()) step(1)
 }
 
 function start() {

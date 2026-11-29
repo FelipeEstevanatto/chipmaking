@@ -99,22 +99,51 @@ function fraction(value: string): number {
   return denominator ? Number(numerator) / Number(denominator) : Number(numerator)
 }
 
+interface SymmetryTerm {
+  sign: number
+  amount: number
+  /** 0…2 for x/y/z, -1 for a constant offset. */
+  axis: number
+}
+
 /** One component of a symmetry operation, e.g. `-y`, `1/2+z`, `x-y`. */
-function applyComponent(component: string, f: Vec3): number {
+function parseComponent(component: string): SymmetryTerm[] {
   const terms = component.replace(/([+-])/g, ' $1').trim().split(/\s+/)
-  let total = 0
+  const parsed: SymmetryTerm[] = []
 
   for (const term of terms) {
     const match = /^([+-]?)([\d./]*)([xyz]?)$/.exec(term)
     if (!match || (!match[2] && !match[3])) {
       throw new Error(`crystal: unsupported symmetry term "${term}" in "${component}"`)
     }
-    const sign = match[1] === '-' ? -1 : 1
-    const amount = match[2] ? fraction(match[2]) : 1
-    total += match[3] ? sign * amount * f['xyz'.indexOf(match[3])] : sign * amount
+    parsed.push({
+      sign: match[1] === '-' ? -1 : 1,
+      amount: match[2] ? fraction(match[2]) : 1,
+      axis: match[3] ? 'xyz'.indexOf(match[3]) : -1,
+    })
   }
 
+  return parsed
+}
+
+function applyComponent(terms: SymmetryTerm[], f: Vec3): number {
+  let total = 0
+  for (const term of terms) {
+    total += term.sign * term.amount * (term.axis < 0 ? 1 : f[term.axis])
+  }
   return total
+}
+
+/** The symmetry strings are static per structure, so parse them once rather than per cell. */
+const parsedOperations = new Map<string[], SymmetryTerm[][][]>()
+
+function operationTerms(ops: string[]): SymmetryTerm[][][] {
+  let parsed = parsedOperations.get(ops)
+  if (!parsed) {
+    parsed = ops.map((op) => op.split(',').map(parseComponent))
+    parsedOperations.set(ops, parsed)
+  }
+  return parsed
 }
 
 const wrap = (value: number) => value - Math.floor(value)
@@ -126,8 +155,7 @@ const wrap = (value: number) => value - Math.floor(value)
 export function expandBasis(basis: Structure['basis'], ops: string[]): Structure['basis'] {
   const out: Structure['basis'] = []
 
-  for (const op of ops) {
-    const parts = op.split(',')
+  for (const parts of operationTerms(ops)) {
     for (const site of basis) {
       const at: Vec3 = [
         wrap(applyComponent(parts[0], site.at)),
@@ -259,20 +287,38 @@ export function buildCell(structure: Structure): BuiltCrystal {
 
 /** Bonds and bounds - everything the two builders do after the atoms are placed. */
 function assemble(structure: Structure, atoms: Atom[], outline: Edge[]): BuiltCrystal {
-  const bonds: Bond[] = []
-  for (let i = 0; i < atoms.length; i += 1) {
-    for (let j = i + 1; j < atoms.length; j += 1) {
-      const max = maxFor(structure.bonds, atoms[i].species, atoms[j].species)
-      if (max === null) continue
-      const dx = atoms[i].x - atoms[j].x
-      const dy = atoms[i].y - atoms[j].y
-      const dz = atoms[i].z - atoms[j].z
-      if (dx * dx + dy * dy + dz * dz <= max * max) bonds.push({ i, j })
-    }
-  }
-
   const species: string[] = []
   for (const atom of atoms) if (!species.includes(atom.species)) species.push(atom.species)
+
+  // The bond list has a handful of rules but the atom list can have hundreds. Resolve each species
+  // pair once, then the distance loop is a lookup by two small integers rather than a `find` with
+  // two wildcard checks per pair. -1 means "no rule", so it never passes the distance test.
+  const count = species.length
+  const limits = new Float64Array(count * count).fill(-1)
+  for (let a = 0; a < count; a += 1) {
+    for (let b = a; b < count; b += 1) {
+      const max = maxFor(structure.bonds, species[a], species[b])
+      const squared = max === null ? -1 : max * max
+      limits[a * count + b] = squared
+      limits[b * count + a] = squared
+    }
+  }
+  const indexes = new Uint8Array(atoms.length)
+  for (let i = 0; i < atoms.length; i += 1) indexes[i] = species.indexOf(atoms[i].species)
+
+  const bonds: Bond[] = []
+  for (let i = 0; i < atoms.length; i += 1) {
+    const from = atoms[i]
+    const row = indexes[i] * count
+    for (let j = i + 1; j < atoms.length; j += 1) {
+      const limit = limits[row + indexes[j]]
+      if (limit < 0) continue
+      const dx = from.x - atoms[j].x
+      const dy = from.y - atoms[j].y
+      const dz = from.z - atoms[j].z
+      if (dx * dx + dy * dy + dz * dz <= limit) bonds.push({ i, j })
+    }
+  }
 
   return { atoms, bonds, species, outline, ...bounds(atoms) }
 }
@@ -481,41 +527,59 @@ export interface Instances {
 
 /** Flat instance buffers, ready for `bufferData`. */
 export function buildInstances(crystal: BuiltCrystal, radii?: Record<string, number>): Instances {
+  // A block repeats a handful of species over hundreds of atoms and bonds. Parse each colour once
+  // and write straight into the typed arrays instead of building a temporary array per instance.
+  const styles = new Map<string, { color: Vec3; ink: Vec3; radius: number }>()
+  const styleOf = (symbol: string) => {
+    let style = styles.get(symbol)
+    if (!style) {
+      const definition = SPECIES[symbol]
+      style = {
+        color: parseColor(definition?.color ?? '#cfd8e3'),
+        ink: parseColor(definition?.ink ?? '#7d8b9c'),
+        radius: definition ? displayRadius(definition) : 0.8,
+      }
+      styles.set(symbol, style)
+    }
+    return style
+  }
+
   const atomData = new Float32Array(crystal.atoms.length * ATOM_STRIDE)
   crystal.atoms.forEach((atom, index) => {
-    const definition = SPECIES[atom.species]
-    const color = parseColor(definition?.color ?? '#cfd8e3')
-    const ink = parseColor(definition?.ink ?? '#7d8b9c')
-    atomData.set(
-      [
-        atom.x,
-        atom.y,
-        atom.z,
-        radii?.[atom.species] ?? (definition ? displayRadius(definition) : 0.8),
-        color[0],
-        color[1],
-        color[2],
-        ink[0],
-        ink[1],
-        ink[2],
-      ],
-      index * ATOM_STRIDE,
-    )
+    const style = styleOf(atom.species)
+    const o = index * ATOM_STRIDE
+    atomData[o] = atom.x
+    atomData[o + 1] = atom.y
+    atomData[o + 2] = atom.z
+    atomData[o + 3] = radii?.[atom.species] ?? style.radius
+    atomData[o + 4] = style.color[0]
+    atomData[o + 5] = style.color[1]
+    atomData[o + 6] = style.color[2]
+    atomData[o + 7] = style.ink[0]
+    atomData[o + 8] = style.ink[1]
+    atomData[o + 9] = style.ink[2]
   })
 
   const bondData = new Float32Array((crystal.bonds.length + crystal.outline.length) * BOND_STRIDE)
   crystal.bonds.forEach((bond, index) => {
     const from = crystal.atoms[bond.i]
     const to = crystal.atoms[bond.j]
-    writeBond(
-      bondData,
-      index * BOND_STRIDE,
-      [from.x, from.y, from.z],
-      [to.x, to.y, to.z],
-      parseColor(SPECIES[from.species]?.color ?? '#cfd8e3'),
-      parseColor(SPECIES[to.species]?.color ?? '#cfd8e3'),
-      BOND_RADIUS,
-    )
+    const o = index * BOND_STRIDE
+    const fromColor = styleOf(from.species).color
+    const toColor = styleOf(to.species).color
+    bondData[o] = from.x
+    bondData[o + 1] = from.y
+    bondData[o + 2] = from.z
+    bondData[o + 3] = BOND_RADIUS
+    bondData[o + 4] = to.x
+    bondData[o + 5] = to.y
+    bondData[o + 6] = to.z
+    bondData[o + 7] = fromColor[0]
+    bondData[o + 8] = fromColor[1]
+    bondData[o + 9] = fromColor[2]
+    bondData[o + 10] = toColor[0]
+    bondData[o + 11] = toColor[1]
+    bondData[o + 12] = toColor[2]
   })
 
   // The frame keeps a constant thickness on screen by scaling with the block it wraps; its outer

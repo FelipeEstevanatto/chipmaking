@@ -276,7 +276,7 @@ Ela corre sobre dois eixos. O primeiro é frequência: quanto o chip aguenta den
 
 O par Core i7-8700K e Core i7-8086K mostra o eixo inteiro. É o mesmo die Coffee Lake, com os mesmos seis núcleos e *hyper-threading*. O 8086K, porém, saiu com frequências de turbo mais altas porque a Intel reservou para ele os melhores exemplares da produção: 50 mil unidades, US\$ 75 mais caras que o 8700K <Cite id="tomshardware-8086k" />.
 
-A Silicon Lottery comprava processadores no varejo, media cada unidade antes de revender e publicava a distribuição. No lote de 8700K, 17% das unidades chegavam a 5,2 GHz; no lote de 8086K, nenhuma ficou abaixo de 5,0 GHz <Cite id="siliconlottery-stats" />.
+A Silicon Lottery comprava processadores no varejo, media cada unidade antes de revender e publicava a distribuição. No lote de 8700K, 17% das unidades chegavam a pelo menos 5,2 GHz; no lote de 8086K, nenhuma ficou abaixo de 5,0 GHz <Cite id="siliconlottery-stats" />.
 
 <ClientOnly>
   <DataChart chart="binning-bins" />

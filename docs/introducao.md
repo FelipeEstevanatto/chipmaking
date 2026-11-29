@@ -30,7 +30,7 @@ O USGS publica silício metálico e ferrossilício separadamente desde a ediçã
 
 <SourceNote label="Dados do gráfico" :ids="['usgs-mcs-2024', 'usgs-mcs-2025', 'usgs-mcs-2026']" />
 
-O silício é o segundo elemento mais abundante na crosta terrestre e pode ser minerado de diversas fontes, como óxido (sílica), na areia, no quartzo e no sílex, e como silicatos, nos feldspatos e nas micas. A rota industrial é a mineração do quartzo (SiO₂) e a sua redução carbotérmica num forno de arco.
+O silício é o segundo elemento mais abundante na crosta terrestre <Cite id="pv-mfg-polysilicon" /> e pode ser minerado de diversas fontes, como óxido (sílica), na areia, no quartzo e no sílex, e como silicatos, nos feldspatos e nas micas. A rota industrial é a mineração do quartzo (SiO₂) e a sua redução carbotérmica num forno de arco <Cite id="saimm" />.
 
 Os capítulos a seguir vão do wafer de 300 mm até estruturas de poucos nanômetros. A régua abaixo põe esses tamanhos lado a lado.
 

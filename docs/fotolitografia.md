@@ -8,7 +8,7 @@ dataAsOf: 2025
 
 A fotolitografia é a etapa que desenha o circuito no wafer. Máquinas da ASML (origem na Philips), com precisão nanométrica, alinham o wafer em equipamentos que projetam luz ultravioleta através de uma máscara (retículo) com o circuito gravado; o fotorresiste reage apenas nos pontos selecionados. Este capítulo explica a máquina de hoje; a decisão que levou até ela está em [História da fotolitografia](/historia-fotolitografia).
 
-A mesa de posicionamento do wafer pesa cerca de 15 kg e acelera com força de até 20 G, cerca de três vezes a aceleração de um carro de Fórmula 1. Ela se move com precisão de nanômetros para o multi-padrão: vários retículos em sequência, para linhas menores que as de uma única exposição. Qualquer vibração indesejada pode destruir o padrão.
+A mesa de posicionamento do wafer de um sistema EXE acelera a 8g, o dobro da de um NXE, e a mesa do retículo chega a 32g <Cite id="asml-highna" />. Ela se move com precisão de nanômetros para o multi-padrão: vários retículos em sequência, para linhas menores que as de uma única exposição. Qualquer vibração indesejada pode destruir o padrão.
 
 A própria ASML nasceu de uma *joint venture* entre a Philips e a ASM International (ASMI), em 1984, num galpão ao lado de um prédio da Philips em Eindhoven; o primeiro stepper, o PAS 2000, saiu no mesmo ano <Cite id="asml-history" />.
 
@@ -17,7 +17,7 @@ Exposição EUV em wafer, <a href="https://www.asml.com/" target="_blank" rel="n
 </DiagramFigure>
 
 <DiagramFigure src="/pdf-images/p13-1.png" alt="Diagrama de posicionamento a laser sobre granito">
-*Laser controlled positioning and a solid, vibration-suppressing granite base ensure precise alignment of the exposure chuck.*
+*O posicionamento controlado a laser e uma base sólida de granito, que absorve vibrações, garantem o alinhamento preciso do suporte de exposição.*
 </DiagramFigure>
 
 O capítulo percorre o caminho da luz, da fonte ao wafer, em dez partes:

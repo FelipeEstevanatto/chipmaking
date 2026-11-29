@@ -126,9 +126,9 @@ export const ERAS: Era[] = [
     descEn: 'Mechanical stress in the crystal lattice raises carrier mobility.',
     productsPt: 'Pentium 4 “Prescott” (2004), o primeiro processador de alto volume com silício esticado.',
     productsEn: 'The Pentium 4 “Prescott” (2004), the first high-volume processor with strained silicon.',
-    src: '/pdf-images/p16-1.png',
-    altPt: 'Fluxo de elétrons em malha de silício normal e esticada',
-    altEn: 'Electron flow in a normal versus a strained silicon lattice',
+    src: '/assets/strained-silicon.svg',
+    altPt: 'Três painéis: redes relaxadas de silício e SiGe com espaçamentos diferentes, uma camada fina de silício esticada para acompanhar o SiGe e um corte de transistor com o canal sob tensão',
+    altEn: 'Three panels: relaxed silicon and SiGe lattices at different spacings, a thin silicon layer stretched to match the SiGe spacing, and a transistor cross-section with the strained channel',
   },
   {
     year: '2007',

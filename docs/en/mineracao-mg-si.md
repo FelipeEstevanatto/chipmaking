@@ -145,7 +145,7 @@ The resulting MG-Si has a typical specification of 98.5% to 99.5% Si, with carbo
 Not everything that enters the furnace leaves as silicon. Each tonne of silicon metal produces 0.2 to 0.4 tonnes of condensed silica fume, an ultrafine dust carried by the gas and collected at the filter plant <Cite id="saimm" />. Far from being waste, silica fume has found a wide array of industrial applications <Cite id="saimm" />.
 
 <DiagramFigure src="/assets/silicon-furnace-balance.svg" alt="Per tonne of silicon metal, the furnace takes quartz, carbon reductants and 11 to 13 MWh of electricity. Metal leaves through the tap. The exhaust carries 0.2 to 0.4 tonnes of silica fume to the filter plant and can supply heat where a recovery system is fitted.">
-Selected flows per tonne of silicon metal. Filters capture the fume carried by the exhaust, and the dashed line shows heat recovery where a system is fitted <Cite id="saimm" />. Arrow widths are schematic.
+Selected flows per tonne of silicon metal. Filters capture the fume carried by the exhaust, and the dashed line shows heat recovery where a system is fitted <Cite id="saimm" />. The arrows show direction, without a quantitative scale.
 </DiagramFigure>
 
 The off-gas is the other relevant by-product. Its energy content is of the same order of magnitude as the electrical energy fed into the furnace <Cite id="saimm" />. Where heat recovery is fitted, it can supply hot water or saturated steam for heating, or superheated steam for generating electricity <Cite id="saimm" />.

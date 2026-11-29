@@ -98,7 +98,7 @@ The four wear-out mechanisms in cross-section. Interface traps shift the thresho
 
 To compare components, the industry needed a common unit. That is the **FIT** (*failure in time*), defined as one failure per 10⁹ device-hours, and whose calculation JEDEC standardises in JESD85A <Cite id="rel-jesd85a" />.
 
-The arithmetic is what makes the number usable. Since 10⁹ divided by the rate in FIT gives the **MTTF** in hours, a component at 10 FIT has an MTTF of 10⁸ h <Cite id="rel-jesd85a" />. Converting: **100,000 h** is about 11 years of continuous operation, and ten calendar years add up to 87,600 h (10 × 8,760 h). Writing the goal in hours and the failure in FIT is what lets you compare one component's rate with a customer's entire installed base.
+The arithmetic is what makes the number usable. Since 10⁹ divided by the rate in FIT gives the **MTTF** in hours, a component at 10 FIT has an MTTF of 10⁸ h <Cite id="rel-jesd85a" />. Converting: **10⁸ h** is about 11,400 years of continuous operation, and ten calendar years add up to 87,600 h (10 × 8,760 h). Writing the goal in hours and the failure in FIT is what lets you compare one component's rate with a customer's entire installed base.
 
 <ClientOnly>
   <DataChart chart="fit-to-mttf" />

@@ -122,12 +122,12 @@ const list: Citation[] = [
     short: 'RatedPower',
   },
   {
-    key: 'energy-central',
+    key: 'umg-si-paper',
     num: 15,
-    title: 'Polysilicon and semiconductor grade silicon',
-    publisher: 'Energy Central',
-    url: 'https://energycentral.com/',
-    short: 'Energy Central',
+    title: 'Polysilicon vs. upgraded metallurgical-grade silicon (UMG-Si): technology, quality and costs',
+    publisher: 'Krause & Khatib - PV Tech legacy publication (2011)',
+    url: 'https://www.pv-tech.org/wp-content/uploads/legacy-publication-pdfs/0964222789-polysilicon-vs-upgraded-metallurgicalgrade-silicon-umgsi-technology-quality-and-costs.pdf',
+    short: 'Krause & Khatib (2011)',
   },
   {
     key: 'hkmg-paper',
@@ -2384,6 +2384,14 @@ const list: Citation[] = [
     publisher: 'Y. Tokuda et al. - Journal of Materials Research, 4(2), 241–243 (1989)',
     url: 'https://doi.org/10.1557/JMR.1989.0241',
     short: 'Tokuda et al. (1989, JMR)',
+  },
+  {
+    key: 'whitehouse-chips-factsheet',
+    num: 296,
+    title: 'FACT SHEET: CHIPS and Science Act Will Lower Costs, Create Jobs, Strengthen Supply Chains, and Counter China',
+    publisher: 'The White House (9 August 2022)',
+    url: 'https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/',
+    short: 'White House (CHIPS fact sheet)',
   },
 ]
 

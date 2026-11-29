@@ -169,8 +169,10 @@ let themeObserver: MutationObserver | null = null
 let motionQuery: MediaQueryList | null = null
 
 function applyMotionPreference() {
-  if (!motionQuery || !renderer.value) return
-  renderer.value.setAutoRotate(!motionQuery.matches)
+  if (!motionQuery) return
+  const rotate = !motionQuery.matches
+  renderer.value?.setAutoRotate(rotate)
+  occupancyRenderer.value?.setAutoRotate(rotate)
 }
 
 onMounted(() => {

@@ -6,7 +6,7 @@ dataAsOf: 2025
 
 # Purificação química e polissilício
 
-O silício de grau metalúrgico ([MG-Si](/glossario)) contém impurezas metálicas e dopantes que comprometem o desempenho de semicondutores e painéis solares <Cite id="energy-central" />. Para atingir o grau de polissilício (silício policristalino de altíssima pureza), ele deve ser refinado quimicamente <Cite id="csiro" />.
+O silício de grau metalúrgico ([MG-Si](/glossario)) contém impurezas metálicas e dopantes que comprometem o desempenho de semicondutores e painéis solares <Cite id="umg-si-paper" />. Para atingir o grau de polissilício (silício policristalino de altíssima pureza), ele deve ser refinado quimicamente <Cite id="csiro" />.
 
 A matéria-prima nunca foi o gargalo: o silício é o segundo elemento mais abundante da crosta terrestre, atrás apenas do oxigênio <Cite id="pv-mfg-polysilicon" />. Todo o valor desta etapa está em separar do silício os poucos átomos de boro, fósforo e metais que arruínam um transistor ou uma célula solar, e nenhuma filtragem física dá conta disso.
 

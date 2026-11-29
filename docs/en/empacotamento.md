@@ -44,7 +44,7 @@ The die in blue appears in cross-section beneath the needles and at the correspo
 
 ### The probe card is a bespoke part
 
-Every product needs its own card. It is a set of needles or springs positioned exactly over the die's pads, and a card "may have literally a couple of thousand probes", which makes it complex and expensive to create <Cite id="cadence-kgd" />.
+Every product needs its own card. It is a set of needles or springs positioned exactly over the die's pads, and a card may have a few thousand probes, which makes it complex and expensive to create <Cite id="cadence-kgd" />.
 
 That imposes a practical limitation which often surprises.
 
@@ -98,7 +98,7 @@ The third is HBM, where the layers are thin and part strength is critical. A stu
 
 The alternatives fall into three families:
 
-- **Laser cutting** and *stealth dicing*: in stealth dicing, a laser at a wavelength that passes through silicon is focused inside the wafer, forming a modified layer; separation happens afterwards, by tape expansion. The process is completely dry, kerf-free and chip-free <Cite id="hamamatsu-stealth" />.
+- **Laser cutting** and *stealth dicing*: in stealth dicing, a laser at a wavelength that passes through silicon is focused inside the wafer, forming a modified layer; separation happens afterwards, by tape expansion. The process is completely dry, with no kerf and no chipping <Cite id="hamamatsu-stealth" />.
 - ***Laser grooving* + plasma**: the laser opens a narrow groove and the plasma deepens and separates it, with widths below 10 µm and clean edges <Cite id="imaps-plasma-dicing" />.
 - **PDBG** (*plasma dicing before grinding*): separates by plasma before thinning, which reduces contamination and cracking <Cite id="pdbg-dicing" />.
 
@@ -276,7 +276,7 @@ It runs on two axes. The first is frequency: how much the chip holds within a gi
 
 The Core i7-8700K and Core i7-8086K pair shows the whole axis. It is the same Coffee Lake die, with the same six cores and hyper-threading. The 8086K, however, shipped with higher turbo bins because Intel reserved the best examples of the run for it: 50,000 units, US\$75 more than the 8700K <Cite id="tomshardware-8086k" />.
 
-Silicon Lottery bought processors at retail, measured every unit before reselling it, and published the distribution. In the 8700K batch, 17% of units reached 5.2 GHz; in the 8086K batch, none fell below 5.0 GHz <Cite id="siliconlottery-stats" />.
+Silicon Lottery bought processors at retail, measured every unit before reselling it, and published the distribution. In the 8700K batch, 17% of units reached at least 5.2 GHz; in the 8086K batch, none fell below 5.0 GHz <Cite id="siliconlottery-stats" />.
 
 <ClientOnly>
   <DataChart chart="binning-bins" />

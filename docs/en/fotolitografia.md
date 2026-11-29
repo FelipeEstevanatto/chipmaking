@@ -8,7 +8,7 @@ dataAsOf: 2025
 
 Photolithography is the step that draws the circuit on the wafer. ASML machines (which grew out of Philips), with nanometre precision, align the wafer in equipment that projects ultraviolet light through a mask (reticle) carrying the printed circuit; the photoresist reacts only at selected points. This chapter explains today's machine; the decision that led to it is in [History of photolithography](/en/historia-fotolitografia).
 
-The wafer positioning stage weighs about 15 kg and can accelerate with a force of up to 20 G, roughly three times the acceleration of a Formula 1 car. It moves with nanometre precision for multi-patterning: several reticles in sequence, for lines smaller than a single exposure allows. Any unwanted vibration can destroy the pattern.
+The wafer stage of an EXE system accelerates at 8g, twice as fast as an NXE's, and the reticle stage reaches 32g <Cite id="asml-highna" />. It moves with nanometre precision for multi-patterning: several reticles in sequence, for lines smaller than a single exposure allows. Any unwanted vibration can destroy the pattern.
 
 ASML itself began as a *joint venture* between Philips and ASM International (ASMI) in 1984, in a shed next to a Philips building in Eindhoven; its first stepper, the PAS 2000, was launched the same year <Cite id="asml-history" />.
 

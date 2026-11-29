@@ -30,7 +30,7 @@ The USGS has published silicon metal and ferrosilicon separately since the 2024 
 
 <SourceNote label="Chart data" :ids="['usgs-mcs-2024', 'usgs-mcs-2025', 'usgs-mcs-2026']" />
 
-Silicon is the second most abundant element in the Earth's crust and can be mined from many sources, as oxide (silica) in sand, quartz and flint, and as silicates in feldspar and mica. The industrial route is mining quartz (SiO₂) and reducing it with carbon in an arc furnace.
+Silicon is the second most abundant element in the Earth's crust <Cite id="pv-mfg-polysilicon" /> and can be mined from many sources, as oxide (silica) in sand, quartz and flint, and as silicates in feldspar and mica. The industrial route is mining quartz (SiO₂) and reducing it with carbon in an arc furnace <Cite id="saimm" />.
 
 The chapters that follow go from the 300 mm wafer down to features a few nanometres wide. The ruler below puts those sizes side by side.
 

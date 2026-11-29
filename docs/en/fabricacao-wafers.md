@@ -49,7 +49,7 @@ Czochralski published the method in 1918, two years late because of the war <Cit
 
 ### From germanium to silicon
 
-On 1 October 1948, Gordon Teal and John Little at Bell Labs assembled improvised equipment (mounted on wheels, so it could be hidden in a closet at the end of each night) and pulled the first monocrystalline germanium crystals <Cite id="nae-teal" /> <Cite id="chm-grown-junction" />. The gain was immediate: with no grain boundaries, minority carriers crossed the material without being trapped, and transistors became far more uniform. William Shockley called it "the most important scientific development in the semiconductor field in the early days" <Cite id="chm-grown-junction" />.
+In 1948, Gordon Teal and John Little at Bell Labs assembled improvised equipment (mounted on wheels, so it could be hidden in a closet at the end of each night) and pulled the first monocrystalline germanium crystals <Cite id="nae-teal" /> <Cite id="chm-grown-junction" />. The gain was immediate: with no grain boundaries, minority carriers crossed the material without being trapped, and transistors became far more uniform. William Shockley called it "the most important scientific development in the semiconductor field in the early days" <Cite id="chm-grown-junction" />.
 
 The next step was silicon, a far more hostile material. The melt has to be contained in a quartz crucible (graphite contaminates it) and pulled under a controlled atmosphere, because molten silicon oxidises on contact with air. Between 1951 and 1952, Teal and technician Ernest Buehler solved both problems and announced the first silicon crystals and the first p-n junction grown inside one of them <Cite id="teal-buehler-1952" />. It is that arrangement (quartz, inert atmosphere, a rotating seed) that the industry still uses today.
 
@@ -190,7 +190,7 @@ Standardised **RCA** cleaning <Cite id="kern-1990" />:
 The wet bench where etches and cleans happen: chemical tanks, exhaust, and cascade rinsing. KristianMolhave, <a href="https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg" target="_blank" rel="noopener noreferrer">WetEtchBench</a> (CC BY 2.5), Wikimedia Commons.
 </DiagramFigure>
 
-After Marangoni or isopropyl alcohol (IPA) drying, the wafers go through optical metrology (Laser Surface Scanning System) to detect surface defects and count particles. Finally, wafers that need special layers go through epitaxial growth (EPI) by chemical vapour deposition (CVD) before being vacuum-packed under a clean atmosphere (cleanroom class 1/10) for shipment to fabs (semiconductor factories).
+After Marangoni or isopropyl alcohol (IPA) drying, the wafers go through optical metrology (Laser Surface Scanning System, laser-beam scattering) to detect surface defects and count particles. Finally, wafers that need special layers go through epitaxial growth (EPI) by chemical vapour deposition (CVD) before being vacuum-packed under a clean atmosphere (cleanroom class 1/10) for shipment to fabs (semiconductor factories).
 
 ## Solar wafers
 
@@ -212,7 +212,7 @@ The Czochralski process described above, by contrast, is a batch process taking 
 
 ### Solar wafer thickness
 
-This is the most visible difference. Extracting the electrical power needs only about 100 µm of silicon: light does not require more material than that <Cite id="saimm" />. In practice the photovoltaic industry works with wafers below 200 µm <Cite id="saimm" />. The 2023 standard was already 150 µm for p-type monocrystalline wafers, with n-type wafers about 5 to 10 µm thinner <Cite id="itrpv-2024" />, against the 700 to 800 µm typical of fab wafers.
+This is the most visible difference. Extracting the electrical power needs only about 100 µm of silicon: light does not require more material than that <Cite id="saimm" />. In practice the photovoltaic industry works with wafers below 200 µm <Cite id="saimm" />. The 2023 standard was already 150 µm for monocrystalline wafers <Cite id="itrpv-2024" />, against the 700 to 800 µm typical of fab wafers.
 
 The savings run across the entire chain. The crystalline wafer accounts for nearly half of the final module cost, and the wafer manufacturing step for about 30% of that cost <Cite id="saimm" />.
 

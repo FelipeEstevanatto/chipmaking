@@ -266,8 +266,8 @@ export const CHARTS: Record<string, ChartSpec> = {
       { pt: 'Seca (O₂), 1.000 °C', en: 'Dry (O₂), 1,000 °C', color: '#f6ad55', data: [17, 31, 54, 91, 121, 146, 190, 228, 261] },
     ],
     caption: {
-      pt: 'Espessura do óxido calculada pelo modelo de Deal–Grove, sem óxido inicial, com as constantes de Arrhenius tabeladas na apostila de oxidação do curso EE212 de Stanford. É um cálculo do modelo; as curvas são previstas. A oxidação úmida cresce de cinco a oito vezes mais rápido nestas temperaturas, e todas as curvas desaceleram quando a difusão pelo óxido passa a ditar o ritmo.',
-      en: 'Oxide thickness computed with the Deal–Grove model, with no initial oxide, using the Arrhenius constants tabulated in the Stanford EE212 oxidation handout. It is a model calculation; every curve is predicted. Wet oxidation grows five to eight times faster at these temperatures, and every curve slows once diffusion through the oxide sets the pace.',
+      pt: 'Espessura do óxido calculada pelo modelo de Deal–Grove, sem óxido inicial, com as constantes de Arrhenius tabeladas na apostila de oxidação do curso EE212 de Stanford. É um cálculo do modelo; as curvas são previstas. A oxidação úmida cresce de cinco a onze vezes mais rápido nestas temperaturas, e todas as curvas desaceleram quando a difusão pelo óxido passa a ditar o ritmo.',
+      en: 'Oxide thickness computed with the Deal–Grove model, with no initial oxide, using the Arrhenius constants tabulated in the Stanford EE212 oxidation handout. It is a model calculation; every curve is predicted. Wet oxidation grows five to eleven times faster at these temperatures, and every curve slows once diffusion through the oxide sets the pace.',
     },
     sourceIds: ['deal-grove-1965', 'stanford-ee212-oxidation'],
     slug: 'deal-grove-oxidation',
@@ -590,8 +590,8 @@ export const CHARTS: Record<string, ChartSpec> = {
       { pt: 'Ponto de ebulição', en: 'Boiling point', color: '#805ad5', data: [8.4, 12.6, 31.8, 57] },
     ],
     caption: {
-      pt: 'Os pontos de ebulição que a destilação fracionada explora. O TCS fica a cerca de 25 °C de cada vizinho, mas o diclorossilano e o tricloreto de boro ficam a 4 °C um do outro, e é isso que torna difícil limpar o boro do diclorossilano.',
-      en: 'The boiling points that fractional distillation exploits. TCS sits about 25 °C from each neighbour, but dichlorosilane and boron trichloride sit 4 °C apart, which is what makes boron hard to clean out of dichlorosilane.',
+      pt: 'Os pontos de ebulição que a destilação fracionada explora. O TCS fica a 23 °C do diclorossilano e a 25 °C do tetracloreto de silício, mas o diclorossilano e o tricloreto de boro ficam a 4 °C um do outro, e é isso que torna difícil limpar o boro do diclorossilano.',
+      en: 'The boiling points that fractional distillation exploits. TCS sits 23 °C from dichlorosilane and 25 °C from silicon tetrachloride, but dichlorosilane and boron trichloride sit 4 °C apart, which is what makes boron hard to clean out of dichlorosilane.',
     },
     sourceIds: ['jarkin-2021-part2', 'icsc-tcs', 'icsc-stc'],
     slug: 'chlorosilane-boiling-points',

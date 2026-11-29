@@ -116,7 +116,6 @@ onMounted(async () => {
           : {
               type: logY.value ? 'logarithmic' : 'linear',
               beginAtZero: !logY.value,
-              min: logY.value ? undefined : undefined,
               title: { display: !!spec.yLabel.en, text: text(spec.yLabel) },
             },
       },

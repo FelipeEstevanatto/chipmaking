@@ -98,7 +98,7 @@ Esse é todo o conteúdo informacional do notch: orientação. A norma também d
 
 ### O que o diâmetro informa
 
-Diâmetro e espessura caminham juntos, porque a lâmina precisa continuar rígida conforme cresce. Valores nominais da SEMI M1, todos com tolerância de ±20 µm <Cite id="semi-m1" />:
+Diâmetro e espessura caminham juntos, porque a lâmina precisa continuar rígida conforme cresce. Valores nominais da SEMI M1 <Cite id="semi-m1" />:
 
 | Diâmetro | Espessura nominal | Fiducial |
 | --- | --- | --- |
@@ -128,7 +128,7 @@ Um wafer virgem e polido é um espelho cinza. Um wafer que já passou pela litog
 
 A oferta de wafers é muito concentrada, e a maior parte da capacidade líder está no Japão. Na pesquisa anual de participação de mercado da Nikkei, a Shin-Etsu aparece em primeiro com 26,3% e a SUMCO em segundo com 17,8%, 44,1% somados, à frente dos fornecedores seguintes <Cite id="nikkei-wafer-share" />.
 
-Circula com frequência que as duas teriam "60% do mercado". Os dados da pesquisa apontam para 44,1% em unidades, e para pouco mais da metade do volume de 300 mm <Cite id="nikkei-wafer-share" /> <Cite id="wafer-market" />, não 60%. O que não está em dúvida é a concentração: as três empresas seguintes vêm de Taiwan, Alemanha e Coreia do Sul e, somadas, chegam a 31,9% <Cite id="nikkei-wafer-share" />. As cinco maiores respondem, portanto, por cerca de três quartos de tudo.
+Circula com frequência que as duas teriam "60% do mercado". A pesquisa da Nikkei aponta 44,1% em unidades <Cite id="nikkei-wafer-share" />; a IMARC estima pouco mais da metade do volume de 300 mm <Cite id="wafer-market" />, não 60%. O que não está em dúvida é a concentração: as três empresas seguintes vêm de Taiwan, Alemanha e Coreia do Sul e, somadas, chegam a 31,9% <Cite id="nikkei-wafer-share" />. As cinco maiores respondem, portanto, por cerca de três quartos de tudo.
 
 Não há espaço real para um entrante novo, e as barreiras se acumulam há décadas: o cristal é difícil de puxar, a especificação é implacável e a qualificação de um fornecedor por uma fab leva anos.
 

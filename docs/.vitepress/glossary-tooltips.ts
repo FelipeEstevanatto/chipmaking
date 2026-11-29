@@ -57,13 +57,15 @@ interface Match {
 function selectMatches(
   content: string,
   terms: TooltipTerm[],
+  patterns: RegExp[][],
   spent: Set<string>,
 ): Match[] | null {
   const candidates: Match[] = []
 
-  for (const term of terms) {
-    for (const spelling of term.spellings) {
-      const found = termPattern(spelling).exec(content)
+  for (let i = 0; i < terms.length; i += 1) {
+    const term = terms[i]
+    for (const foundPattern of patterns[i]) {
+      const found = foundPattern.exec(content)
       if (!found) continue
       candidates.push({
         index: found.index,
@@ -99,9 +101,10 @@ function rewriteTextToken(
   state: CoreState,
   token: MdToken,
   terms: TooltipTerm[],
+  patterns: RegExp[][],
   spent: Set<string>,
 ): MdToken[] | null {
-  const chosen = selectMatches(token.content, terms, spent)
+  const chosen = selectMatches(token.content, terms, patterns, spent)
   if (!chosen) return null
 
   const out: MdToken[] = []
@@ -142,6 +145,9 @@ export function glossaryTooltips(md: MarkdownIt) {
 
     const terms = tooltipTerms(relativePath.startsWith('en/'))
     if (!terms.length) return
+    // One RegExp per spelling for the whole document instead of one per token: the rule visits
+    // every text run of every chapter, so compiling them inside the loop dominates this pass.
+    const patterns = terms.map((term) => term.spellings.map(termPattern))
 
     const spent = new Set<string>()
     let inHeading = false
@@ -167,7 +173,7 @@ export function glossaryTooltips(md: MarkdownIt) {
 
         // Link text is skipped: wrapping an anchor's own label would nest `<abbr>` inside `<a>`.
         if (child.type === 'text' && linkDepth === 0) {
-          const replacement = rewriteTextToken(state, child, terms, spent)
+          const replacement = rewriteTextToken(state, child, terms, patterns, spent)
           if (replacement) {
             rewritten.push(...replacement)
             continue

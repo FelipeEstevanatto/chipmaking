@@ -98,7 +98,7 @@ Os quatro mecanismos de desgaste em corte. As armadilhas na interface deslocam a
 
 Para comparar componentes, a indústria precisou de uma unidade comum. É o **FIT** (*failure in time*), definido como uma falha por 10⁹ horas-dispositivo, e cujo cálculo é padronizado pela JEDEC na JESD85A <Cite id="rel-jesd85a" />.
 
-A aritmética é o que torna o número utilizável. Como 10⁹ dividido pela taxa em FIT dá o **MTTF** em horas, um componente de 10 FIT tem MTTF de 10⁸ h <Cite id="rel-jesd85a" />. Convertendo: **100.000 h** são cerca de 11 anos de operação contínua, e dez anos de calendário somam 87.600 h (10 × 8.760 h). Escrever a meta em horas e a falha em FIT é o que permite comparar a taxa de um único componente com toda a base instalada de um cliente.
+A aritmética é o que torna o número utilizável. Como 10⁹ dividido pela taxa em FIT dá o **MTTF** em horas, um componente de 10 FIT tem MTTF de 10⁸ h <Cite id="rel-jesd85a" />. Convertendo: **10⁸ h** são cerca de 11.400 anos de operação contínua, e dez anos de calendário somam 87.600 h (10 × 8.760 h). Escrever a meta em horas e a falha em FIT é o que permite comparar a taxa de um único componente com toda a base instalada de um cliente.
 
 <ClientOnly>
   <DataChart chart="fit-to-mttf" />

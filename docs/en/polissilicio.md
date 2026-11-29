@@ -6,7 +6,7 @@ dataAsOf: 2025
 
 # Chemical purification and polysilicon
 
-Metallurgical-grade silicon ([MG-Si](/en/glossario)) contains metallic and dopant impurities that compromise the performance of semiconductors and solar panels <Cite id="energy-central" />. To reach polysilicon grade (polycrystalline silicon of very high purity), it must be chemically refined <Cite id="csiro" />.
+Metallurgical-grade silicon ([MG-Si](/en/glossario)) contains metallic and dopant impurities that compromise the performance of semiconductors and solar panels <Cite id="umg-si-paper" />. To reach polysilicon grade (polycrystalline silicon of very high purity), it must be chemically refined <Cite id="csiro" />.
 
 The raw material was never the bottleneck: silicon is the second most abundant element in the Earth's crust, behind oxygen only <Cite id="pv-mfg-polysilicon" />. All of the value in this step lies in separating from the silicon the few atoms of boron, phosphorus and metals that ruin a transistor or a solar cell, and no physical filtration can do that job.
 
@@ -267,7 +267,7 @@ Seven orders of magnitude separate the metal that leaves the furnace from the cl
 
 | Element | MG-Si (ppm) | Solar grade (ppm) | Polycrystalline solar grade | Electronic grade (ppm) |
 | --- | --- | --- | --- | --- |
-| **Si** (mass fraction) | 99 % | 99.9999 % | 99.99999 % | 99.999999999 % |
+| **Si** (mass fraction) | 99% | 99.9999% | 99.99999% | 99.999999999% |
 | Fe | 2,000–3,000 | < 0.3 | - | < 0.01 |
 | Al | 1,500–4,000 | < 0.1 | - | < 0.0008 |
 | Ca | 500–600 | < 0.1 | - | < 0.003 |

@@ -18,7 +18,7 @@ O capítulo da [fotolitografia](/fotolitografia) mostra como um desenho é impre
 Os sete módulos, numerados na ordem em que este capítulo os trata. Os lotes circulam entre eles pelo sistema de transporte da fábrica, e a receita decide o caminho, de modo que o wafer volta dezenas de vezes à maioria dos módulos. A litografia está destacada porque tem capítulo próprio, e a metrologia porque é ela que mede o resultado. Diagrama do autor; os números do centro são os do texto abaixo.
 </DiagramFigure>
 
-O laço tem sete módulos. Seis têm seção neste capítulo, na ordem em que o wafer os visita. O sétimo, a litografia, tem [capítulo próprio](/fotolitografia), porque é ali que está a maior parte da dificuldade de escala.
+O laço tem sete módulos. Seis têm seção neste capítulo, na ordem em que o wafer os visita. O sétimo, a litografia, tem [capítulo próprio](/fotolitografia), porque é ali que está a maior parte da dificuldade de escala:
 
 1. [Oxidação térmica](#oxidacao-termica): o silício fabricando o próprio isolante.
 2. [Deposição](#deposicao): acrescentar um filme.

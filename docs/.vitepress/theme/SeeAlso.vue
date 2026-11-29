@@ -11,18 +11,23 @@ interface SeeAlsoLink {
   cite?: string
 }
 
-withDefaults(
-  defineProps<{
-    title?: string
-    links: SeeAlsoLink[]
-  }>(),
-  { title: 'Veja também' },
-)
+import { useIsEnglish } from './locale'
+
+const props = defineProps<{
+  title?: string
+  links: SeeAlsoLink[]
+}>()
+
+const isEnglish = useIsEnglish()
+
+function resolvedTitle() {
+  return props.title || (isEnglish.value ? 'See also' : 'Veja também')
+}
 </script>
 
 <template>
-  <nav class="see-also" :aria-label="title">
-    <p class="see-also-title">{{ title }}</p>
+  <nav class="see-also" :aria-label="resolvedTitle()">
+    <p class="see-also-title">{{ resolvedTitle() }}</p>
     <ul>
       <li v-for="link in links" :key="link.href">
         <a :href="withBase(link.href)">{{ link.text }}</a><template v-if="link.note"> - {{ link.note }}</template><Cite v-if="link.cite" :id="link.cite" />

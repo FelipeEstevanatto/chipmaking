@@ -98,7 +98,7 @@ That is the notch's entire informational payload: orientation. The standard also
 
 ### What the diameter tells you
 
-Diameter and thickness move together, because the slice has to stay stiff as it grows. Nominal SEMI M1 values, all with a ±20 µm tolerance <Cite id="semi-m1" />:
+Diameter and thickness move together, because the slice has to stay stiff as it grows. Nominal SEMI M1 values <Cite id="semi-m1" />:
 
 | Diameter | Nominal thickness | Fiducial |
 | --- | --- | --- |
@@ -128,7 +128,7 @@ A virgin, polished wafer is a grey mirror. A wafer that has been through lithogr
 
 Wafer supply is highly concentrated, and most of the leading capacity is in Japan. In Nikkei's annual market-share survey, Shin-Etsu ranks first with 26.3% and SUMCO second with 17.8%, 44.1% combined, ahead of the next suppliers <Cite id="nikkei-wafer-share" />.
 
-It is frequently claimed that the two hold "60% of the market". The survey data point to 44.1% by units, and to just over half of 300 mm volume <Cite id="nikkei-wafer-share" /> <Cite id="wafer-market" />, not 60%. What is not in doubt is the concentration: the next three companies come from Taiwan, Germany and South Korea and together account for 31.9% <Cite id="nikkei-wafer-share" />. The top five therefore supply roughly three quarters of everything.
+It is frequently claimed that the two hold "60% of the market". Nikkei's survey puts the two at 44.1% by units <Cite id="nikkei-wafer-share" />; IMARC estimates just over half of 300 mm volume <Cite id="wafer-market" />, not 60%. What is not in doubt is the concentration: the next three companies come from Taiwan, Germany and South Korea and together account for 31.9% <Cite id="nikkei-wafer-share" />. The top five therefore supply roughly three quarters of everything.
 
 There is no real room for a new entrant, and the barriers have been stacking up for decades: the crystal is hard to pull, the specification is unforgiving, and qualifying a supplier at a fab takes years.
 

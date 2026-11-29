@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import Cite from './Cite.vue'
 import { getCitation, USGS_MCS_YEARS, usgsMcsUrl } from './citations'
+import { useIsEnglish } from './locale'
 
 const props = withDefaults(
   defineProps<{
@@ -9,11 +10,16 @@ const props = withDefaults(
     usgsMcs?: boolean
   }>(),
   {
-    label: 'Fontes',
     ids: () => [],
     usgsMcs: false,
   },
 )
+
+const isEnglish = useIsEnglish()
+
+function resolvedLabel() {
+  return props.label || (isEnglish.value ? 'Sources' : 'Fontes')
+}
 
 function resolvedCites() {
   return props.ids.map((id) => getCitation(id)).filter((c): c is NonNullable<typeof c> => !!c)
@@ -22,7 +28,7 @@ function resolvedCites() {
 
 <template>
   <p class="source-note">
-    <span class="source-note-label">{{ label }}:</span>
+    <span class="source-note-label">{{ resolvedLabel() }}:</span>
     <template v-if="usgsMcs">
       <template v-for="(year, index) in USGS_MCS_YEARS" :key="year">
         <a

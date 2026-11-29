@@ -67,7 +67,7 @@ O EUV não foi ungido sozinho em 2001. O EPL foi abandonado por produtividade, o
 
 ## Por que os concorrentes perderam
 
-No raio X por proximidade, sem óptica de projeção, a máscara precisa ter o mesmo tamanho do padrão final: inviável quando os traços chegaram a 100 nm. A máscara tem de ser fina para não absorver nem distorcer, mas fina demais e os raios X a atravessam. E quanto menores os traços, mais perto a máscara precisa ficar do wafer, chegando a exigir folgas abaixo de 10 µm, com o wafer se movendo rapidamente durante a exposição. A IBM construiu uma instalação dedicada de cerca de US\$ 500 milhões e já demonstrava exposições de 0,33 µm em 1991, mas o programa nunca chegou à produção comercial <Cite id="asianometry-euv" />.
+No raio X por proximidade, sem óptica de projeção, a máscara precisa ter o mesmo tamanho do padrão final: inviável quando os traços chegaram a 100 nm. A máscara tem de ser fina para não absorver nem distorcer, mas fina demais e os raios X a atravessam. E quanto menores os traços, mais perto a máscara precisa ficar do wafer, chegando a exigir folgas abaixo de 10 µm, com o wafer se movendo rapidamente durante a exposição. A IBM encomendou o próprio síncrotron, um equipamento da ordem de US\$ 25 milhões, e investiu mais de US\$ 1 bilhão em litografia por raios X até os anos 1990 sem levar a técnica à produção comercial <Cite id="construction-physics-euv" />.
 
 A razão está registrada pelos próprios pesquisadores da IBM: gestores de fábrica sempre preferem a melhoria incremental do óptico a uma troca drástica de tecnologia, e a migração só viria quando a óptica atingisse o limite <Cite id="asianometry-euv" />. O raio X nunca fez o serviço completo.
 

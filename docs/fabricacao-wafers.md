@@ -49,7 +49,7 @@ Czochralski publicou o método em 1918, com dois anos de atraso causado pela gue
 
 ### Do germânio ao silício
 
-Em 1.º de outubro de 1948, Gordon Teal e John Little, na Bell Labs, montaram um equipamento improvisado (sobre rodas, para escondê-lo num armário ao fim de cada noite) e puxaram os primeiros cristais monocristalinos de germânio <Cite id="nae-teal" /> <Cite id="chm-grown-junction" />. O ganho foi imediato: sem fronteiras de grão, os portadores minoritários atravessavam o material sem serem capturados, e os transistores ficaram muito mais uniformes. William Shockley chamou aquilo de "o desenvolvimento científico mais importante do início do semicondutor" <Cite id="chm-grown-junction" />.
+Em 1948, Gordon Teal e John Little, na Bell Labs, montaram um equipamento improvisado (sobre rodas, para escondê-lo num armário ao fim de cada noite) e puxaram os primeiros cristais monocristalinos de germânio <Cite id="nae-teal" /> <Cite id="chm-grown-junction" />. O ganho foi imediato: sem fronteiras de grão, os portadores minoritários atravessavam o material sem serem capturados, e os transistores ficaram muito mais uniformes. William Shockley chamou aquilo de "o desenvolvimento científico mais importante do início do semicondutor" <Cite id="chm-grown-junction" />.
 
 O passo seguinte foi o silício, bem mais hostil. O banho precisa ser contido num cadinho de quartzo (a grafita contamina) e puxado sob atmosfera controlada, porque o silício fundido oxida em contato com o ar. Entre 1951 e 1952, Teal e o técnico Ernest Buehler resolveram as duas coisas e anunciaram os primeiros cristais de silício e a primeira junção p-n crescida dentro de um deles <Cite id="teal-buehler-1952" />. É esse arranjo (quartzo, atmosfera inerte, semente girando) que a indústria usa até hoje.
 
@@ -212,7 +212,7 @@ Já o Czochralski, descrito acima, é um processo em batelada que leva cerca de 
 
 ### Espessura do wafer solar
 
-Aqui está a diferença mais visível. Para extrair a potência elétrica, bastam cerca de 100 µm de silício: a luz não precisa de mais material que isso <Cite id="saimm" />. Na prática, a indústria fotovoltaica trabalha com lâminas abaixo de 200 µm <Cite id="saimm" />. O padrão de 2023 já era de 150 µm para lâminas monocristalinas do tipo p, com as do tipo n cerca de 5 a 10 µm mais finas <Cite id="itrpv-2024" />, contra os 700 a 800 µm típicos dos wafers de fab.
+Aqui está a diferença mais visível. Para extrair a potência elétrica, bastam cerca de 100 µm de silício: a luz não precisa de mais material que isso <Cite id="saimm" />. Na prática, a indústria fotovoltaica trabalha com lâminas abaixo de 200 µm <Cite id="saimm" />. O padrão de 2023 já era de 150 µm para lâminas monocristalinas <Cite id="itrpv-2024" />, contra os 700 a 800 µm típicos dos wafers de fab.
 
 A economia percorre a cadeia inteira. O wafer cristalino responde por quase metade do custo final do módulo, e a etapa de fabricação do wafer por cerca de 30% desse custo <Cite id="saimm" />.
 
