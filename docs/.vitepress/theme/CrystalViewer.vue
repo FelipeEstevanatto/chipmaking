@@ -653,14 +653,23 @@ const choose = (next: Structure) => {
 }
 
 .crystal-viewer__occupancy:fullscreen {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto auto auto;
   gap: 0.75rem;
   padding: 1.5rem;
   background: var(--vp-c-bg-soft);
 }
 
+/* The panel is the whole screen, so the cell takes all the room the percentage and model line
+   leave it. Capping the width by the viewport height kept the picture a square in the middle. */
 .crystal-viewer__occupancy:fullscreen .crystal-viewer__stage {
-  width: min(100%, calc(100vh - 14rem));
-  margin: 0 auto;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  aspect-ratio: auto;
+  border: 0;
+  border-radius: 0;
 }
 
 .crystal-viewer__occupancy:fullscreen .crystal-viewer__fill {
