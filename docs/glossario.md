@@ -5,7 +5,7 @@ description: Siglas e termos da cadeia do silício, com links para os capítulos
 
 # Glossário
 
-As siglas abaixo aparecem **expandidas na primeira vez** que surgem em cada capítulo. Passe o cursor sobre o termo sublinhado, no computador, para ver o significado; no celular, consulte a tabela abaixo. A lista completa, com o capítulo que aprofunda cada um, está aqui.
+Digite uma sigla ou parte de um termo na busca. A tabela mostra o significado e o capítulo que explica o termo. A busca aceita palavras sem acento.
 
 <GlossaryTable />
 

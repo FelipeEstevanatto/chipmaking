@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="470" viewBox="0 0 520 470" role="img">
+<title>Iron and boron in silicon, in parts per million</title>
+<desc>Two logarithmic axes share a scale. Blue segments show ranges in metallurgical silicon. Open circles mark upper bounds for electronic grade, with arrows toward lower values. Each grid interval is a factor of ten.</desc>
+<rect width="520" height="470" fill="#ffffff"/>
+<defs>
+<marker id="a285e61" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#285e61"/></marker>
+</defs>
+<style>
+.label {font:17px system-ui,sans-serif}
+.t {font:700 18px system-ui,sans-serif}
+.lead {fill:none;stroke:#718096;stroke-width:1.2;stroke-dasharray:5 4}
+</style>
+<text x="260" y="33" fill="#2d3748" text-anchor="middle" class="t">Impurities in silicon (ppm)</text>
+<rect x="6" y="50" width="508" height="199" rx="12" fill="#f0f4f8"/>
+<text x="24" y="79" fill="#2d3748" text-anchor="start" class="t">Iron (Fe)</text>
+<path d="M44 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="44" y="235" fill="#2d3748" text-anchor="middle" class="label">0.0001</text>
+<path d="M98 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<path d="M152 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="152" y="235" fill="#2d3748" text-anchor="middle" class="label">0.01</text>
+<path d="M206 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<path d="M260 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="260" y="235" fill="#2d3748" text-anchor="middle" class="label">1</text>
+<path d="M314 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<path d="M368 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="368" y="235" fill="#2d3748" text-anchor="middle" class="label">100</text>
+<path d="M422 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<path d="M476 93v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="476" y="235" fill="#2d3748" text-anchor="middle" class="label">10000</text>
+<path d="M44 212H476" stroke="#718096" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<text x="50" y="115" fill="#2c5282" text-anchor="start" class="t">MG-Si</text>
+<text x="470" y="115" fill="#2c5282" text-anchor="end" class="t">2000&#8211;3000</text>
+<path d="M438.26 131H447.76" stroke="#2c5282" stroke-width="10" fill="none" stroke-linejoin="round"/>
+<text x="470" y="174" fill="#285e61" text-anchor="end" class="t">Electronic grade</text>
+<text x="50" y="174" fill="#285e61" text-anchor="start" class="t">&lt; 0.01</text>
+<path d="M152.0 192H45" stroke="#285e61" stroke-width="2.5" fill="none" marker-end="url(#a285e61)"/>
+<circle cx="152.0" cy="192" r="5" fill="white" stroke="#285e61" stroke-width="1.5"/>
+<rect x="6" y="260" width="508" height="199" rx="12" fill="#f0f4f8"/>
+<text x="24" y="289" fill="#2d3748" text-anchor="start" class="t">Boron (B)</text>
+<path d="M44 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="44" y="445" fill="#2d3748" text-anchor="middle" class="label">0.0001</text>
+<path d="M98 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<path d="M152 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="152" y="445" fill="#2d3748" text-anchor="middle" class="label">0.01</text>
+<path d="M206 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<path d="M260 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="260" y="445" fill="#2d3748" text-anchor="middle" class="label">1</text>
+<path d="M314 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<path d="M368 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="368" y="445" fill="#2d3748" text-anchor="middle" class="label">100</text>
+<path d="M422 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<path d="M476 303v119" stroke="#cbd5e0" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="476" y="445" fill="#2d3748" text-anchor="middle" class="label">10000</text>
+<path d="M44 422H476" stroke="#718096" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<text x="50" y="325" fill="#2c5282" text-anchor="start" class="t">MG-Si</text>
+<text x="470" y="325" fill="#2c5282" text-anchor="end" class="t">40&#8211;80</text>
+<path d="M346.51 341H362.77" stroke="#2c5282" stroke-width="10" fill="none" stroke-linejoin="round"/>
+<text x="470" y="384" fill="#285e61" text-anchor="end" class="t">Electronic grade</text>
+<text x="50" y="384" fill="#285e61" text-anchor="start" class="t">&lt; 0.0002</text>
+<path d="M60.26 402H26" stroke="#285e61" stroke-width="2.5" fill="none" marker-end="url(#a285e61)"/>
+<circle cx="60.26" cy="402" r="5" fill="white" stroke="#285e61" stroke-width="1.5"/>
+</svg>

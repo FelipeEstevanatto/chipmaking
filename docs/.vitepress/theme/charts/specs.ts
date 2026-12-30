@@ -51,8 +51,8 @@ export const CHARTS: Record<string, ChartSpec> = {
       },
     ],
     caption: {
-      pt: 'Materiais semicondutores no plano gap de banda × constante de rede. O silício fica no canto de gap estreito e rede grande, vizinho do germânio, que perdeu a disputa por causa do óxido nativo.',
-      en: 'Semiconductor materials on the band gap × lattice constant plane. Silicon sits in the narrow-gap, large-lattice corner, next to germanium, which lost the race over its native oxide.',
+      pt: 'O eixo horizontal mostra a constante de rede. No eixo vertical, o silício (Si) fica acima do germânio (Ge) porque tem um gap de banda maior.',
+      en: 'The horizontal axis shows the lattice constant. Silicon (Si) sits above germanium (Ge) on the vertical axis because it has a wider band gap.',
     },
     sourceIds: ['elem-ioffe', 'wbg-ioffe-sic', 'wbg-ioffe-gan', 'elem-sze'],
     slug: 'band-gap',

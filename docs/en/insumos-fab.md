@@ -1,23 +1,19 @@
 ---
 title: Fab consumables
-description: What a semiconductor fab consumes besides silicon (photoresist, mask, slurry, gases and ultrapure water) and why that list is as silent a chokepoint as quartz.
+description: How a fab uses photoresist, masks, polishing slurry, gases and ultrapure water.
 dataAsOf: 2025
 ---
 
 # Fab consumables
 
-The wafer is this site's protagonist: it travels through the [fab](/en/na-fab), receives layers, is exposed in [photolithography](/en/fotolitografia) and leaves as a chip. But none of those steps happens in a materials vacuum: the fab consumes, for every wafer, a set of chemicals and gases whose supply chain has exactly the same pattern as the Spruce Pine chokepoint described in [mining and MG-Si](/en/mineracao-mg-si).
+In [photolithography](/en/fotolitografia), light changes the chemistry of the photoresist <Cite id="asml-microchip-process" />. For each material the [fab](/en/na-fab) uses, identify which operation needs it and how contamination could affect the wafer.
 
-This page is about the inputs other than silicon that decide whether silicon becomes a product.
-
-The chapter follows the fab consumables in six items:
-
-1. [Chemically amplified photoresist](#chemically-amplified-photoresist): the chemical that light modifies, and the amplification that makes it sensitive.
-2. [The mask, which is also optics](#the-mask-which-is-also-optics): why it stops being transparent.
-3. [The CMP slurry](#the-cmp-slurry): the suspension that combines chemical attack and mechanical removal.
-4. [Gases and neon](#gases-and-neon): the gas lithography needs and the dependency it creates.
-5. [Ultrapure water](#ultrapure-water): the highest-volume input and the limits it demands.
-6. [Why this list is a chokepoint](#why-this-list-is-a-chokepoint): why switching any of them to another supplier is costly.
+1. [Chemically amplified photoresist](#chemically-amplified-photoresist)
+2. [The mask, which is also optics](#the-mask-which-is-also-optics)
+3. [The CMP slurry](#the-cmp-slurry)
+4. [Gases and neon](#gases-and-neon)
+5. [Ultrapure water](#ultrapure-water)
+6. [Why this list is a chokepoint](#why-this-list-is-a-chokepoint)
 
 The text follows that order.
 
@@ -57,7 +53,7 @@ The two defects a slurry has to be tuned against: dishing of a wide copper line 
 
 DUV lithography excimer lasers need neon in the gas mixture, and recovering that gas became an engineering project inside the fab as its cost rose <Cite id="fabm-neon-2017" />.
 
-The episode that exposed the dependency was the 2022 invasion of Ukraine. The country supplied about half of the world's neon and, over the previous decade, up to 90% of US neon imports, a legacy of Soviet steelmaking, and the interruption of the purification plants turned a gas nobody monitored into a supply-chain risk item <Cite id="usitc-neon-2022" />. The share was already falling as buyers diversified: a USITC model put Ukraine at 70% of world neon in 2014 and 50% in 2021 <Cite id="usitc-neon-pe-2022" />, and a later USITC paper gave 25 to 30% of the world's purified neon <Cite id="usitc-taiwan-2023" />.
+The 2022 invasion of Ukraine disrupted neon purification in a country that supplied about half the world’s neon <Cite id="usitc-neon-2022" />. The share was already falling as buyers diversified: a USITC model put Ukraine at 70% of world neon in 2014 and 50% in 2021 <Cite id="usitc-neon-pe-2022" />, and a later USITC paper gave 25 to 30% of the world's purified neon <Cite id="usitc-taiwan-2023" />.
 
 The pattern repeats: a cheap input, barely visible, irreplaceable in the short term and produced as a by-product of another industry. It is the same design as the Spruce Pine quartz and the Chinese share of polysilicon, both covered in [the chokepoint map](/en/gargalos).
 

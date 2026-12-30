@@ -6,16 +6,12 @@ dataAsOf: 2026
 
 # Preços e valor
 
-Os capítulos anteriores contam o silício em quilos, graus de pureza e nanômetros. Esta página conta a mesma cadeia em dinheiro, porque é o preço que decide onde cada etapa é feita, quem sobrevive a uma queda e por que existe a concentração geográfica de que trata o [mapa dos gargalos](/gargalos).
+Antes de comparar dois preços, confira a unidade e o que está à venda. O preço de um quilo de silício e o de um chip pronto incluem etapas diferentes. Use a [geografia dos fornecedores](/gargalos) para identificar quem participa de cada etapa.
 
-O exercício tem uma virtude e um limite. A virtude é que o preço é o resumo mais compacto de uma cadeia industrial: ele já contém energia, rendimento, capital e risco. O limite é que nem todos os degraus são públicos, e a página diz quais não são em vez de preencher a lacuna com um número redondo.
-
-A página sobe a cadeia em quatro passos:
-
-1. [A escada](#a-escada): o preço em cada degrau, do MG-Si ao chip pronto.
-2. [O degrau de commodity](#o-degrau-de-commodity): o polissilício, o único degrau com ciclo de preço público.
-3. [O degrau que não se publica](#o-degrau-que-nao-se-publica): o wafer processado.
-4. [Do quilo ao milímetro quadrado](#do-quilo-ao-milimetro-quadrado): o custo por transistor como unidade final.
+1. [A escada](#a-escada)
+2. [O degrau de commodity](#o-degrau-de-commodity)
+3. [O degrau que não se publica](#o-degrau-que-nao-se-publica)
+4. [Do quilo ao milímetro quadrado](#do-quilo-ao-milimetro-quadrado)
 
 As seções seguem essa ordem.
 
@@ -32,7 +28,7 @@ As seções seguem essa ordem.
 | Montagem, teste e empacotamento | % do valor do chip pronto | **cerca de 10%** (SIA/BCG estima **6%**) | <Cite id="cset-packaging" /> |
 | Projeto + fabricação de front-end | % do valor do chip pronto | **cerca de 45%** | <Cite id="cset-packaging" /> |
 
-A massa encolhe a cada degrau. Um quilo de silício metalúrgico vira menos de um quilo de polissilício, que vira uma lâmina de algumas centenas de gramas, que vira um chip de alguns gramas. O preço por unidade de massa sobe em ordens de grandeza.
+Para medir a variação do preço do polissilício, compare as duas linhas em dólares por quilo. Para comparar módulos, confira também a moeda, o ano e a potência de referência.
 
 A maior parte do valor, porém, não está no material. Projeto e front-end somam cerca de 45% do valor de um chip pronto. A etapa de montagem e teste, tratada em [empacotamento](/empacotamento), fica perto de 10%. O próprio material semicondutor é uma fração menor ainda <Cite id="cset-packaging" />.
 
@@ -60,9 +56,13 @@ A consequência prática é uma regra de leitura: quando um degrau é apresentad
 
 A unidade final da cadeia não é massa nem área: é o custo por porta lógica, ou por transistor. Ela decide se vale a pena encolher o transistor.
 
-O capítulo de [evolução dos transistores](/transistores) mostra que o "número do nó" deixou de medir uma dimensão física: hoje é nome de geração <Cite id="ieee-node" />. O preço seguiu o mesmo caminho: como a densidade já não dobra a cada geração, o custo por transistor passou a depender de quantas funções cabem no mesmo passo de metal.
+O capítulo de [evolução dos transistores](/transistores) mostra que o "número do nó" deixou de medir uma dimensão física: hoje é nome de geração <Cite id="ieee-node" />.
 
-Por isso, o valor da cadeia migrou para os extremos: o projeto, que decide a arquitetura, e a ferramenta, que decide o que é possível fabricar. Os dois são o assunto do [mapa dos gargalos](/gargalos).
+Compare o nome de cada nó com o comprimento da porta no gráfico. Para estimar o custo por transistor, ainda é preciso saber quanto custa processar o wafer, quantas pastilhas funcionam e quantos transistores há em cada uma.
+
+<ClientOnly>
+  <DataChart chart="node-name-vs-dimensions" />
+</ClientOnly>
 
 <SourceNote :ids="['saimm', 'bernreuter-pork-cycle', 'trendforce-2025', 'itrs-2015-test', 'cset-packaging', 'fraunhofer-pv-report', 'ieee-node']" />
 

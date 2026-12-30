@@ -3,11 +3,11 @@
   <desc>Two transistors side by side: an aluminium gate with source and drain overlap, and a self-aligned polysilicon gate whose edges line up with the junction.</desc>
   <rect width="800" height="400" fill="#ffffff" />
   <style>
-    .lbl { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .inv { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; }
-    .head { font: 600 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .bad { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #c53030; }
-    .good { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2f855a; }
+    .lbl { font: 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .inv { font: 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; }
+    .pt { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .bad { font: 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #c53030; }
+    .good { font: 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2f855a; }
     .si { fill: #cbd5e0; stroke: #a0aec0; stroke-width: 1; }
     .nplus { fill: #2b6cb0; stroke: #2c5282; stroke-width: 1; }
     .metal { fill: #2d3748; stroke: #1a202c; stroke-width: 1; }
@@ -18,8 +18,8 @@
     .divider { stroke: #cbd5e0; stroke-width: 1.5; stroke-dasharray: 6 5; }
   </style>
 
-  <text class="head" x="235" y="44" text-anchor="middle">Al gate: overlap</text>
-  <text class="head" x="585" y="44" text-anchor="middle">Self-aligned Si gate</text>
+  <text class="pt" x="235" y="44" text-anchor="middle">Al gate: overlap</text>
+  <text class="pt" x="585" y="44" text-anchor="middle">Self-aligned Si gate</text>
   <line class="divider" x1="420" y1="60" x2="420" y2="285" />
 
   <!-- ================= LEFT: aluminium gate, oversized ================= -->
@@ -49,5 +49,5 @@
 
   <line class="align" x1="525" y1="196" x2="525" y2="266" />
   <line class="align" x1="645" y1="196" x2="645" y2="266" />
-  <text class="good" x="585" y="308" text-anchor="middle">edges aligned, no overlap</text>
+  <text class="good" x="585" y="308" text-anchor="middle">Aligned edges</text>
 </svg>

@@ -92,7 +92,7 @@ docs/en/                  os mesmos capítulos em inglês
 docs/.vitepress/          config, tema, glossário, citações, specs de gráfico
 docs/public/assets/       esquemas SVG e fotos
 docs/public/data/         CSV gerado das séries
-docs/public/pdf-images/   figuras extraídas do PDF
+.temp/pdf-images/         figuras extraídas do PDF para revisão, fora do site
 scripts/                  audits, exportação de dados, geradores de SVG
 audit/                    prompt de auditoria e achados da revisão de conteúdo
 ```

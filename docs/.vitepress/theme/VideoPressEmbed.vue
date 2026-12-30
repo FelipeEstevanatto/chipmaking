@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useIsEnglish } from './locale'
 import { computed } from 'vue'
 
 /**
@@ -23,6 +24,8 @@ const src = computed(() => {
   })
   return `https://videopress.com/embed/${props.id}?${params.toString()}`
 })
+
+const isEnglish = useIsEnglish()
 </script>
 
 <template>
@@ -35,4 +38,9 @@ const src = computed(() => {
       loading="lazy"
     />
   </div>
+  <p class="video-source">
+    <a :href="`https://videopress.com/embed/${id}`" target="_blank" rel="noopener noreferrer">
+      {{ title }} · {{ isEnglish ? 'Watch on VideoPress' : 'Ver no VideoPress' }}
+    </a>
+  </p>
 </template>

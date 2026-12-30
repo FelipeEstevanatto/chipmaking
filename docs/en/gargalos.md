@@ -6,14 +6,12 @@ dataAsOf: 2026
 
 # The chokepoint map
 
-This site describes the silicon chain step by step, and the geographical facts ended up scattered: the quartz from [Spruce Pine](/en/mineracao-mg-si#spruce-pine), [Chinese](/en/polissilicio#the-chinese-ascent) polysilicon, [Japanese](/en/estrutura-wafers#who-makes-the-wafers) wafers, [single-source](/en/historia-fotolitografia) lithography. This page puts the pieces into one table and asks the question they do not ask separately: what stops in the world if each of these points stops?
+Pick a production step on the map and identify its suppliers. If one stops shipping, which factories lose access to an input? Compare how concentrated the supply of quartz, polysilicon, wafers and lithography equipment is.
 
-The page goes through four points:
-
-1. [The map](#the-map): who dominates each step and how concentrated it is.
-2. [The money of policy](#the-money-of-policy): what the US, the EU and China committed in response.
-3. [Export control](#export-control-is-an-engineered-chokepoint): the chokepoint created by rule.
-4. [Why concentration is not an accident](#why-concentration-is-not-an-accident): the forces that keep each step in few hands.
+1. [The map](#the-map)
+2. [The money of policy](#the-money-of-policy)
+3. [Export control](#export-control-is-an-engineered-chokepoint)
+4. [Why concentration is not an accident](#why-concentration-is-not-an-accident)
 
 The sections follow that order.
 
@@ -27,7 +25,7 @@ The sections follow that order.
   <ChokepointMap />
 </ClientOnly>
 
-Neon is the case that best illustrates the pattern, because it is not a silicon material at all: it is a noble gas left over from air separation, purified in a few plants whose feedstock comes largely from Russian steelmaking. When the invasion of Ukraine interrupted those plants in 2022, the industry discovered it depended on a by-product nobody monitored <Cite id="usitc-neon-2022" />, and began designing neon recovery and recycling inside the fab itself <Cite id="fabm-neon-2017" />. The pattern is the same as the Spruce Pine chokepoint: a cheap, barely visible and short-term irreplaceable input.
+In 2022, the invasion of Ukraine disrupted production at neon purification plants that supplied the chip industry <Cite id="usitc-neon-2022" />. Engineers were already studying how to recover neon used in photolithography in 2017 <Cite id="fabm-neon-2017" />.
 
 Packaging, the last step before the chip is sold, is concentrated as well. In 2020 four of the six advanced-packaging firms with a named share were in Taiwan, and Taiwanese firms held nearly half of the world's advanced-packaging capacity <Cite id="cset-packaging" />.
 

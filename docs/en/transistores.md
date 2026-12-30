@@ -30,10 +30,16 @@ The [timeline](/en/linha-do-tempo) gathers these same generations into one inter
 <TransistorFacts year="1960" />
 
 <DiagramFigure src="/assets/mosfet-planar.svg" alt="Isometric view of a planar MOSFET: the silicon in front of the active area is cut away, so the front face of the slab is a section through source, channel and drain, with the aluminium gate crossing over the gate oxide">
-Channel, gate, source and drain in the plane of the wafer: the structure lithography had to draw in one pass. The silicon in front of the active area is cut away, so the front face of the slab is a section through source, channel and drain that leaves the channel's side wall in view. It is a drawing device, because a real wafer surface is flat. On the other three sides the field silicon meets the active area flush. The cut at the gate's front corner shows the gate oxide in section and the channel surface; the aluminium gate overlaps both diffusions, the alignment margin that the self-aligned gate would remove in 1968. Drawn by the author, from ASML.
+Follow the channel from source to drain along the front face. The cut at the corner of the aluminium gate exposes the thin oxide separating it from the channel. Author’s schematic based on ASML, not to scale <Cite id="asml-gaa" />.
 </DiagramFigure>
 
-The original planar transistors (MOSFET, *Metal-Oxide-Semiconductor Field-Effect Transistor*), consolidated in the 1960s after Kahng and Atalla at Bell Labs, sustained Moore's Law for decades. The channel, the gate electrode, the source and the drain all sit in the two-dimensional plane of the wafer. Kahng and Atalla built the first working MOSFET in 1959 and demonstrated it in 1960 <Cite id="chm-mosfet" />; the device had a 20 µm gate and a 100 nm gate oxide, and a 10 µm version followed the same year <Cite id="semiconductor-scale" />. For comparison, the gate of Intel's 2011 “22 nm” FinFET measured 26 nm <Cite id="ieee-node" />. In five decades that dimension shrank about eight hundredfold. Below the 28 nm node, the proximity of source and drain degraded the gate's control, producing short-channel effects (SCE) and leakage through quantum tunnelling.
+In a planar MOSFET (*metal-oxide-semiconductor field-effect transistor*), the channel forms near the silicon surface between the source and drain. The voltage on the gate above the oxide controls current through the channel <Cite id="utah-mosfet" />.
+
+Kahng and Atalla at Bell Labs built the first working MOSFET in 1959 and demonstrated it in 1960 <Cite id="chm-mosfet" />. The gate was 20 µm long and the oxide was 100 nm thick. A version with a 10 µm gate followed that year <Cite id="semiconductor-scale" />.
+
+The FinFET Intel introduced in 2011 had a gate length of 26 nm. The “22 nm” in the process name identified the technology generation <Cite id="ieee-node" />. To compare gate lengths, convert the original 20 µm to nanometres and divide by 26. The original gate was about 800 times as long.
+
+As the source and drain move closer together, the gate loses some control over the current. These short-channel effects prompted the change in geometry discussed in the FinFET section <Cite id="asml-gaa" />.
 
 In practice this generation powered pocket calculators and the first home microcomputers: the NMOS 6502 family, for instance, drove the Apple II, the Commodore 64 and the NES.
 
@@ -126,7 +132,7 @@ The first high-volume processor with strained silicon was the Pentium 4 “Presc
 <TransistorFacts year="2007" />
 
 <DiagramFigure src="/assets/hkmg-gate-stack.svg" alt="Cross-sections of two gate stacks on the same surface: left, a thin SiO₂ under polysilicon with tunnelling arrows crossing the oxide; right, a thin interfacial oxide under a thicker high-k film under a metal electrode">
-Left, the SiO₂ gate with polysilicon: the thin oxide lets carriers tunnel through, the red arrows. Right, a thin <strong>interfacial oxide</strong> under the <strong>high-k</strong> film, under a metal electrode. The stack is physically thicker, with the same equivalent oxide thickness (<strong>EOT</strong> of <strong>1.0 nm</strong> at the 45 nm node), and it is the physical thickness that pushes direct tunnelling down.
+On the left, red arrows show tunnelling through the thin oxide. On the right, hafnium oxide allows a thicker insulating layer to reduce leakage while keeping the same capacitance. Schematic, not to scale <Cite id="hkmg-paper" />.
 </DiagramFigure>
 
 With the gate oxide already too thin to hold back tunnelling, leakage became the obstacle to scaling; the answer came in 2007, at the 45 nm node, by trading SiO₂ and polysilicon for a hafnium-based high-k dielectric and metal electrodes <Cite id="intel-45nm" />.
@@ -153,13 +159,15 @@ Ivy Bridge (22 nm, April 2012) was the first high-volume product <Cite id="intel
 
 <TransistorFacts year="2012" />
 
-While the rest of the industry moved to FinFET, FD-SOI took a different route, reviving the SOI idea with an ultra-thin silicon film (~7 nm) on an ultra-thin BOX (~25 nm) <Cite id="st-fdsoi-utbb" />. With the film that thin the channel becomes fully depleted (no “floating body” effects as in partially depleted SOI) and a back plane under the BOX allows body bias to raise or lower the threshold voltage on the fly. In practice this lets a circuit spend energy only when it needs performance, which is valuable in IoT, RF and automotive designs.
+In the 28 nm FD-SOI process described by STMicroelectronics, the channel lies in a 7 nm film of silicon on top of 25 nm of buried oxide (BOX) <Cite id="st-fdsoi-utbb" />.
+
+The film is thin enough for the gate to deplete it of mobile carriers all the way down to the oxide. A voltage applied below the oxide also affects the channel. Designers use this back bias to adjust the threshold voltage, trading switching speed against leakage current <Cite id="st-fdsoi-utbb" />.
 
 <DiagramFigure src="/assets/fdsoi.svg" alt="Comparison of partially depleted SOI with a floating body against FD-SOI with an ultra-thin body and BOX, raised source and drain, and a back plane">
-Left, partially depleted SOI with a floating body; right, FD-SOI (ultra-thin body and BOX), with raised source and drain and the back plane that takes the body bias.
+Compare the silicon beneath the two gates. On the left a neutral region remains below the channel. On the right the depletion region reaches the buried oxide. Thicknesses are exaggerated for clarity.
 </DiagramFigure>
 
-The commercial platforms came from STMicroelectronics (28 nm) and GlobalFoundries (22FDX). The best-known case is the Google Nest Mini, whose Synaptics AS-370 SoC was identified in a teardown as built on 22FDX <Cite id="techinsights-22fdx" />. The technology also underpins BLE MCUs, Wi-Fi cameras and GNSS SoCs, with dozens of designs already in mass production <Cite id="verisilicon-fdsoi" />.
+The commercial platforms came from STMicroelectronics (28 nm) and GlobalFoundries (22FDX). The best-known case is the Google Nest Mini, whose Synaptics AS-370 SoC was identified in a teardown as built on 22FDX <Cite id="techinsights-22fdx" />. VeriSilicon lists examples including Bluetooth Low Energy microcontrollers, Wi-Fi security cameras and satellite navigation chips <Cite id="verisilicon-fdsoi" />.
 
 ## 2022: GAAFET (gate-all-around / nanosheets)
 

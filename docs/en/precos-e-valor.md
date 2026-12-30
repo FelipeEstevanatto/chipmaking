@@ -6,16 +6,12 @@ dataAsOf: 2026
 
 # Prices and value
 
-The earlier chapters count silicon in kilograms, purity grades and nanometres. This page counts the same chain in money, because price is what decides where each step is done, who survives a downturn, and why the geographic concentration the [chokepoint map](/en/gargalos) covers exists.
+Before comparing prices, check the unit and what the buyer gets. A kilogram of silicon and a finished chip include different stages of production. Use the [supplier map](/en/gargalos) to find out who supplies each stage.
 
-The exercise has one virtue and one limit. The virtue is that price is the most compact summary of an industrial chain: it already contains energy, yield, capital and risk. The limit is that not every rung is public, and the page says which ones are not rather than filling the gap with a round number.
-
-The page climbs the chain in four steps:
-
-1. [The ladder](#the-ladder): the price at each rung, from MG-Si to the finished chip.
-2. [The commodity rung](#the-commodity-rung): polysilicon, the one rung with a public price cycle.
-3. [The rung nobody publishes](#the-rung-nobody-publishes): the processed wafer.
-4. [From kilogram to square millimetre](#from-kilogram-to-square-millimetre): cost per transistor as the final unit.
+1. [The ladder](#the-ladder)
+2. [The commodity rung](#the-commodity-rung)
+3. [The rung nobody publishes](#the-rung-nobody-publishes)
+4. [From kilogram to square millimetre](#from-kilogram-to-square-millimetre)
 
 The sections follow that order.
 
@@ -32,7 +28,7 @@ The sections follow that order.
 | Assembly, test and packaging | % of finished chip value | **about 10%** (SIA/BCG estimate **6%**) | <Cite id="cset-packaging" /> |
 | Design + front-end fabrication | % of finished chip value | **about 45%** | <Cite id="cset-packaging" /> |
 
-Mass shrinks at every rung. A kilogram of metallurgical silicon becomes less than a kilogram of polysilicon, which becomes a wafer of a few hundred grams, which becomes a chip of a few grams. The price per unit of mass rises by orders of magnitude.
+To measure the change in polysilicon prices, compare the two rows in dollars per kilogram. For modules, check the currency, year and power rating as well.
 
 Most of the value, however, is not in the material. Design and front-end together account for about 45% of a finished chip's value. The assembly and test step, which this site covers in [packaging](/en/empacotamento), sits near 10%. The semiconductor material itself is a smaller fraction still <Cite id="cset-packaging" />.
 
@@ -60,9 +56,13 @@ The practical consequence is a reading rule: when a rung is presented as a close
 
 The chain's final unit is neither mass nor area: it is the cost per logic gate, or per transistor. That decides whether shrinking the transistor pays.
 
-The [transistor evolution](/en/transistores) chapter shows that the "node number" stopped measuring a physical dimension: today it is a generation name <Cite id="ieee-node" />. Price followed the same path: since density no longer doubles every generation, cost per transistor now depends on how many functions fit into the same metal pitch.
+The [transistor evolution](/en/transistores) chapter shows that the "node number" stopped measuring a physical dimension: today it is a generation name <Cite id="ieee-node" />.
 
-For that reason, the chain's value migrated to its two extremes: design, which decides the architecture, and the tool, which decides what can be built. Both are the subject of the [chokepoint map](/en/gargalos).
+Compare each node name with the gate length in the chart. To estimate cost per transistor, you also need the processing cost per wafer, the number of working dies and the transistor count per die.
+
+<ClientOnly>
+  <DataChart chart="node-name-vs-dimensions" />
+</ClientOnly>
 
 <SourceNote label="Sources" :ids="['saimm', 'bernreuter-pork-cycle', 'trendforce-2025', 'itrs-2015-test', 'cset-packaging', 'fraunhofer-pv-report', 'ieee-node']" />
 

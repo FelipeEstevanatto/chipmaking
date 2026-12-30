@@ -7,7 +7,7 @@ description: USGS, Bernreuter and ASML sources, wafer papers and further reading
 
 ## Numbered references
 
-In footnote style: each **\[n\]** in the text points to the entry below, and the numbering is fixed, in order of entry into the list. A new source goes at the end, with the next number. Where a URL exists, the title links directly to the source.
+Each bracketed number in a chapter links to the corresponding entry here. Select a linked title to open the source. Use the browser’s Back button to return to your place in the chapter.
 
 <RefList />
 
@@ -27,6 +27,8 @@ Annual USGS series for silicon metal and ferrosilicon; the 2024–2026 editions,
 - [Intel's 0.09-micron Process - More Details Emerge](https://web.archive.org/web/20250325085840/https://www.anandtech.com/show/964/3) - AnandTech (archive).
 
 ## Video content
+
+A 360° tour of an Intel fab by Intel Newsroom <Cite id="intel-tour-video" />.
 
 <YouTubeEmbed id="CPmMfasVxbY" title="Intel 360° fab tour" />
 

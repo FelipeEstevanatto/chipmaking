@@ -8,25 +8,23 @@ dataAsOf: 2024
 
 # Na fab: como um wafer vira um chip
 
-No fim da [fabricação de wafers](/fabricacao-wafers) existe uma lâmina de silício com a pureza certa, a orientação cristalina certa e uma superfície plana a menos de um nanômetro, ainda sem nenhum dispositivo.
-
-O capítulo da [fotolitografia](/fotolitografia) mostra como um desenho é impresso nessa lâmina. Este trata dos processos em volta da impressão, que acrescentam material, removem, dopam e medem.
+A [fabricação de wafers](/fabricacao-wafers) termina com uma lâmina polida. Para acompanhar a formação de um circuito, escolha uma camada e observe o que cada máquina acrescenta, remove ou mede.
 
 ## A fabricação é um laço
 
 <DiagramFigure src="/assets/fab-loop.svg" alt="Sete módulos de processo numerados (oxidação, deposição, litografia, corrosão, implantação, planarização e metrologia) em volta de um centro de transporte de lotes, cada um ligado a ele por uma seta de mão dupla; o centro traz de 600 a mais de 1.100 etapas e um tempo de ciclo de cerca de 40 dias em 28 nm a 80 a 85 dias em 7 nm">
-Os sete módulos, numerados na ordem em que este capítulo os trata. Os lotes circulam entre eles pelo sistema de transporte da fábrica, e a receita decide o caminho, de modo que o wafer volta dezenas de vezes à maioria dos módulos. A litografia está destacada porque tem capítulo próprio, e a metrologia porque é ela que mede o resultado. Diagrama do autor; os números do centro são os do texto abaixo.
+Siga as setas de ida e volta entre os módulos e o sistema de transporte. Um lote pode voltar à litografia para desenhar outra camada. O centro do esquema mostra a contagem de etapas e a duração do ciclo <Cite id="semieng-cycle-time" />.
 </DiagramFigure>
 
-O laço tem sete módulos. Seis têm seção neste capítulo, na ordem em que o wafer os visita. O sétimo, a litografia, tem [capítulo próprio](/fotolitografia), porque é ali que está a maior parte da dificuldade de escala:
+A lista dá a ordem de leitura. A receita de cada camada determina a ordem das visitas às máquinas.
 
-1. [Oxidação térmica](#oxidacao-termica): o silício fabricando o próprio isolante.
-2. [Deposição](#deposicao): acrescentar um filme.
-3. [Litografia](/fotolitografia): imprimir o desenho, em capítulo separado.
-4. [Corrosão](#corrosao): remover material onde o desenho deixou aberto.
-5. [Implantação iônica](#implantacao-ionica): colocar dopantes numa profundidade escolhida.
-6. [Planarização](#planarizacao): polir a superfície para que a camada seguinte possa ser impressa.
-7. [Metrologia](#metrologia): medir o resultado e corrigir os wafers seguintes.
+1. [Oxidação térmica](#oxidacao-termica)
+2. [Deposição](#deposicao)
+3. [Litografia](/fotolitografia)
+4. [Corrosão](#corrosao)
+5. [Implantação iônica](#implantacao-ionica)
+6. [Planarização](#planarizacao)
+7. [Metrologia](#metrologia)
 
 <ClientOnly>
   <FabProcess />
@@ -34,7 +32,7 @@ O laço tem sete módulos. Seis têm seção neste capítulo, na ordem em que o 
 
 Duas seções fora do laço fecham o capítulo: [interconexão](#interconexao), que constrói a fiação, e [rendimento](#rendimento), que mede quantos dies funcionam.
 
-O wafer é processado em ciclo: passa pela litografia, volta para um forno, volta para a litografia, desce para um reator de plasma e sobe de novo. Um processo avançado pode ter de 600 a mais de 1.000 etapas, com fluxos de 5 nm citados acima de 1.100 <Cite id="semieng-cycle-time" />. A Hitachi High-Tech, que fabrica os equipamentos de inspeção, descreve o mesmo processo como 400 a 600 etapas ocupando um a dois meses <Cite id="hitachi-metrology" />. As duas contagens diferem porque medem coisas diferentes (uma conta passos de receita, a outra conta visitas a equipamentos), e onde uma etapa termina e a próxima começa é uma convenção.
+O wafer é processado em ciclo: passa pela litografia, volta para um forno, volta para a litografia, desce para um reator de plasma e sobe de novo. Um processo avançado pode ter de 600 a mais de 1.000 etapas, com fluxos de 5 nm citados acima de 1.100 <Cite id="semieng-cycle-time" />. A Hitachi High-Tech, que fabrica os equipamentos de inspeção, descreve o mesmo processo como 400 a 600 etapas ocupando um a dois meses <Cite id="hitachi-metrology" />.
 
 As fábricas se planejam com outra métrica, os dias por camada de máscara. A média fica entre 1 e 1,5 dia por camada, e as melhores fábricas chegam a 0,8 dia <Cite id="semieng-cycle-time" />. Como o número de máscaras cresce com o nó, o tempo total cresce junto:
 
@@ -50,7 +48,7 @@ As fábricas se planejam com outra métrica, os dias por camada de máscara. A m
 Os wafers circulam em lotes, e o lote padrão é de 25 wafers <Cite id="semieng-cycle-time" />. Às vezes os lotes são redistribuídos entre si para nivelar a carga dos equipamentos.
 
 <DiagramFigure src="/assets/wafer-cassette-200mm.jpg" alt="Um cassete vazio de plástico escuro para wafers de 200 mm, com fileiras de ranhuras paralelas nas duas paredes internas">
-Um cassete para wafers de 200 mm (8 polegadas): as ranhuras paralelas de cada parede mantêm os wafers em pé e separados. 邱鈺乾, <a href="https://commons.wikimedia.org/wiki/File:8_inch_cassette.JPG" target="_blank" rel="noopener noreferrer">8 inch cassette</a> (CC BY-SA 3.0), Wikimedia Commons.
+As ranhuras nas paredes do cassete mantêm os wafers de 200 mm separados durante o transporte. 邱銘乾, <a href="https://commons.wikimedia.org/wiki/File:8_inch_cassette.JPG" target="_blank" rel="noopener noreferrer">8 inch cassette</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 A litografia é o módulo que mais recebe o wafer. Um fluxo de 32/28 nm usava 38 exposições de litografia, das quais 15 de imersão; um fluxo de 22/20 nm usava 52 exposições, com 31 de imersão e 11 passos de multipadronagem <Cite id="semieng-litho-layers" />. O número exato depende do nó e do fabricante.
@@ -122,7 +120,7 @@ A ALD (*atomic layer deposition*) coloca uma camada atômica por vez e para sozi
 
 A espessura passa a depender só do número de ciclos. Tempo, vazão e temperatura deixam de importar <Cite id="amat-ald" />. Como cada ciclo cobre tudo o que estiver exposto, o filme tem na parede e no fundo a mesma espessura que no topo, inclusive em estruturas muito profundas. A ASM relata gap-fill de estruturas com razão de aspecto superior a 100:1, tecnologia escolhida para várias aplicações de 3D NAND <Cite id="asm-ald-gapfill" />.
 
-A ALD é lenta. O crescimento por ciclo fica na casa de 0,1 nm, e um ciclo completo com purgas dura segundos <Cite id="yim-ald-gpc" />. Filmes grossos são feitos por outros métodos, e a ALD fica com o que precisa ser fino, exato e conforme: óxidos de porta de alta constante dielétrica, barreiras de difusão e os espaçadores dos transistores de ponta <Cite id="amat-trillium" />.
+A ALD é lenta. O crescimento por ciclo fica na casa de 0,1 nm, e um ciclo completo com purgas dura segundos <Cite id="yim-ald-gpc" />. A vantagem aparece quando o filme precisa ter a mesma espessura no fundo e nas paredes de uma abertura profunda. A Applied Materials usa a técnica para depositar camadas metálicas da porta e revestimentos finos <Cite id="amat-trillium" />.
 
 ## Corrosão
 
@@ -134,7 +132,7 @@ A máscara define a largura e a química define a forma. Um ataque isotrópico a
 
 Um ataque úmido, em solução, remove material em todas as direções no mesmo ritmo. É isotrópico, e por isso corrói também por baixo da máscara, abrindo o perfil além do que a litografia desenhou. Um ataque seco, a plasma, é direcional: íons são acelerados contra o wafer e atacam preferencialmente na vertical.
 
-O RIE (*reactive ion etching*) combina as duas coisas e domina a indústria. Ele usa a reatividade química do plasma, que remove material rápido, junto com o bombardeamento iônico, que dá direção ao ataque. Os íons chegam perpendiculares porque o wafer está no eletrodo que recebe a maior tensão, e a combinação produz paredes quase verticais <Cite id="mks-rie" />.
+Na corrosão por íons reativos (RIE), as espécies químicas do plasma reagem com o material exposto. O campo elétrico próximo ao wafer acelera os íons positivos em direção à superfície. Como os íons chegam quase de frente, o ataque avança mais no fundo da abertura do que nas laterais <Cite id="mks-rie" />.
 
 ### Seletividade
 

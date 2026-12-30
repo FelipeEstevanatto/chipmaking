@@ -8,7 +8,7 @@ dataAsOf: 2026
 
 # Células e módulos solares
 
-O wafer de silício tem dois destinos industriais. Um é a fab de semicondutores, que percorre a [fotolitografia](/fotolitografia) até chegar aos [transistores](/transistores). O outro é a linha de células fotovoltaicas, onde o mesmo material, com pureza menor, vira a célula que converte luz em eletricidade.
+Na linha de células solares, acompanhe o wafer pelo caminho da luz e pelo caminho da corrente. Na figura, localize a superfície que recebe a luz e os contatos que ligam a célula ao circuito externo.
 
 A célula de silício cristalino é, de longe, a tecnologia dominante: em 2023 respondia por cerca de 97% do mercado fotovoltaico, contra 3% das tecnologias de filme fino <Cite id="itrpv-2024" />. Dentro do silício, o monocristalino Czochralski domina de forma praticamente absoluta. O wafer multicristalino deixou de ser produzido em massa <Cite id="itrpv-2024" />. O número mais antigo que aparece ao longo deste capítulo, de pelo menos 80%, vem do levantamento de 2011 de Xakalashe e Tangstad <Cite id="saimm" />.
 
@@ -20,13 +20,13 @@ A célula pronta em corte. O raio que uma pirâmide reflete é aproveitado pela 
 
 A célula pronta sai de sete etapas, nesta ordem:
 
-1. [Remoção da camada danificada](#remocao-da-camada-danificada): o ataque que tira o dano deixado pela serra.
-2. [Texturização](#texturizacao): a rugosidade que faz a luz entrar em vez de voltar.
-3. [Difusão do emissor](#difusao-do-emissor-juncao-p-n): a junção p-n que transforma a lâmina em dispositivo.
-4. [Isolamento de borda](#isolamento-de-borda): cortar o curto entre as duas faces.
-5. [Camada antirrefletora](#camada-antirrefletora): menos reflexão, e de quebra passivação da superfície.
-6. [Metalização](#metalizacao): os contatos, onde cada milímetro de prata é um milímetro sem luz.
-7. [Queima dos contatos](#queima-dos-contatos): o tratamento térmico que faz o metal atravessar o antirrefletor.
+1. [Remoção da camada danificada](#remocao-da-camada-danificada)
+2. [Texturização](#texturizacao)
+3. [Difusão do emissor](#difusao-do-emissor-juncao-p-n)
+4. [Isolamento de borda](#isolamento-de-borda)
+5. [Camada antirrefletora](#camada-antirrefletora)
+6. [Metalização](#metalizacao)
+7. [Queima dos contatos](#queima-dos-contatos)
 
 A escolha do dopante tipo p (boro ou gálio) atravessa a terceira etapa e virou subseção dentro dela: mudou o produto; a sequência do processo ficou igual. Essas sete etapas constroem a célula clássica tipo p; os desenhos tipo n que a substituíram na produção em massa estão em [células atuais](#celulas-atuais).
 
@@ -152,7 +152,7 @@ Alguns números do relatório mais recente dão a medida do que mudou:
   <DataChart chart="pv-efficiency" />
 </ClientOnly>
 
-A distância entre as duas primeiras barras do gráfico e as três últimas é o resumo da disputa do capítulo. O que se compra hoje é silício, e o que promete o próximo salto é o tandem de perovskita sobre silício, que já chegou a 35% em laboratório <Cite id="fraunhofer-pv-report" />. Os recordes de célula única estão no gráfico comparativo do [NREL](https://www.nrel.gov/pv/cell-efficiency.html) <Cite id="nrel-efficiency" />.
+Compare as barras dos módulos comerciais com as das células de laboratório. Em laboratório, uma célula tandem de perovskita sobre silício atingiu 35 % de eficiência <Cite id="fraunhofer-pv-report" />. O gráfico do National Laboratory of the Rockies (NLR) reúne os recordes de eficiência de células de pesquisa por tecnologia <Cite id="nrel-efficiency" />.
 
 Se o tandem se impuser, ele usa a lâmina de silício como substrato e acrescenta uma camada por cima. O caminho de quartzo a wafer descrito neste site continua o mesmo, e o valor por lâmina aumenta.
 

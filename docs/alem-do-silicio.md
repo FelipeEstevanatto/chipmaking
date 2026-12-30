@@ -6,15 +6,11 @@ dataAsOf: 2022
 
 # Além do silício
 
-Todo este site trata o silício como o material dos semicondutores. Isso é verdade para a lógica e para a fotovoltaica, e falso em duas direções que valem um capítulo.
+Para escolher o material de um dispositivo, comece pelo trabalho que ele precisa fazer. Compare o silício com o carbeto de silício e o nitreto de gálio em aplicações de potência. Depois, veja como usar o próprio silício em sensores, componentes ópticos e estruturas móveis.
 
-Na primeira, existem semicondutores que **não** são silício e ganham dele em aplicações específicas por terem uma propriedade que o silício não tem. Na segunda, o silício faz muito mais coisas do que processar dados e gerar energia: ele também é estrutura mecânica, sensor e, mais recentemente, hospedeiro de qubits.
-
-O capítulo trata de três coisas:
-
-1. [Os vizinhos de banda larga](#os-vizinhos-de-banda-larga): o carbeto de silício e o nitreto de gálio, e onde eles vencem o silício.
-2. [As outras vidas do silício](#as-outras-vidas-do-silicio): MEMS, sensores de imagem, fotônica e qubits.
-3. [O que fica](#o-que-fica): por que o silício segue com a lógica e o substrato.
+1. [Os vizinhos de banda larga](#os-vizinhos-de-banda-larga)
+2. [As outras vidas do silício](#as-outras-vidas-do-silicio)
+3. [O que fica](#o-que-fica)
 
 As seções seguem essa ordem.
 

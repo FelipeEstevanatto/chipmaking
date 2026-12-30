@@ -6,13 +6,11 @@ dataAsOf: 2026
 
 # Data and numbers
 
-This site has had one rule since its first line: a number without a source does not go into the text. Tables carry the `[n]` marker pointing at the [reference list](/en/referencias), and every page closes with the sources it used.
-
-This page is the other side of that rule: gathering the series behind the chapters in one place, with the interactive chart and the matching data file, so any reader can redo the arithmetic instead of accepting the conclusion.
+Choose a point on a chart and find the same value in the CSV file. To check its source, follow the bracketed number to the [reference list](/en/referencias). Both versions of the site use the same files with English column headings.
 
 ## Transistors per chip
 
-The industry's most quoted curve is also the hardest to attribute, because no single primary source tabulates transistor counts across five decades and several vendors. The series below is a compilation, and the table names each product so that every point is traceable; where the manufacturer publishes the count, the row cites the manufacturer <Cite id="dados-transistor-count" />. The series alternates processors and GPUs, which is why a 2022 point can sit above a 2024 one.
+The table compiles transistor counts from several manufacturers <Cite id="dados-transistor-count" />. Before comparing two years, check whether the points represent the same kind of chip. The series includes both processors and GPUs.
 
 <ClientOnly>
   <DataChart chart="transistor-count" />
@@ -34,7 +32,7 @@ The industry's most quoted curve is also the hardest to attribute, because no si
 | 2025 | NVIDIA GB202 | **92.2 billion** | 4N (5 nm) | <Cite id="nvidia-blackwell-whitepaper" /> |
 
 <DiagramFigure src="/assets/die-80386.jpg" alt="Die photograph of an Intel 80386 DX, showing bands of repeated cells framed by irregular logic blocks and a rim of bond pads">
-The die of the Intel 80386, the 1985 chip in the table: 275,000 transistors <Cite id="intel-chip-timeline" />. The bands of dense, repetitive blocks are the PLA and ROM arrays, where the same cell repeats in a grid; between them sit the irregular blocks of logic and datapath, and along the rim the frame of bond pads. Pauli Rautakorpi, <a href="https://commons.wikimedia.org/wiki/File:Intel_80386_DX_die.JPG" target="_blank" rel="noopener noreferrer">Intel 80386 DX die</a> (CC BY 3.0, downscaled), Wikimedia Commons.
+The die of the Intel 80386, the 1985 chip in the table: 275,000 transistors <Cite id="intel-chip-timeline" />. The bands of dense, repetitive blocks are the PLA and ROM arrays, where the same cell repeats in a grid; between them sit the irregular blocks of logic and datapath, and along the rim the frame of bond pads. Pauli Rautakorpi, <a href="https://commons.wikimedia.org/wiki/File:Intel_80386_DX_die.JPG" target="_blank" rel="noopener noreferrer">Intel 80386 DX die</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, downscaled), Wikimedia Commons.
 </DiagramFigure>
 
 The reading changes with the button above. On a linear scale the last points flatten everything before them and the impression of Moore's law continuity disappears. On a logarithmic scale what you see is a straight line: exponential growth with a doubling time of a few years, and it is that regularity the industry chased for decades.
@@ -63,8 +61,9 @@ The shares are the difference between consecutive published percentiles, rounded
 
 ## The series as files
 
-Every chart on the site also exists as a data file, generated from the same definition that draws it. There is no parallel spreadsheet to age on its own:
+Select a series to download its CSV file.
 
+- [Silicon production by country and product](/data/usgs-silicon.csv)
 - [Transistor count](/data/transistor-count.csv)
 - [Yield against area](/data/yield-vs-area.csv)
 - [Band gap × lattice constant](/data/band-gap.csv)
@@ -86,7 +85,7 @@ Every chart on the site also exists as a data file, generated from the same defi
 - [Polysilicon demand by sector](/data/polysilicon-demand.csv)
 - [Chlorosilane boiling points](/data/chlorosilane-boiling-points.csv)
 
-The script `scripts/export-chart-data.ts` rewrites all of them from `docs/.vitepress/theme/charts/specs.ts`, so the chart and the CSV cannot drift apart.
+The files use the same series as the charts. In the USGS file, compare the production year with the edition that published the estimate.
 
 <SeeAlso title="Chapters behind the data" :links="[
   { text: 'In the fab', href: '/en/na-fab#yield', note: 'yield simulator, oxide growth, sampling and low-k dielectrics' },

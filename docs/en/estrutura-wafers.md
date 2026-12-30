@@ -6,24 +6,20 @@ dataAsOf: 2025
 
 # Crystal structure and wafer types
 
-The chapter follows the structure and the reading of a wafer in six steps:
+To read a wafer specification, start with the arrangement of atoms in the crystal. Then compare the orientation of the cut, the markings on the edge and the type of doping.
 
-1. [Structure of pure silicon](#structure-of-pure-silicon): the diamond cubic lattice and the indices that describe it.
-2. [Why silicon, and not germanium](#why-silicon-and-not-germanium): the three properties that settled the contest.
-3. [Reading a wafer](#reading-a-wafer): the four axes that describe a slice.
-4. [Reading a wafer by its edge](#reading-a-wafer-by-its-edge): what the flat and the notch encode.
-5. [Who makes the wafers](#who-makes-the-wafers): the suppliers and how concentrated the market is.
-6. [Doping](#doping): how intentional impurities set the P or N type.
+1. [Structure of pure silicon](#structure-of-pure-silicon)
+2. [Why silicon, and not germanium](#why-silicon-and-not-germanium)
+3. [Reading a wafer](#reading-a-wafer)
+4. [Reading a wafer by its edge](#reading-a-wafer-by-its-edge)
+5. [Who makes the wafers](#who-makes-the-wafers)
+6. [Doping](#doping)
 
 The text follows that order.
 
 ## Structure of pure silicon
 
-Crystalline silicon adopts the diamond cubic crystal structure.
-
-<DiagramFigure src="/pdf-images/p08-2.png" alt="Silicon unit cell">
-Crystallographic orientations (&lt;100&gt;, &lt;110&gt;, &lt;001&gt;) and the lattice constant a<sub>Si</sub>.
-</DiagramFigure>
+Each silicon atom in the crystal bonds to four neighbours at the corners of a tetrahedron. This arrangement repeats throughout the diamond cubic structure <Cite id="elem-ioffe" />. Rotate the unit cell in the [crystal model](/en/o-elemento-silicio) and look for bonds that cross the faces of the cube.
 
 We can infer the crystal structure with XRD (X-ray diffraction) under controlled conditions (a clean, oriented sample). Bragg's law describes the reflection of X-rays by crystal planes and allows the lattice geometry to be determined, including in some partially crystalline materials or thin films when experimental resolution is sufficient.
 
@@ -32,7 +28,7 @@ We can infer the crystal structure with XRD (X-ray diffraction) under controlled
 Miller indices describe crystallographic directions and planes. Plane properties can be anisotropic, that is, dependent on direction.
 
 <DiagramFigure src="/assets/miller-indices.svg" alt="Miller indices in a cubic structure">
-Felix Kling (DeepKling), <a href="https://commons.wikimedia.org/wiki/File:Miller_Indices_Felix_Kling.svg" target="_blank" rel="noopener noreferrer">Miller Indices</a> (CC BY 3.0), SVG from Wikimedia Commons.
+Felix Kling (DeepKling), <a href="https://commons.wikimedia.org/wiki/File:Miller_Indices_Felix_Kling.svg" target="_blank" rel="noopener noreferrer">Miller Indices</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, adapted SVG), SVG from Wikimedia Commons.
 </DiagramFigure>
 
 <ClientOnly>
@@ -45,11 +41,15 @@ The {100} and {111} planes are the two that matter in wafer processing, and how 
 
 The first transistors were made of germanium, the material Bardeen and Brattain used in 1947, and three properties moved the industry to silicon <Cite id="ge-vs-si" />.
 
-The first is the band gap. Germanium's is 0.7 eV; silicon's is 1.1 eV. A narrow gap means electron-hole pairs form thermally with little energy, and the material starts conducting on its own as it warms up. Germanium devices lost control at modest temperatures, whereas silicon ones operated hundreds of degrees higher, with far lower leakage currents <Cite id="ge-vs-si" />.
+Compare Ge and Si on the vertical axis. Germanium has a band gap of about 0.7 eV and silicon about 1.1 eV. At the same temperature, thermal energy generates more electron-hole pairs in germanium because of its smaller gap. The extra charge carriers increase the leakage current <Cite id="ge-vs-si" />.
+
+<ClientOnly>
+  <DataChart chart="band-gap" />
+</ClientOnly>
 
 The second (and historically the decisive one) is the native oxide. Exposed to oxygen, silicon spontaneously forms a layer of SiO₂ that is stable, insulating and insoluble in water, protecting the crystal's surface and serving as a diffusion mask during manufacturing. Germanium's oxide (GeO₂) is the opposite: thermally unstable and water-soluble, useless as protection. That difference is what made the planar process possible and, with it, the integrated circuit and, later, the MOSFET itself, which depends on an SiO₂–Si interface with a very low density of surface states <Cite id="ge-vs-si" />.
 
-The third is the most prosaic: silicon is **abundant** and therefore cheap, whereas germanium is rare <Cite id="ge-vs-si" />.
+The third property is abundance. Silicon is more common in Earth’s crust than germanium <Cite id="ge-vs-si" />.
 
 None of that made germanium useless: it returned as SiGe, straining the silicon lattice in advanced channels ([Transistor evolution](/en/transistores)) <Cite id="ge-vs-si" />. But the starting wafer is still silicon.
 

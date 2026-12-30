@@ -6,16 +6,16 @@ dataAsOf: 2024
 
 # Fabricação do wafer de silício
 
-A transformação do polissilício de grau eletrônico ([EG-Si](/glossario)) em wafers monocristalinos requer uma sequência rigorosa de processos físico-químicos e mecânicos de precisão. O objetivo primário é produzir lingotes livres de defeitos cristalinos e convertê-los em lâminas extremamente planas, com rugosidade superficial em nível atômico. As oito etapas a seguir cobrem essa sequência, do crescimento do cristal à inspeção final:
+No processo Czochralski, uma semente de silício toca o polissilício de grau eletrônico ([EG-Si](/glossario)) fundido. Ao puxar a semente, cresce um lingote monocristalino <Cite id="zulehner-2000" />. Acompanhe o lingote desde o crescimento até a inspeção das lâminas cortadas e polidas.
 
-1. [Crescimento do monocristal (Czochralski, CZ)](#crescimento-do-monocristal-czochralski-cz): o forno, a semente e o puxamento que formam o lingote.
-2. [Preparação do lingote e pré-usinagem](#preparacao-do-lingote-e-pre-usinagem): o corte das pontas e o ajuste do diâmetro.
-3. [Corte em fatias (wafer slicing)](#corte-em-fatias-wafer-slicing): a serra de fio que separa as lâminas.
-4. [Arredondamento de bordas e lapidação](#arredondamento-de-bordas-e-lapidacao): o perfil da borda e a planura inicial.
-5. [Ataque químico (etching)](#ataque-quimico-etching): o ataque que remove o dano deixado pela serra.
-6. [Tratamento térmico e RTP](#tratamento-termico-e-rtp): o calor que corrige defeitos e ativa dopantes.
-7. [Polimento químico-mecânico (CMP)](#polimento-quimico-mecanico-cmp): a superfície plana ao nível atômico.
-8. [Limpeza RCA e inspeção](#limpeza-rca-e-inspecao): a limpeza final e a inspeção que fecham a sequência.
+1. [Crescimento do monocristal (Czochralski, CZ)](#crescimento-do-monocristal-czochralski-cz)
+2. [Preparação do lingote e pré-usinagem](#preparacao-do-lingote-e-pre-usinagem)
+3. [Corte em fatias (wafer slicing)](#corte-em-fatias-wafer-slicing)
+4. [Arredondamento de bordas e lapidação](#arredondamento-de-bordas-e-lapidacao)
+5. [Ataque químico (etching)](#ataque-quimico-etching)
+6. [Tratamento térmico e RTP](#tratamento-termico-e-rtp)
+7. [Polimento químico-mecânico (CMP)](#polimento-quimico-mecanico-cmp)
+8. [Limpeza RCA e inspeção](#limpeza-rca-e-inspecao)
 
 O texto segue essa ordem.
 
@@ -36,16 +36,16 @@ Um cristal de silício sendo puxado na Raytheon, em 1956, para os primeiros tran
 </DiagramFigure>
 
 <DiagramFigure src="/assets/silicon-seed-crystal-rod.jpg" alt="Haste de puxamento com a semente de silício monocristalino na ponta">
-A haste de puxamento: a ponta espelhada é a própria semente de silício monocristalino, e é dela que o lingote herda a orientação cristalina. Warut Roonguthai, <a href="https://commons.wikimedia.org/wiki/File:Silicon_seed_crystal_puller_rod.jpg" target="_blank" rel="noopener noreferrer">Silicon seed crystal puller rod</a> (CC BY-SA 4.0), Wikimedia Commons.
+A haste de puxamento: a ponta espelhada é a própria semente de silício monocristalino, e é dela que o lingote herda a orientação cristalina. Warut Roonguthai, <a href="https://commons.wikimedia.org/wiki/File:Silicon_seed_crystal_puller_rod.jpg" target="_blank" rel="noopener noreferrer">Silicon seed crystal puller rod</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 ### Um acidente com uma caneta
 
-O método nasceu de um equívoco. Em 1916, o metalurgista polonês Jan Czochralski trabalhava em Berlim medindo a velocidade de cristalização de ligas metálicas quando, distraído, mergulhou a pena no cadinho de estanho fundido em vez do tinteiro. Ao retirá-la, viu um fio fino de metal solidificado pendurado na ponta <Cite id="iucr-czochralski" />.
+Em 1916, Jan Czochralski estudava a velocidade de cristalização de metais em Berlim. Segundo o relato da descoberta, ao retirar a pena de um cadinho de estanho fundido, viu um fio de metal solidificado na ponta <Cite id="iucr-czochralski" />.
 
-Ele refez o gesto de propósito, com várias penas, e notou que o fio se formava sempre, mas não quando puxava rápido. Substituiu a pena por capilares de vidro e passou a controlar a extração, obtendo fios de estanho, zinco e chumbo de cerca de 1 mm de diâmetro e até 150 cm de comprimento <Cite id="iucr-czochralski" />. O achado que fez a fama do experimento, porém, veio depois: aqueles fios eram um único cristal, contínuo de ponta a ponta, algo que a física da época só conseguia obter por métodos caros e lentos.
+Para controlar a velocidade de retirada, Czochralski usou capilares de vidro. Com esse método, obteve monocristais de estanho, zinco e chumbo em forma de fios com cerca de 1 mm de diâmetro e até 150 cm de comprimento <Cite id="iucr-czochralski" />.
 
-Czochralski publicou o método em 1918, com dois anos de atraso causado pela guerra <Cite id="iucr-czochralski" />. A transformação da técnica em ferramenta de semicondutor, no entanto, não foi obra dele.
+O artigo chegou à revista em 1916 e saiu em 1918 <Cite id="iucr-czochralski" />.
 
 ### Do germânio ao silício
 
@@ -172,11 +172,11 @@ O **CMP** <Cite id="runnels-1994" /> é o que permite à fotolitografia imprimir
 A almofada não trabalha sozinha: ela é recondicionada continuamente por um disco abrasivo, que reabre os poros entupidos pelo material removido e mantém a taxa de remoção estável ao longo de milhares de wafers.
 
 <DiagramFigure src="/assets/cmp-pad-conditioner.jpg" alt="Condicionador de almofada (Chiaping 108) usado no polimento químico-mecânico de wafers">
-O condicionador de almofada do CMP, que reabre os poros da almofada entre um wafer e o seguinte. cpxmn, <a href="https://commons.wikimedia.org/wiki/File:Chemical-mechanical_polishing_(CMP-108,_conditioner).jpg" target="_blank" rel="noopener noreferrer">Chemical-mechanical polishing</a> (CC BY-SA 2.0), Wikimedia Commons.
+O condicionador de almofada do CMP, que reabre os poros da almofada entre um wafer e o seguinte. cpxmn, <a href="https://commons.wikimedia.org/wiki/File:Chemical-mechanical_polishing_(CMP-108,_conditioner).jpg" target="_blank" rel="noopener noreferrer">Chemical-mechanical polishing</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>), Wikimedia Commons.
 </DiagramFigure>
 
 <DiagramFigure src="/assets/silicon-wafer-300mm.jpg" alt="Wafer de silício de 300 mm com superfície espelhada">
-O resultado: um wafer de 300 mm com superfície espelhada. Peellden, <a href="https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg" target="_blank" rel="noopener noreferrer">12-inch silicon wafer</a> (CC BY-SA 3.0), Wikimedia Commons.
+A superfície polida reflete a luz como um espelho. Este wafer tem 300 mm de diâmetro. Peellden, <a href="https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg" target="_blank" rel="noopener noreferrer">12-inch silicon wafer</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 ## Limpeza RCA e inspeção
@@ -187,7 +187,7 @@ Limpeza padronizada **RCA** <Cite id="kern-1990" />:
 2. **RCA-2 (SC-2):** HCl / H₂O₂ / H₂O a 70–80 °C: metais alcalinos e pesados.
 
 <DiagramFigure src="/assets/wet-bench.jpg" alt="Bancada úmida (wet bench) de laboratório limpo com tanques para ataques químicos">
-A bancada úmida (*wet bench*) onde ataques e limpezas acontecem: tanques com químicos, exaustão e enxágue em cascata. KristianMolhave, <a href="https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg" target="_blank" rel="noopener noreferrer">WetEtchBench</a> (CC BY 2.5), Wikimedia Commons.
+Na sala limpa da Danchip, o operador mergulha os wafers nos tanques da bancada para remover camadas por ataque químico. Kristian Mølhave, <a href="https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg" target="_blank" rel="noopener noreferrer">WetEtchBench</a> (<a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 Após secagem Marangoni ou álcool isopropílico (IPA), os wafers passam por metrologia óptica (Laser Surface Scanning System, espalhamento de feixe laser) para detecção de defeitos de superfície e contagem de partículas. Por fim, wafers que precisam de camadas especiais passam por crescimento epitaxial (EPI) por deposição química de vapor (CVD) antes de serem embalados a vácuo sob atmosfera limpa (cleanroom classe 1/10) para envio às fabs (fábricas de semicondutores).
@@ -203,7 +203,7 @@ A eletrônica usa exclusivamente silício monocristalino, porque os requisitos d
 O silício multicristalino tem eficiência de célula menor, mas custa menos, e é esse compromisso que explica sua presença no mercado <Cite id="saimm" />. Em vez de puxar um lingote cilíndrico, ele é produzido por fundição em bloco (processo Bridgman): o silício é fundido num cadinho e a interface cristal-líquido avança de baixo para cima conforme o resfriamento é controlado <Cite id="saimm" />.
 
 <DiagramFigure src="/assets/multicrystalline-silicon-wafer.jpg" alt="Wafer de silício multicristalino com as fronteiras de grão visíveis e a iridescência de um filme fino de nitreto de silício">
-A diferença é visível a olho nu: num wafer multicristalino as fronteiras de grão aparecem como um mosaico, algo que um wafer monocristalino nunca mostra. Radiotrefoil, <a href="https://commons.wikimedia.org/wiki/File:Multicrystalline_silicon_wafer_with_thin_film_iridescence.jpg" target="_blank" rel="noopener noreferrer">Multicrystalline silicon wafer</a> (CC BY-SA 4.0), Wikimedia Commons.
+O filme de nitreto de silício sobre o wafer multicristalino produz as cores de interferência. Radiotrefoil, <a href="https://commons.wikimedia.org/wiki/File:Multicrystalline_silicon_wafer_with_thin_film_iridescence.jpg" target="_blank" rel="noopener noreferrer">Multicrystalline silicon wafer</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 O objetivo é obter grãos alinhados verticalmente, o que evita tensões térmicas altas e reduz a densidade de discordâncias. Como os wafers são cortados horizontalmente, isso também garante qualidade consistente de lâmina para lâmina <Cite id="saimm" />. Há um bônus de pureza: as impurezas metálicas são **empurradas para o topo do lingote** conforme o cristal cresce, num refino que acontece de graça dentro do próprio cadinho <Cite id="saimm" />. O cadinho é de sílica, revestido com Si₃N₄ para o silício líquido não grudar nas paredes <Cite id="saimm" />.
@@ -237,13 +237,15 @@ A indústria fotovoltaica migrou para áreas maiores ao longo do tempo: do padr�
 
 ## Vídeos
 
-<YouTubeEmbed id="sIRfWyyOFPg" title="The Amazing, Humble Silicon Wafer (Asianometry)" />
+<SourceNote label="Vídeos" :ids="['asianometry-wafer', 'unsw-cz-video', 'intel-sand-video', 'linton-cz-video']" />
+
+<YouTubeEmbed id="sIRfWyyOFPg" title="O notável e humilde wafer de silício (Asianometry)" />
 
 <YouTubeEmbed id="skRmyhSOu28" title="Puxamento de um lingote Czochralski (UNSW)" />
 
 <YouTubeEmbed id="Q5paWn7bFg4" title="From Sand To Silicon: The Making of a Chip (Intel)" />
 
-<YouTubeEmbed id="xo-ir73TA_U" title="Crescimento do lingote dentro do forno LCT (Linton Crystal Technologies)" />
+<YouTubeEmbed id="xo-ir73TA_U" title="Animação do crescimento do lingote no forno da Linton Crystal Technologies" />
 
 <SeeAlso :links="[
   { text: 'Estrutura e tipos de wafer', href: '/estrutura-wafers', note: 'identificar o wafer pela borda' },

@@ -68,13 +68,21 @@ export const CHAIN_CHIP_BRANCH: ChainNode[] = [
     path: '/transistores',
     icon: 'transistor',
     accent: 'device',
+    extra: { pt: 'Confiabilidade', en: 'Reliability', path: '/confiabilidade' },
+  },
+  {
+    pt: 'Empacotamento',
+    en: 'Packaging',
+    path: '/empacotamento',
+    icon: 'package',
+    accent: 'package',
   },
 ]
 
 /** Labels shared by both consumers. */
 export const CHAIN_LABELS = {
   title: { pt: 'Na cadeia do silício', en: 'In the silicon chain' },
-  fork: { pt: 'o wafer se divide em dois destinos', en: 'the wafer forks into two destinations' },
+  fork: { pt: 'Do wafer à célula solar ou ao chip', en: 'From wafer to solar cell or chip' },
   solar: { pt: 'fotovoltaica', en: 'photovoltaics' },
-  chip: { pt: 'semicondutores', en: 'semiconductors' },
+  chip: { pt: 'chips', en: 'chips' },
 } as const

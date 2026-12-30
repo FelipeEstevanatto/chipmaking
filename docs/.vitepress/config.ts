@@ -1,3 +1,4 @@
+import { sidebar } from './theme/navigation'
 import { defineConfig } from 'vitepress'
 import type { DefaultTheme } from 'vitepress'
 import { execSync } from 'node:child_process'
@@ -65,74 +66,6 @@ const shared = {
   ],
 } as const
 
-function ptSidebar(): DefaultTheme.SidebarItem[] {
-  return [
-    {
-      text: 'Visão geral',
-      collapsed: false,
-      items: [
-        { text: 'Início', link: '/' },
-        { text: 'Introdução', link: '/introducao' },
-        { text: 'O elemento silício', link: '/o-elemento-silicio' },
-        { text: 'Linha do tempo', link: '/linha-do-tempo' },
-        { text: 'Glossário', link: '/glossario' },
-      ],
-    },
-    {
-      text: '1. Matéria-prima',
-      items: [{ text: 'Mineração e MG-Si', link: '/mineracao-mg-si' }],
-    },
-    {
-      text: '2. Refino',
-      items: [{ text: 'Polissilício', link: '/polissilicio' }],
-    },
-    {
-      text: '3. Wafer',
-      items: [
-        { text: 'Fabricação de wafers', link: '/fabricacao-wafers' },
-        { text: 'Estrutura e tipos', link: '/estrutura-wafers' },
-      ],
-    },
-    {
-      text: '4. Na fab',
-      items: [
-        { text: 'Na fab: do wafer ao chip', link: '/na-fab' },
-        { text: 'Fotolitografia', link: '/fotolitografia' },
-        { text: 'História da fotolitografia', link: '/historia-fotolitografia' },
-        { text: 'Os insumos da fab', link: '/insumos-fab' },
-      ],
-    },
-    {
-      text: '5. Dispositivos',
-      items: [
-        { text: 'Evolução dos transistores', link: '/transistores' },
-        { text: 'Confiabilidade', link: '/confiabilidade' },
-      ],
-    },
-    {
-      text: '6. Depois da fab',
-      items: [{ text: 'Empacotamento e teste', link: '/empacotamento' }],
-    },
-    {
-      text: 'Fotovoltaica',
-      items: [{ text: 'Células e módulos solares', link: '/celulas-solares' }],
-    },
-    {
-      text: 'Panorama',
-      items: [
-        { text: 'Preços e valor', link: '/precos-e-valor' },
-        { text: 'Além do silício', link: '/alem-do-silicio' },
-        { text: 'O mapa dos gargalos', link: '/gargalos' },
-        { text: 'Dados e números', link: '/dados' },
-      ],
-    },
-    {
-      text: 'Fontes',
-      items: [{ text: 'Referências', link: '/referencias' }],
-    },
-  ]
-}
-
 /** Root-level `themeConfig.search` is required - VitePress builds the index from here (not locale-only). */
 const localSearch: { provider: 'local'; options: DefaultTheme.LocalSearchOptions } = {
   provider: 'local',
@@ -181,74 +114,6 @@ const localSearch: { provider: 'local'; options: DefaultTheme.LocalSearchOptions
   },
 }
 
-function enSidebar(): DefaultTheme.SidebarItem[] {
-  return [
-    {
-      text: 'Overview',
-      collapsed: false,
-      items: [
-        { text: 'Home', link: '/en/' },
-        { text: 'Introduction', link: '/en/introducao' },
-        { text: 'The silicon element', link: '/en/o-elemento-silicio' },
-        { text: 'Timeline', link: '/en/linha-do-tempo' },
-        { text: 'Glossary', link: '/en/glossario' },
-      ],
-    },
-    {
-      text: '1. Raw material',
-      items: [{ text: 'Mining & MG-Si', link: '/en/mineracao-mg-si' }],
-    },
-    {
-      text: '2. Refining',
-      items: [{ text: 'Polysilicon', link: '/en/polissilicio' }],
-    },
-    {
-      text: '3. Wafer',
-      items: [
-        { text: 'Wafer fabrication', link: '/en/fabricacao-wafers' },
-        { text: 'Crystal structure', link: '/en/estrutura-wafers' },
-      ],
-    },
-    {
-      text: '4. In the fab',
-      items: [
-        { text: 'In the fab: from wafer to chip', link: '/en/na-fab' },
-        { text: 'Photolithography', link: '/en/fotolitografia' },
-        { text: 'History of photolithography', link: '/en/historia-fotolitografia' },
-        { text: 'Fab consumables', link: '/en/insumos-fab' },
-      ],
-    },
-    {
-      text: '5. Devices',
-      items: [
-        { text: 'Transistor evolution', link: '/en/transistores' },
-        { text: 'Reliability', link: '/en/confiabilidade' },
-      ],
-    },
-    {
-      text: '6. After the fab',
-      items: [{ text: 'Packaging and test', link: '/en/empacotamento' }],
-    },
-    {
-      text: 'Photovoltaics',
-      items: [{ text: 'Solar cells and modules', link: '/en/celulas-solares' }],
-    },
-    {
-      text: 'Panorama',
-      items: [
-        { text: 'Prices and value', link: '/en/precos-e-valor' },
-        { text: 'Beyond silicon', link: '/en/alem-do-silicio' },
-        { text: 'The chokepoint map', link: '/en/gargalos' },
-        { text: 'Data and numbers', link: '/en/dados' },
-      ],
-    },
-    {
-      text: 'Sources',
-      items: [{ text: 'References', link: '/en/referencias' }],
-    },
-  ]
-}
-
 const ptTheme: DefaultTheme.Config = {
   logo: '/favicon.svg',
   nav: [
@@ -256,9 +121,9 @@ const ptTheme: DefaultTheme.Config = {
     { text: 'Glossário', link: '/glossario' },
     { text: 'Referências', link: '/referencias' },
   ],
-  sidebar: ptSidebar(),
+  sidebar: sidebar('pt'),
   outline: { level: [2, 3], label: 'Nesta página' },
-  docFooter: { prev: 'Anterior', next: 'Próximo' },
+  docFooter: { prev: false, next: false },
 }
 
 const enTheme: DefaultTheme.Config = {
@@ -268,9 +133,9 @@ const enTheme: DefaultTheme.Config = {
     { text: 'Glossary', link: '/en/glossario' },
     { text: 'References', link: '/en/referencias' },
   ],
-  sidebar: enSidebar(),
+  sidebar: sidebar('en'),
   outline: { level: [2, 3], label: 'On this page' },
-  docFooter: { prev: 'Previous', next: 'Next' },
+  docFooter: { prev: false, next: false },
 }
 
 export default defineConfig({
@@ -293,6 +158,22 @@ export default defineConfig({
     },
   },
   vite: {
+    plugins: [{
+      name: 'guard-vitepress-outline',
+      enforce: 'pre',
+      transform(code, id) {
+        // VitePress 1.6 queues both a frame and a trailing scroll callback.
+        // Either can run after Back has unmounted the chapter outline.
+        if (!id.endsWith('/vitepress/dist/client/theme-default/composables/outline.js')) return
+        const signature = 'function useActiveAnchor(container, marker)'
+        const callback = 'function setActiveLink() {'
+        if (!code.includes(signature) || !code.includes(callback)) {
+          this.warn('Recheck the outline lifecycle guard for this VitePress version.')
+          return
+        }
+        return code.replace(callback, callback + ' if (!container.value || !marker.value) return;')
+      },
+    }],
     define: {
       // Read by theme/BuildFooter.vue; see buildInfoForClient above.
       __BUILD_INFO__: JSON.stringify(buildInfoForClient),

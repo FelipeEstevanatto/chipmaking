@@ -6,15 +6,11 @@ dataAsOf: 2022
 
 # Beyond silicon
 
-Every chapter of this site treats silicon as the semiconductor material. That is true for logic and for photovoltaics, and false in two directions that deserve a chapter.
+Start with the job the device has to do. Compare silicon with silicon carbide and gallium nitride in power electronics. Then look at how engineers use silicon itself in sensors, optical components and moving parts.
 
-In the first, there are semiconductors that are **not** silicon and beat it in specific applications because they have one property silicon lacks. In the second, silicon does far more than process data and generate power: it is also mechanical structure, sensor, and more recently a qubit host.
-
-The chapter covers three things:
-
-1. [The wide-bandgap neighbours](#the-wide-bandgap-neighbours): silicon carbide and gallium nitride, and where they beat silicon.
-2. [Silicon's other lives](#silicon-s-other-lives): MEMS, image sensors, photonics and qubits.
-3. [What remains](#what-remains): why silicon keeps the logic and the substrate.
+1. [The wide-bandgap neighbours](#the-wide-bandgap-neighbours)
+2. [Silicon's other lives](#silicon-s-other-lives)
+3. [What remains](#what-remains)
 
 The sections follow that order.
 

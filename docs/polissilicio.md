@@ -8,27 +8,27 @@ dataAsOf: 2025
 
 O silício de grau metalúrgico ([MG-Si](/glossario)) contém impurezas metálicas e dopantes que comprometem o desempenho de semicondutores e painéis solares <Cite id="umg-si-paper" />. Para atingir o grau de polissilício (silício policristalino de altíssima pureza), ele deve ser refinado quimicamente <Cite id="csiro" />.
 
-A matéria-prima nunca foi o gargalo: o silício é o segundo elemento mais abundante da crosta terrestre, atrás apenas do oxigênio <Cite id="pv-mfg-polysilicon" />. Todo o valor desta etapa está em separar do silício os poucos átomos de boro, fósforo e metais que arruínam um transistor ou uma célula solar, e nenhuma filtragem física dá conta disso.
+O silício é o segundo elemento mais abundante na crosta terrestre, atrás do oxigênio <Cite id="pv-mfg-polysilicon" />. Ao acompanhar a purificação, observe em que etapa o silício passa para a fase gasosa e como volta ao estado sólido.
 
 O capítulo percorre a rota química em sete etapas:
 
-1. [Visão geral da rota](#visao-geral-da-rota): o mapa do processo e a divisão entre as duas rotas.
-2. [Do forno de arco ao MG-Si](#do-forno-de-arco-ao-mg-si): as reações que produzem o silício de partida.
-3. [Conversão em triclorossilano (TCS)](#conversao-em-triclorossilano-tcs): como o silício vira gás para poder ser destilado.
-4. [Processos de obtenção do polissilício sólido](#processos-de-obtencao-do-polissilicio-solido): os dois reatores que devolvem o silício sólido.
-5. [A rota metalúrgica (UMG)](#a-rota-metalurgica-umg): a alternativa sem cloro e o caso Elkem.
-6. [Quanta pureza é necessária?](#quanta-pureza-e-necessaria): os números que separam os graus de pureza.
-7. [Dinâmica e histórico de mercado](#dinamica-e-historico-de-mercado): os ciclos de preço e a ascensão chinesa.
+1. [Visão geral da rota](#visao-geral-da-rota)
+2. [Do forno de arco ao MG-Si](#do-forno-de-arco-ao-mg-si)
+3. [Conversão em triclorossilano (TCS)](#conversao-em-triclorossilano-tcs)
+4. [Processos de obtenção do polissilício sólido](#processos-de-obtencao-do-polissilicio-solido)
+5. [A rota metalúrgica (UMG)](#a-rota-metalurgica-umg)
+6. [Quanta pureza é necessária?](#quanta-pureza-e-necessaria)
+7. [Dinâmica e histórico de mercado](#dinamica-e-historico-de-mercado)
 
 O texto segue essa ordem.
 
 ## Visão geral da rota
 
-<DiagramFigure src="/assets/polysilicon-process.svg" alt="Fluxograma da rota do polissilício: quartzo e carbono no forno de arco, MG-Si moído, cloração em leito fluidizado formando triclorossilano, destilação fracionada e deposição no reator Siemens ou no reator de leito fluidizado">
-A rota completa: o quartzo vira silício bruto no forno de arco, o silício bruto vira gás para poder ser destilado, e o gás volta a ser silício sólido, agora ultrapuro, nos reatores de deposição.
+<DiagramFigure src="/assets/polysilicon-process.svg" alt="Quartzo e carbono entram no forno de arco. O silício esfria e é moído. A cloração do pó produz triclorossilano bruto, que passa pela destilação antes de alimentar o reator Siemens ou o de leito fluidizado.">
+Siga as setas até a coluna de destilação e compare onde o silício se deposita. No reator Siemens, ele engrossa os bastões aquecidos. No leito fluidizado, recobre pequenas sementes em movimento e forma grânulos. O esquema mostra a variante de leito fluidizado que usa TCS. Equipamentos e partículas estão fora de escala <Cite id="bernreuter-production" />.
 </DiagramFigure>
 
-O silício se purifica como gás. Convertido em triclorossilano, que ferve a 31,8 °C, ele pode ser separado por destilação fracionada, o mesmo método das refinarias de petróleo, de impurezas que nenhum filtro reteria <Cite id="pv-mfg-polysilicon" />. Destilar o gás e depositar o sólido de novo é o que leva o silício metalúrgico ao grau solar ou eletrônico.
+A moagem expõe uma área maior de silício ao cloreto de hidrogênio. A reação produz triclorossilano (TCS), um composto volátil que ferve a 31,8 °C <Cite id="pv-mfg-polysilicon" />. Na coluna de destilação, sucessivos ciclos de evaporação e condensação separam o TCS de compostos com outros pontos de ebulição. O vapor purificado fornece o silício que volta ao estado sólido na deposição.
 
 ### Duas rotas a partir do mesmo MG-Si
 
@@ -40,10 +40,10 @@ Esta página percorre a rota química, que domina o mercado e é a única que ch
 
 ## Do forno de arco ao MG-Si
 
-A etapa anterior a esta página já entrega o material de partida. O quartzo (SiO₂) é reduzido com carbono em um forno elétrico de arco submerso a cerca de 2000 °C <Cite id="csiro" />, numa sequência de reações em que o carbeto de silício (SiC) é um intermediário essencial:
+A etapa anterior a esta página já entrega o material de partida. O quartzo (SiO₂) é reduzido com carbono em um forno elétrico de arco submerso a cerca de 2.000 °C <Cite id="csiro" /> <Cite id="pv-mfg-polysilicon" />, numa sequência de reações em que o carbeto de silício (SiC) é um intermediário essencial:
 
-<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Corte por dois eletrodos de um forno de arco submerso e vista em planta dos três. O gás sai pelo duto do capuz e o silício líquido escoa para uma panela. O painel de reações mostra a formação de carbeto na carga e de silício na cratera. O detalhe B amplia a cratera.">
-O forno de arco submerso onde se produz o MG-Si, descrito em detalhe no capítulo de mineração. O painel de reações segue a carga e o gás pelas zonas do forno <Cite id="ringdalen-furnace-gas-2022" />. Desenho do autor, a partir de <Cite id="saimm" /> <Cite id="saevarsdottir-2010" />.
+<DiagramFigure src="/assets/mg-si-feed.svg" alt="Corte do forno com dois eletrodos na carga de quartzo e carbono. O silício líquido escoa para uma panela. Abaixo, o metal já frio passa pelo moinho e sai em pó.">
+O gás sobe pela carga enquanto o silício líquido se acumula no fundo do forno <Cite id="ringdalen-furnace-gas-2022" />. Acompanhe o metal da panela até o moinho. Depois de solidificar, ele pode ser moído para expor mais superfície ao gás da próxima etapa. Corte esquemático sem escala <Cite id="saimm" /> <Cite id="saevarsdottir-2010" />.
 </DiagramFigure>
 
 ```text
@@ -106,8 +106,8 @@ O gás TCS purificado é convertido de volta a silício metálico sólido e ultr
 
 O processo Siemens foi criado na década de 1950 pelas empresas Siemens e Wacker e é o método dominante no mercado mundial <Cite id="bernreuter-production" />. O gás TCS é injetado com hidrogênio (H₂) em um reator de redoma de aço onde eletrodos de grafita fazem passar corrente por um núcleo de silício em forma de “U”, a semente <Cite id="pv-mfg-polysilicon" />. Esse núcleo é aquecido eletricamente a cerca de 1100–1150 °C <Cite id="bernreuter-production" />, e o TCS sofre redução por hidrogênio, num mecanismo equivalente ao de um CVD (*chemical vapour deposition*): o silício sólido se deposita sobre a semente e cresce ao redor dela, liberando HCl gasoso <Cite id="pv-mfg-polysilicon" />.
 
-<DiagramFigure src="/assets/siemens-reactor.svg" alt="Corte do reator Siemens de redoma: à esquerda, a redoma de aço com duas hastes de silício em U incandescentes sobre eletrodos de grafita, gás TCS e hidrogênio entrando pela base e gás gasto saindo pelo topo; à direita, ampliação da superfície da haste mostrando o silício se depositando sobre ela">
-O reator Siemens em corte. À esquerda, a redoma de aço fechada: os eletrodos de grafita atravessam a base e aquecem por efeito Joule os filamentos de silício em “U”, que incandescem a 1100–1150 °C enquanto o TCS e o hidrogênio sobem entre eles. À direita, a ampliação da superfície da haste: a redução do TCS deposita silício sobre o filamento, que engorda até virar bastão. Desenho do autor, a partir de Bernreuter Research e PV-Manufacturing.org <Cite id="bernreuter-production" /> <Cite id="pv-mfg-polysilicon" />.
+<DiagramFigure src="/assets/siemens-reactor.svg" alt="Redoma com filamentos em U invertido sobre contatos de grafita. O gás entra pela base. O corte transversal mostra silício novo em torno do filamento.">
+A corrente que passa pelos filamentos os aquece a 1.100–1.150 °C. Na superfície quente, o triclorossilano reage com o hidrogênio e deposita silício. Compare os cortes abaixo da redoma. O núcleo azul é o filamento inicial e a camada cinza é o silício que o engrossa. Esquema sem escala <Cite id="bernreuter-production" /> <Cite id="pv-mfg-polysilicon" />.
 </DiagramFigure>
 
 A reação de deposição é exatamente a inversa da cloração que produziu o TCS alguns passos antes <Cite id="saimm" />:
@@ -128,8 +128,8 @@ Classes de pureza <Cite id="bernreuter-production" />:
 
 ### Reator de leito fluidizado (FBR)
 
-<DiagramFigure src="/assets/fbr-reactor.svg" alt="Corte do reator de leito fluidizado: sementes de silício caem pelo topo, o gás silano injetado pela base mantém as partículas suspensas, aquecedores nas paredes mantêm 650 a 700 °C e os grânulos crescem até serem retirados continuamente pelo fundo">
-O reator de leito fluidizado em corte. As sementes entram por cima e caem; o silano injetado pela base sobe e mantém as partículas suspensas, de modo que cada grão fica cercado de gás fresco o tempo todo. Os aquecedores de parede mantêm 650–700 °C, e o silício vai se acumulando nas sementes, que engordam à medida que descem, até serem retiradas continuamente pelo fundo. Desenho do autor, a partir de Bernreuter Research <Cite id="bernreuter-production" />.
+<DiagramFigure src="/assets/fbr-reactor.svg" alt="Sementes entram por cima, o gás sobe pelo distribuidor e os grânulos saem perto da base. Embaixo, um corte mostra a semente dentro do grânulo.">
+Nesta variante, o gás que sobe mantém as sementes em suspensão. A 650–700 °C, o monossilano se decompõe e o silício recobre cada semente. Compare o núcleo azul com a camada cinza do grânulo. As partículas se misturam no leito e os grânulos saem continuamente. Esquema sem escala <Cite id="bernreuter-production" />.
 </DiagramFigure>
 
 Método de fluxo contínuo em que partículas semente de silício são mantidas suspensas por gás portador contendo monossilano (SiH₄) ou TCS <Cite id="bernreuter-production" />. O gás se decompõe a temperaturas bem menores, 650–700 °C no caso do monossilano, acumulando silício nas sementes até formarem grânulos colhidos continuamente, sem a etapa de fratura dos bastões. Consome cerca de 90% menos energia elétrica que o Siemens, produz mais silício por volume de reator e entrega o produto já numa forma utilizável, embora gere uma fração indesejada de poeira de silício <Cite id="bernreuter-production" /> <Cite id="saimm" />.
@@ -158,13 +158,15 @@ SiHCl₃ + H₂ → Si + 3HCl        (deposição)
 
 O HCl que sai do reator de deposição não é resíduo: é o próprio reagente que alimenta o reator de cloração. Somando as duas equações, o HCl desaparece dos dois lados e sobra apenas a transformação que interessa: silício bruto entra, silício puro sai <Cite id="jarkin-2021-part2" />.
 
-<DiagramFigure src="/assets/chlorine-loop.svg" alt="Diagrama do ciclo do cloro em quatro etapas: cloração do silício bruto com HCl, destilação do TCS, deposição que devolve silício sólido e HCl, e reciclagem do tetracloreto de silício de volta a TCS; setas mostram o HCl e o SiCl4 retornando ao início">
-O ciclo do cloro. O silício bruto entra na etapa 1 e o polissilício sai na etapa 3. São as duas únicas pontas abertas do sistema. Todo o resto circula: o HCl liberado na deposição volta para a cloração, e o tetracloreto de silício separado na destilação é reconvertido em TCS em vez de descartado. Desenho do autor, a partir de Jarkin et al. (partes 1 e 2) <Cite id="jarkin-2021-part2" /> <Cite id="jarkin-2021" />.
+<DiagramFigure src="/assets/chlorine-loop.svg" alt="A rota central passa por cloração, destilação e deposição. O HCl retorna à cloração. O SiCl₄ é convertido em TCS, que volta à destilação.">
+Siga as setas azuis do silício metalúrgico ao polissilício. À direita, o HCl liberado na deposição volta à cloração. Já o tetracloreto de silício (SiCl₄) passa por outra reação, indicada abaixo, antes de voltar à destilação como TCS. O esquema destaca as correntes principais e omite as perdas <Cite id="jarkin-2021-part2" /> <Cite id="jarkin-2021" />.
 </DiagramFigure>
 
 O mesmo vale para o subproduto mais incômodo da cloração, o tetracloreto de silício (SiCl₄). Em vez de sair como efluente clorado, ele volta ao processo por hidrocloração, junto com hidrogênio e mais silício bruto <Cite id="jarkin-2021-part2" /> <Cite id="jarkin-2021" />.
 
 Para cada quilo de polissilício produzido, o estágio de síntese direta gera de 2 a 5 kg de SiCl₄, e o estágio de deposição outros 11 a 14 kg <Cite id="jarkin-2021" />. Sem o reciclo, uma planta seria ao mesmo tempo uma fábrica de polissilício e uma fábrica de tetracloreto, nesta última numa proporção de dez para um. Por isso, uma planta de polissilício se mede pela energia que consome. A matéria-prima que descarta pesa menos: o cloro circula, e o que o sistema perde como resíduo é bem menos do que a equação do reator sugere.
+
+Na animação do PV-Manufacturing.org, acompanhe o silício desde o forno até a deposição de polissilício <Cite id="pv-mfg-polysilicon" />.
 
 <VideoPressEmbed id="ZlxguS11" title="Animação da rota de produção de polissilício" />
 
@@ -230,7 +232,7 @@ A Elkem vinha estudando rotas metalúrgicas desde o fim dos anos 1970 e chegou a
 A diferença essencial em relação ao processo Siemens é que o silício nunca passa por uma fase vaporizada: não há destilação de um gás, apenas metalurgia sucessiva <Cite id="elkem-solar-route" />.
 
 <DiagramFigure src="/assets/elkem-solar-kristiansand.jpg" alt="Vista externa da planta de silício grau solar da Elkem Solar em Kristiansand, Noruega">
-A planta de Kristiansand (Fiskå), onde a Elkem industrializou sua rota metalúrgica em 2009. A produção começou com 5.000 t/ano, subiu para 6.000 t/ano em 2011 e tinha capacidade projetada de ~7.500 t/ano <Cite id="elkem-solar-route" />. Bjoertvedt, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Solar_01.JPG" target="_blank" rel="noopener noreferrer">Elkem Solar</a> (CC BY-SA 3.0), Wikimedia Commons.
+A planta de Kristiansand (Fiskå), onde a Elkem industrializou sua rota metalúrgica em 2009. A produção começou com 5.000 t/ano, subiu para 6.000 t/ano em 2011 e tinha capacidade projetada de ~7.500 t/ano <Cite id="elkem-solar-route" />. Bjoertvedt, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Solar_01.JPG" target="_blank" rel="noopener noreferrer">Elkem Solar</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), Wikimedia Commons.
 </DiagramFigure>
 
 O ganho energético é o ponto central do argumento. A planta produzia silício com cerca de 70% menos energia que a rota Siemens de referência, e as emissões de CO₂ equivalente ficavam entre 10 e 30% das do processo Siemens. Eram 11 g contra 40–150 g de CO₂-eq por kg, conforme a rota e a localização da planta <Cite id="elkem-solar-route" />. O tempo de retorno energético de um módulo solar feito com esse material ficava abaixo de um ano <Cite id="elkem-solar-route" />.
@@ -246,7 +248,7 @@ Quem visita uma planta Siemens vê hastes de silício saindo do reator. A rota m
 A operação tinha dois sítios: Fiskå, em Kristiansand, produzia o silício grau solar (cerca de 7.300 toneladas por ano em 2018) e Herøya, em Porsgrunn, transformava o material em lingotes e blocos para exportação, principalmente para a fábrica da REC em Singapura <Cite id="rec-solar-epd" /> <Cite id="snl-rec" />.
 
 <DiagramFigure src="/assets/heroyha-industripark.jpg" alt="Parque industrial de Herøya, em Porsgrunn, Noruega">
-O parque industrial de Herøya, em Porsgrunn, onde o silício de Kristiansand era fundido em lingotes e cortado em blocos antes de seguir para Singapura <Cite id="rec-solar-epd" />. Bitjungle, <a href="https://commons.wikimedia.org/wiki/File:Her%C3%B8ya_Industripark.JPG" target="_blank" rel="noopener noreferrer">Herøya Industripark</a> (CC BY-SA 4.0), Wikimedia Commons.
+O parque industrial de Herøya, em Porsgrunn, onde o silício de Kristiansand era fundido em lingotes e cortado em blocos antes de seguir para Singapura <Cite id="rec-solar-epd" />. Bitjungle, <a href="https://commons.wikimedia.org/wiki/File:Her%C3%B8ya_Industripark.JPG" target="_blank" rel="noopener noreferrer">Herøya Industripark</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 #### O fim da linha norueguesa
@@ -261,8 +263,8 @@ A rota metalúrgica não perdeu por qualidade: as células provaram paridade el�
 
 As classes de pureza citadas acima ficam mais concretas quando se olham os números. A Tabela I do *review* de Xakalashe e Tangstad compara as análises químicas típicas dos quatro produtos da cadeia <Cite id="saimm" />:
 
-<DiagramFigure src="/assets/quartz-purity-ladder.svg" alt="Escala logarítmica de concentração de impurezas, de 1 ppb a 10.000 ppm, com o silício metalúrgico entre 5.000 e 15.000 ppm, o quartzo de alta pureza entre 8 e 10 ppm e o boro do cristal em 1 ppm">
-Sete ordens de grandeza separam o metal que sai do forno do quartzo mais limpo. Desenho do autor <Cite id="saimm" /> <Cite id="sibelco-hpq" /> <Cite id="quartzcorp-hpq" />.
+<DiagramFigure src="/assets/silicon-impurities.svg" alt="Ferro e boro em ppm no silício metalúrgico e no de grau eletrônico. O ferro passa de 2.000–3.000 para menos de 0,01 ppm e o boro de 40–80 para menos de 0,0002 ppm.">
+Cada intervalo entre linhas verticais multiplica a concentração por dez para a direita. A faixa azul mostra os valores no MG-Si. O círculo aberto indica o limite para o grau eletrônico e a seta aponta para concentrações menores <Cite id="saimm" />. Os requisitos do quartzo usado no cadinho se aplicam a outro material <Cite id="sibelco-hpq" /> <Cite id="quartzcorp-hpq" />.
 </DiagramFigure>
 
 | Elemento | MG-Si (ppm) | Grau solar (ppm) | Grau solar policristalino | Grau eletrônico (ppm) |
@@ -288,8 +290,8 @@ Repare também que a coluna do grau solar policristalino lista apenas o teor de 
 
 O preço do polissilício não oscila por acaso. Entre 1981 e 2004, o preço de contrato de longo prazo alternou entre pico e vale num intervalo regular de sete a oito anos <Cite id="bernreuter-market" />. O padrão tem nome: *pork cycle*, o ciclo do porco, e a causa é sempre o atraso entre o sinal e a resposta.
 
-<DiagramFigure src="/assets/polysilicon-pork-cycle.svg" alt="Diagrama do ciclo do preço em quatro etapas (escassez, investimento, o atraso de dois a três anos até as plantas entrarem em operação e a sobreoferta) com uma seta de retorno mostrando que o investimento para e a escassez volta; abaixo, um gráfico de linha do preço mostrando o pico em que a decisão de construir é tomada e, dois a três anos depois, o vale em que a capacidade entra em operação">
-Por que o preço cicla. O sinal de preço é verdadeiro, mas a resposta chega tarde: uma planta de polissilício leva de dois a três anos entre engenharia, obra e ramp-up. Quando a capacidade finalmente entra em operação, o mercado que a justificava já não existe. Desenho do autor, a partir de Bernreuter Research <Cite id="bernreuter-market" /> <Cite id="bernreuter-pork-cycle" />.
+<DiagramFigure src="/assets/polysilicon-pork-cycle.svg" alt="Curva ilustrativa do preço com dois pontos separados por dois a três anos. O investimento ocorre perto do pico e a fábrica começa a produzir quando o preço já caiu.">
+Entre a decisão de investir e o início da produção podem passar dois a três anos. Nesse intervalo, outras fábricas também podem entrar em operação. Se a oferta ultrapassar a demanda, o preço cai e menos projetos saem do papel. A curva ilustra esse mecanismo e não representa uma série de preços observados <Cite id="bernreuter-market" /> <Cite id="bernreuter-pork-cycle" />.
 </DiagramFigure>
 
 A indústria é, nas palavras da própria Bernreuter Research, um superpetroleiro com longa distância de frenagem: quando a queda do preço sinaliza que se deve parar de investir, a obra já está em andamento e não se interrompe sem prejuízo considerável. O resultado é sobrecapacidade, que acelera a queda. E como ninguém investe enquanto o preço cai, a oferta só reage quando o preço volta a subir, tarde demais <Cite id="bernreuter-market" />.

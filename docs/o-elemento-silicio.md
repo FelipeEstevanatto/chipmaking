@@ -6,17 +6,13 @@ dataAsOf: 2026
 
 # O elemento silício
 
-Todos os capítulos deste site tratam do silício como matéria-prima: minério, forno, lingote, wafer, transistor. Esta página faz o caminho inverso e olha para o átomo: as constantes que a indústria não escolhe, apenas obedece.
+Comece pelo átomo de silício. Ao consultar a tabela, procure o ponto de fusão para entender o [crescimento do cristal](/fabricacao-wafers) e a energia da banda proibida para estudar a absorção de luz na [célula solar](/celulas-solares).
 
-Elas reaparecem em cada etapa da cadeia. O [forno de arco](/mineracao-mg-si) precisa vencer uma ligação forte; o [crescimento do cristal](/fabricacao-wafers) precisa de uma rede que se repete; a [célula solar](/celulas-solares) é limitada por um número que está nesta tabela desde o começo.
-
-Esta página percorre, nesta ordem:
-
-1. [A ficha do elemento](#a-ficha-do-elemento): as constantes que a indústria não escolhe.
-2. [A rede que o silício forma](#a-rede-que-o-silicio-forma): como esses números se arranjam no espaço, e o que o silício faz com carbono, germânio, oxigênio e nitrogênio.
-3. [O gap indireto](#o-gap-indireto-explica-mais-do-que-o-solar): por que ele limita a absorção de luz.
-4. [Os três isótopos](#os-tres-isotopos): a mistura que a natureza entrega.
-5. [Por que a indústria usa este elemento](#por-que-a-industria-usa-este-elemento): o que o silício tem, e o que ele não tem.
+1. [A ficha do elemento](#a-ficha-do-elemento)
+2. [A rede que o silício forma](#a-rede-que-o-silicio-forma)
+3. [O gap indireto](#o-gap-indireto-explica-mais-do-que-o-solar)
+4. [Os três isótopos](#os-tres-isotopos)
+5. [Por que a indústria usa este elemento](#por-que-a-industria-usa-este-elemento)
 
 O resto da página segue essa ordem.
 

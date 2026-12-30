@@ -8,9 +8,9 @@
     </g>
   </defs>
   <style>
-    .lbl { font: 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .note { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a5568; }
-    .head { font: 600 15px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .lbl { font: 16.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .note { font: 16.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a5568; }
+    .pt { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
     .sig { fill: #4299e1; stroke: #2b6cb0; stroke-width: 1; }
     .pwr { fill: #e53e3e; stroke: #c53030; stroke-width: 1; }
     .dev { fill: #2d3748; stroke: #1a202c; stroke-width: 1; }
@@ -21,8 +21,8 @@
     .divider { stroke: #cbd5e0; stroke-width: 1.5; stroke-dasharray: 6 5; }
   </style>
 
-  <text class="head" x="205" y="34" text-anchor="middle">front-side power</text>
-  <text class="head" x="585" y="34" text-anchor="middle">backside power (BSPDN)</text>
+  <text class="pt" x="205" y="34" text-anchor="middle">front-side power</text>
+  <text class="pt" x="585" y="34" text-anchor="middle">backside power (BSPDN)</text>
   <line class="divider" x1="400" y1="52" x2="400" y2="352" />
 
   <!-- ================= LEFT: power shares the front metal ================= -->

@@ -8,27 +8,27 @@ dataAsOf: 2025
 
 Metallurgical-grade silicon ([MG-Si](/en/glossario)) contains metallic and dopant impurities that compromise the performance of semiconductors and solar panels <Cite id="umg-si-paper" />. To reach polysilicon grade (polycrystalline silicon of very high purity), it must be chemically refined <Cite id="csiro" />.
 
-The raw material was never the bottleneck: silicon is the second most abundant element in the Earth's crust, behind oxygen only <Cite id="pv-mfg-polysilicon" />. All of the value in this step lies in separating from the silicon the few atoms of boron, phosphorus and metals that ruin a transistor or a solar cell, and no physical filtration can do that job.
+Silicon is the second most abundant element in Earth’s crust after oxygen <Cite id="pv-mfg-polysilicon" />. As you follow the purification process, look for the step that converts silicon into a gaseous compound and the one that recovers solid silicon.
 
 The chapter follows the chemical route in seven steps:
 
-1. [Overview of the route](#overview-of-the-route): the map of the process and the split between the two routes.
-2. [From the arc furnace to MG-Si](#from-the-arc-furnace-to-mg-si): the reactions that produce the starting silicon.
-3. [Conversion to trichlorosilane (TCS)](#conversion-to-trichlorosilane-tcs): how silicon becomes a gas so it can be distilled.
-4. [Processes for obtaining solid polysilicon](#processes-for-obtaining-solid-polysilicon): the two reactors that turn the gas back into a solid.
-5. [The metallurgical route (UMG)](#the-metallurgical-route-umg): the chlorine-free alternative and the Elkem case.
-6. [How much purity is actually needed?](#how-much-purity-is-actually-needed): the numbers that separate the purity grades.
-7. [Market dynamics and history](#market-dynamics-and-history): the price cycles and the Chinese ascent.
+1. [Overview of the route](#overview-of-the-route)
+2. [From the arc furnace to MG-Si](#from-the-arc-furnace-to-mg-si)
+3. [Conversion to trichlorosilane (TCS)](#conversion-to-trichlorosilane-tcs)
+4. [Processes for obtaining solid polysilicon](#processes-for-obtaining-solid-polysilicon)
+5. [The metallurgical route (UMG)](#the-metallurgical-route-umg)
+6. [How much purity is actually needed?](#how-much-purity-is-actually-needed)
+7. [Market dynamics and history](#market-dynamics-and-history)
 
 The text follows that order.
 
 ## Overview of the route
 
-<DiagramFigure src="/assets/polysilicon-process.svg" alt="Flow chart of the polysilicon route: quartz and carbon in the arc furnace, ground MG-Si, fluidized bed chlorination forming trichlorosilane, fractional distillation, and deposition in either the Siemens reactor or the fluidized bed reactor">
-The full route: quartz becomes crude silicon in the arc furnace, crude silicon becomes a gas so that it can be distilled, and the gas becomes solid silicon again, now ultrapure, in the deposition reactors.
+<DiagramFigure src="/assets/polysilicon-process.svg" alt="Quartz and carbon enter an arc furnace. The silicon cools and is ground to a powder. Chlorination produces crude trichlorosilane, which is distilled before deposition in a Siemens or fluidized bed reactor.">
+Follow the arrows down to the distillation column, then compare where the silicon grows. In the Siemens reactor it thickens heated rods. In the fluidized bed it coats moving seed particles, forming granules. The diagram shows the TCS-fed version of the fluidized bed reactor. Equipment and particles are not to scale <Cite id="bernreuter-production" />.
 </DiagramFigure>
 
-Silicon is purified as a gas. Turned into trichlorosilane, which boils at 31.8 °C, it can be separated by fractional distillation, the same method oil refineries use, from impurities no filter would hold back <Cite id="pv-mfg-polysilicon" />. Distilling the gas and depositing a solid again is what takes metallurgical-grade silicon to solar or electronic grade.
+Grinding exposes more silicon to hydrogen chloride. The reaction produces trichlorosilane (TCS), a volatile compound that boils at 31.8 °C <Cite id="pv-mfg-polysilicon" />. Repeated evaporation and condensation in the column separate TCS from compounds with different boiling points. The purified vapor then supplies the silicon that deposits as a solid.
 
 ### Two routes out of the same MG-Si
 
@@ -40,10 +40,10 @@ This page follows the chemical route, which dominates the market and is the only
 
 ## From the arc furnace to MG-Si
 
-The step before this page already delivers the starting material. Quartz (SiO₂) is reduced with carbon in a submerged electric arc furnace at about 2000 °C <Cite id="csiro" />, in a sequence of reactions where silicon carbide (SiC) is an essential intermediate:
+The step before this page already delivers the starting material. Quartz (SiO₂) is reduced with carbon in a submerged electric arc furnace at about 2,000 °C <Cite id="csiro" /> <Cite id="pv-mfg-polysilicon" />, in a sequence of reactions where silicon carbide (SiC) is an essential intermediate:
 
-<DiagramFigure src="/assets/submerged-arc-furnace.svg" alt="Section through two electrodes of a submerged-arc furnace, with all three shown in plan. Gas leaves through the hood duct and liquid silicon flows into a ladle. The reaction panel shows carbide forming in the charge and silicon forming in the crater. Detail B enlarges the crater.">
-The submerged-arc furnace where MG-Si is made, described in detail in the mining chapter. The reaction panel traces the charge and gas through the furnace zones <Cite id="ringdalen-furnace-gas-2022" />. Author's drawing, from <Cite id="saimm" /> <Cite id="saevarsdottir-2010" />.
+<DiagramFigure src="/assets/mg-si-feed.svg" alt="Two electrodes enter a bed of quartz and carbon. Molten silicon flows into a ladle. Below, cooled silicon passes through a mill and emerges as powder.">
+Gas rises through the charge while molten silicon collects at the bottom of the furnace <Cite id="ringdalen-furnace-gas-2022" />. Follow the metal from the ladle to the mill. Once solid, it can be ground to expose more surface to the gas in the next step. Schematic section, not to scale <Cite id="saimm" /> <Cite id="saevarsdottir-2010" />.
 </DiagramFigure>
 
 ```text
@@ -106,8 +106,8 @@ The purified TCS gas is converted back into solid, ultra-pure metallic silicon b
 
 The Siemens process was created in the 1950s by Siemens and Wacker and is the dominant method worldwide <Cite id="bernreuter-production" />. TCS gas is injected together with hydrogen (H₂) into a steel bell-jar reactor where graphite electrodes pass current through a U-shaped silicon core, the seed <Cite id="pv-mfg-polysilicon" />. That core is electrically heated to about 1100–1150 °C <Cite id="bernreuter-production" />, and the TCS undergoes hydrogen reduction, in a mechanism equivalent to a CVD (*chemical vapour deposition*) process: solid silicon deposits on the seed and grows around it, releasing gaseous HCl <Cite id="pv-mfg-polysilicon" />.
 
-<DiagramFigure src="/assets/siemens-reactor.svg" alt="Cross-section of the Siemens bell-jar reactor: on the left, the steel bell jar with two incandescent U-shaped silicon filaments on graphite electrodes, TCS and hydrogen entering at the base and spent gas leaving at the top; on the right, a magnified view of the rod surface showing silicon depositing onto it">
-The Siemens reactor in cross-section. On the left, the closed steel bell jar: graphite electrodes pass through the base and heat the U-shaped silicon filaments by Joule effect, so that they glow at 1100–1150 °C while the TCS and hydrogen rise between them. On the right, a magnified view of the rod surface: hydrogen reduction of TCS deposits silicon onto the filament, which thickens until it becomes a rod. Author's drawing, after Bernreuter Research and PV-Manufacturing.org <Cite id="bernreuter-production" /> <Cite id="pv-mfg-polysilicon" />.
+<DiagramFigure src="/assets/siemens-reactor.svg" alt="Inverted U-shaped filaments stand on graphite contacts inside a bell jar. Gas enters at the base. A cross-section shows new silicon around the filament.">
+Current heats the filaments to 1,100–1,150 °C. At the hot surface, trichlorosilane reacts with hydrogen and deposits silicon. Compare the cross-sections below the bell jar. The blue core is the original filament. The grey layer is the silicon that builds up around it. Schematic, not to scale <Cite id="bernreuter-production" /> <Cite id="pv-mfg-polysilicon" />.
 </DiagramFigure>
 
 The deposition reaction is exactly the reverse of the chlorination that produced the TCS a few steps earlier <Cite id="saimm" />:
@@ -128,8 +128,8 @@ Purity classes <Cite id="bernreuter-production" />:
 
 ### Fluidized bed reactor (FBR)
 
-<DiagramFigure src="/assets/fbr-reactor.svg" alt="Cross-section of the fluidized bed reactor: silicon seeds fall in from the top, silane gas injected at the base keeps the particles suspended, wall heaters hold 650 to 700 °C, and the granules grow until they are withdrawn continuously from the bottom">
-The fluidized bed reactor in cross-section. Seeds enter from above and sink; the silane injected at the base rises and keeps the particles suspended, so every grain is surrounded by fresh gas at all times. Wall heaters hold 650–700 °C, and silicon accumulates on the seeds, which thicken as they descend, until the granules are withdrawn continuously from the bottom. Author's drawing, after Bernreuter Research <Cite id="bernreuter-production" />.
+<DiagramFigure src="/assets/fbr-reactor.svg" alt="Seeds enter from above, gas rises through the distributor and granules leave near the base. The lower section shows the seed inside a granule.">
+In this variant, rising gas keeps the seeds suspended. At 650–700 °C, silane decomposes and silicon coats each seed. Compare the blue core with the grey layer of the granule. Particles mix throughout the bed while granules are withdrawn continuously. Schematic, not to scale <Cite id="bernreuter-production" />.
 </DiagramFigure>
 
 A continuous-flow method in which silicon seed particles are kept suspended by a carrier gas containing monosilane (SiH₄) or TCS <Cite id="bernreuter-production" />. The gas decomposes at much lower temperatures, 650–700 °C for monosilane, accumulating silicon on the seeds until granules form and are continuously harvested, with none of the rod-fracturing step. It consumes roughly 90% less electricity than the Siemens process, produces more silicon per unit of reactor volume and delivers the product in a directly usable form, although it also produces an unwanted fraction of silicon dust <Cite id="bernreuter-production" /> <Cite id="saimm" />.
@@ -158,13 +158,15 @@ SiHCl₃ + H₂ → Si + 3HCl        (deposition)
 
 The HCl leaving the deposition reactor is not waste: it is the very reagent that feeds the chlorination reactor. Adding the two equations together, the HCl cancels out on both sides and only the transformation that matters remains: raw silicon goes in, pure silicon comes out <Cite id="jarkin-2021-part2" />.
 
-<DiagramFigure src="/assets/chlorine-loop.svg" alt="Diagram of the four-step chlorine loop: chlorination of raw silicon with HCl, distillation of the TCS, deposition returning solid silicon and HCl, and recycling of the silicon tetrachloride back into TCS; arrows show the HCl and SiCl4 returning to the start">
-The chlorine loop. Raw silicon enters at step 1 and polysilicon leaves at step 3. Those are the only two open ends of the system. Everything else circulates: the HCl released during deposition goes back to chlorination, and the silicon tetrachloride separated in distillation is converted back into TCS rather than discarded. Author's drawing, after Jarkin et al. (parts 1 and 2) <Cite id="jarkin-2021-part2" /> <Cite id="jarkin-2021" />.
+<DiagramFigure src="/assets/chlorine-loop.svg" alt="The main route runs through chlorination, distillation and deposition. HCl returns to chlorination. Silicon tetrachloride is converted to TCS for distillation.">
+Follow the blue arrows from metallurgical silicon to polysilicon. On the right, HCl released during deposition returns to chlorination. Silicon tetrachloride (SiCl₄) undergoes the reaction shown at the bottom before returning to distillation as TCS. The diagram shows selected streams and omits losses <Cite id="jarkin-2021-part2" /> <Cite id="jarkin-2021" />.
 </DiagramFigure>
 
 The same applies to the most awkward byproduct of chlorination, silicon tetrachloride (SiCl₄). Instead of leaving as a chlorinated effluent, it returns to the process through hydrochlorination, together with hydrogen and more raw silicon <Cite id="jarkin-2021-part2" /> <Cite id="jarkin-2021" />.
 
 For every kilogram of polysilicon produced, the direct-synthesis stage generates 2 to 5 kg of SiCl₄, and the deposition stage another 11 to 14 kg <Cite id="jarkin-2021" />. Without recycling, a plant would be a polysilicon factory and a tetrachloride factory at the same time, the latter at a ratio of ten to one. For that reason, a polysilicon plant is judged by the energy it consumes. The raw material it throws away matters less: the chlorine circulates, and what the system loses as waste is far less than the reactor equation suggests.
+
+In this animation from PV-Manufacturing.org, follow the silicon from the furnace to polysilicon deposition <Cite id="pv-mfg-polysilicon" />.
 
 <VideoPressEmbed id="ZlxguS11" title="Animation of the polysilicon production route" />
 
@@ -230,7 +232,7 @@ Elkem had been studying metallurgical routes since the late 1970s and reached th
 The essential difference from the Siemens process is that the silicon never passes through a vaporised phase: there is no distillation of a gas, only successive metallurgy <Cite id="elkem-solar-route" />.
 
 <DiagramFigure src="/assets/elkem-solar-kristiansand.jpg" alt="Exterior view of the Elkem Solar solar-grade silicon plant in Kristiansand, Norway">
-The Kristiansand plant (Fiskå), where Elkem industrialised its metallurgical route in 2009. Production began at 5,000 t/year, rose to 6,000 t/year in 2011 and had a projected capacity of ~7,500 t/year <Cite id="elkem-solar-route" />. Bjoertvedt, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Solar_01.JPG" target="_blank" rel="noopener noreferrer">Elkem Solar</a> (CC BY-SA 3.0), Wikimedia Commons.
+The Kristiansand plant (Fiskå), where Elkem industrialised its metallurgical route in 2009. Production began at 5,000 t/year, rose to 6,000 t/year in 2011 and had a projected capacity of ~7,500 t/year <Cite id="elkem-solar-route" />. Bjoertvedt, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Solar_01.JPG" target="_blank" rel="noopener noreferrer">Elkem Solar</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), Wikimedia Commons.
 </DiagramFigure>
 
 The energy gain is the core of the argument. The plant produced silicon with about 70% less energy than the reference Siemens route, and CO₂-equivalent emissions were between 10 and 30% of those of the Siemens process. That was 11 g against 40–150 g of CO₂-eq per kg, depending on the route and plant location <Cite id="elkem-solar-route" />. The energy payback time of a solar module made from that material was under one year <Cite id="elkem-solar-route" />.
@@ -246,7 +248,7 @@ Anyone who visits a Siemens plant sees rods of silicon coming out of the reactor
 The operation had two sites: Fiskå, in Kristiansand, produced the solar-grade silicon (around 7,300 tonnes per year in 2018) and Herøya, in Porsgrunn, turned the material into ingots and blocks for export, mainly to REC's plant in Singapore <Cite id="rec-solar-epd" /> <Cite id="snl-rec" />.
 
 <DiagramFigure src="/assets/heroyha-industripark.jpg" alt="Herøya industrial park in Porsgrunn, Norway">
-The Herøya industrial park in Porsgrunn, where the Kristiansand silicon was melted into ingots and cut into blocks before heading to Singapore <Cite id="rec-solar-epd" />. Bitjungle, <a href="https://commons.wikimedia.org/wiki/File:Her%C3%B8ya_Industripark.JPG" target="_blank" rel="noopener noreferrer">Herøya Industripark</a> (CC BY-SA 4.0), Wikimedia Commons.
+The Herøya industrial park in Porsgrunn, where the Kristiansand silicon was melted into ingots and cut into blocks before heading to Singapore <Cite id="rec-solar-epd" />. Bitjungle, <a href="https://commons.wikimedia.org/wiki/File:Her%C3%B8ya_Industripark.JPG" target="_blank" rel="noopener noreferrer">Herøya Industripark</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized), Wikimedia Commons.
 </DiagramFigure>
 
 #### The end of the Norwegian line
@@ -261,8 +263,8 @@ The metallurgical route did not lose on quality: the cells proved electrical par
 
 The purity classes mentioned above become far more concrete when you look at the numbers. Table I of the Xakalashe and Tangstad review compares the typical chemical analyses of the four products in the chain <Cite id="saimm" />:
 
-<DiagramFigure src="/assets/quartz-purity-ladder.svg" alt="Logarithmic scale of impurity concentration, from 1 ppb to 10,000 ppm, with metallurgical silicon between 5,000 and 15,000 ppm, high-purity quartz between 8 and 10 ppm and boron in the crystal at 1 ppm">
-Seven orders of magnitude separate the metal that leaves the furnace from the cleanest quartz. Author's drawing <Cite id="saimm" /> <Cite id="sibelco-hpq" /> <Cite id="quartzcorp-hpq" />.
+<DiagramFigure src="/assets/silicon-impurities.svg" alt="Iron and boron in metallurgical and electronic-grade silicon. Iron drops from 2,000–3,000 to below 0.01 ppm and boron from 40–80 to below 0.0002 ppm.">
+Each vertical grid line marks a tenfold increase in concentration to the right. The blue band shows the range in MG-Si. The open circle marks the upper limit for electronic grade and the arrow points toward lower concentrations <Cite id="saimm" />. Purity requirements for crucible quartz apply to a different material <Cite id="sibelco-hpq" /> <Cite id="quartzcorp-hpq" />.
 </DiagramFigure>
 
 | Element | MG-Si (ppm) | Solar grade (ppm) | Polycrystalline solar grade | Electronic grade (ppm) |
@@ -288,8 +290,8 @@ Note also that the polycrystalline solar grade column lists only the silicon con
 
 Polysilicon prices do not swing by accident. Between 1981 and 2004, the long-term contract price alternated between peak and trough at a regular interval of seven to eight years <Cite id="bernreuter-market" />. The pattern has a name: the *pork cycle*, and the cause is always the delay between signal and response.
 
-<DiagramFigure src="/assets/polysilicon-pork-cycle.svg" alt="Diagram of the four-step price cycle (shortage, investment, the two-to-three-year delay before the plants start up, and oversupply) with a return arrow showing that investment stops and the shortage comes back; below it, a line chart of the price showing the peak at which the decision to build is taken and, two to three years later, the trough into which the capacity comes online">
-Why the price cycles. The price signal is truthful, but the response arrives late: a polysilicon plant takes two to three years from engineering through construction to ramp-up. By the time the capacity actually starts up, the market that justified it no longer exists. Author's drawing, after Bernreuter Research <Cite id="bernreuter-market" /> <Cite id="bernreuter-pork-cycle" />.
+<DiagramFigure src="/assets/polysilicon-pork-cycle.svg" alt="Illustrative price curve with two points two to three years apart. Investment occurs near the peak and the plant starts production after the price has fallen.">
+Two to three years can pass between the investment decision and the start of production. Other plants can come online in the meantime. If supply outpaces demand, prices fall and fewer projects go ahead. The curve illustrates this mechanism without plotting historical prices <Cite id="bernreuter-market" /> <Cite id="bernreuter-pork-cycle" />.
 </DiagramFigure>
 
 The industry is, in Bernreuter Research's own words, a supertanker with a long braking distance: by the time a falling price signals that investment should stop, construction is already under way and cannot be halted without considerable loss. The result is overcapacity, which accelerates the fall. And because nobody invests while the price is falling, supply only reacts once the price rises again, too late <Cite id="bernreuter-market" />.

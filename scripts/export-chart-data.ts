@@ -18,6 +18,11 @@ import { mkdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { CHARTS } from '../docs/.vitepress/theme/charts/specs'
+import {
+  USGS_SILICON_EDITIONS,
+  USGS_SILICON_PRODUCERS,
+  USGS_SILICON_YEARS,
+} from '../docs/.vitepress/theme/usgs-silicon'
 import type { ChartLabel, ChartName } from '../docs/.vitepress/theme/charts/types'
 
 const repo = dirname(dirname(fileURLToPath(import.meta.url)))
@@ -91,5 +96,20 @@ for (const spec of Object.values(CHARTS)) {
   writeFileSync(file, rows.map((row) => row.join(',')).join('\n') + '\n', 'utf8')
   written.push(`${spec.slug}.csv (${rows.length - 1} rows)`)
 }
+
+// Keep the USGS estimate year separate from the edition that published it.
+const production = [['year', 'edition', 'producer', 'silicon_metal_kt_Si', 'ferrosilicon_kt_Si']]
+for (const [i, year] of USGS_SILICON_YEARS.entries()) {
+  const edition = USGS_SILICON_EDITIONS[i]?.match(/^usgs-mcs-(\d{4})$/)?.[1]
+  for (const producer of USGS_SILICON_PRODUCERS) {
+    const values = [producer.metal[i], producer.ferro[i]]
+    if (!edition || !values.every(Number.isFinite)) {
+      throw new Error('Incomplete USGS series for ' + producer.en + ' in ' + year)
+    }
+    production.push([year, edition, producer.en, ...values].map(cell))
+  }
+}
+writeFileSync(join(outDir, 'usgs-silicon.csv'), production.map(row => row.join(',')).join('\n') + '\n')
+written.push('usgs-silicon.csv (' + (production.length - 1) + ' rows)')
 
 console.log(`wrote ${written.length} files to docs/public/data:\n  ${written.join('\n  ')}`)

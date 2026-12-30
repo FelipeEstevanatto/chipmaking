@@ -8,7 +8,7 @@ dataAsOf: 2026
 
 # Solar cells and modules
 
-A silicon wafer has two industrial destinations. One is the semiconductor fab, which runs through [photolithography](/en/fotolitografia) on its way to [transistors](/en/transistores). The other is the photovoltaic cell line, where the same material, at lower purity, becomes the cell that turns light into electricity.
+On the solar cell line, follow both the path of light into the wafer and the path of current through the cell. In the drawing, find the surface that receives light and the contacts that connect the cell to an external circuit.
 
 The crystalline silicon cell is by far the dominant technology: in 2023 it accounted for about 97% of the photovoltaic market, against 3% for thin-film technologies <Cite id="itrpv-2024" />. Within silicon, monocrystalline Czochralski dominates almost absolutely. Multicrystalline wafers are no longer mass-produced <Cite id="itrpv-2024" />. The older figure that recurs through this chapter, at least 80%, comes from the 2011 survey by Xakalashe and Tangstad <Cite id="saimm" />.
 
@@ -20,13 +20,13 @@ The finished cell in cross-section. The ray one pyramid reflects is caught by th
 
 A finished cell comes out of seven steps, in this order:
 
-1. [Saw damage removal](#saw-damage-removal): the etch that takes off the damage left by the saw.
-2. [Texturing](#texturing): the roughness that lets light in instead of back out.
-3. [Emitter diffusion](#emitter-diffusion-the-p-n-junction): the p-n junction that turns the wafer into a device.
-4. [Edge isolation](#edge-isolation): cutting the short between the two faces.
-5. [Anti-reflection coating](#anti-reflection-coating): less reflection, and surface passivation with it.
-6. [Metallisation](#metallisation): the contacts, where every millimetre of silver is a millimetre without light.
-7. [Contact firing](#contact-firing): the heat step that drives the metal through the anti-reflection layer.
+1. [Saw damage removal](#saw-damage-removal)
+2. [Texturing](#texturing)
+3. [Emitter diffusion](#emitter-diffusion-the-p-n-junction)
+4. [Edge isolation](#edge-isolation)
+5. [Anti-reflection coating](#anti-reflection-coating)
+6. [Metallisation](#metallisation)
+7. [Contact firing](#contact-firing)
 
 The choice of p-type dopant (boron or gallium) runs through the third step and became a subsection inside it: it changed the product; the process sequence stayed the same. These seven steps build the classic p-type cell; the n-type designs that replaced it in mass production are covered in [current cells](#current-cells).
 
@@ -152,7 +152,7 @@ A few numbers from the most recent report measure how much has changed:
   <DataChart chart="pv-efficiency" />
 </ClientOnly>
 
-The gap between the first two bars in that chart and the last three is this chapter's contest in miniature. What you can buy today is silicon, and what promises the next jump is the perovskite-on-silicon tandem, which has already reached 35% in the laboratory <Cite id="fraunhofer-pv-report" />. Single-cell records are in the comparative chart from [NREL](https://www.nrel.gov/pv/cell-efficiency.html) <Cite id="nrel-efficiency" />.
+Compare the bars for commercial modules with those for laboratory cells. In the laboratory, a perovskite-on-silicon tandem cell reached 35% efficiency <Cite id="fraunhofer-pv-report" />. The National Laboratory of the Rockies (NLR) tracks research cell efficiency records by technology <Cite id="nrel-efficiency" />.
 
 If the tandem takes hold, it uses the silicon wafer as a substrate and adds a layer on top. The quartz-to-wafer path described on this site stays the same, and the value per wafer rises.
 

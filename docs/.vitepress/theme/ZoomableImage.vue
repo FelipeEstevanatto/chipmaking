@@ -23,7 +23,7 @@ const labels = computed(() =>
         zoomOut: 'Zoom out',
         reset: 'Reset zoom',
         close: 'Close',
-        hint: 'Scroll or double-click to zoom, drag to pan',
+        hint: 'Zoom with + or -. Use the arrow keys to pan or drag the image.',
       }
     : {
         open: 'Ampliar imagem',
@@ -31,7 +31,7 @@ const labels = computed(() =>
         zoomOut: 'Diminuir zoom',
         reset: 'Restaurar zoom',
         close: 'Fechar',
-        hint: 'Use a roda do mouse ou clique duas vezes para ampliar; arraste para mover',
+        hint: 'Use + ou - para ajustar o zoom. Mova a imagem com as setas ou arraste.',
       },
 )
 
@@ -48,6 +48,8 @@ const MAX = 10
 const STEP = 1.4
 
 const zoomImg = ref<HTMLImageElement | null>(null)
+const trigger = ref<HTMLButtonElement | null>(null)
+const toolbar = ref<HTMLElement | null>(null)
 const closeBtn = ref<HTMLButtonElement | null>(null)
 
 let restoreOverflow = ''
@@ -126,6 +128,21 @@ function onKeydown(event: KeyboardEvent) {
   else if (event.key === '+' || event.key === '=') zoomBy(STEP)
   else if (event.key === '-' || event.key === '_') zoomBy(1 / STEP)
   else if (event.key === '0') reset()
+  else if (event.key === 'Tab') {
+    const buttons = [...(toolbar.value?.querySelectorAll('button') ?? [])]
+    const first = buttons[0]
+    const last = buttons[buttons.length - 1]
+    if (event.shiftKey && document.activeElement === first) last?.focus()
+    else if (!event.shiftKey && document.activeElement === last) first?.focus()
+    else return
+  } else if (scale.value > MIN && zoomImg.value && event.key.startsWith('Arrow')) {
+    const { width, height } = zoomImg.value.getBoundingClientRect()
+    const dx = event.key === 'ArrowRight' ? -48 : event.key === 'ArrowLeft' ? 48 : 0
+    const dy = event.key === 'ArrowDown' ? -48 : event.key === 'ArrowUp' ? 48 : 0
+    tx.value = Math.max(-width / 2, Math.min(width / 2, tx.value + dx))
+    ty.value = Math.max(-height / 2, Math.min(height / 2, ty.value + dy))
+  } else return
+  event.preventDefault()
 }
 
 function lockScroll(lock: boolean) {
@@ -148,13 +165,14 @@ watch(open, async (isOpen) => {
   } else {
     window.removeEventListener('keydown', onKeydown)
     lockScroll(false)
+    trigger.value?.focus({ preventScroll: true })
   }
 })
 
 onBeforeUnmount(() => {
   if (typeof window === 'undefined') return
   window.removeEventListener('keydown', onKeydown)
-  lockScroll(false)
+  if (open.value) lockScroll(false)
 })
 </script>
 
@@ -163,8 +181,9 @@ onBeforeUnmount(() => {
     <button
       v-if="zoomable"
       type="button"
+      ref="trigger"
       class="zoomable-trigger"
-      :aria-label="labels.open"
+      :aria-label="[labels.open, alt].filter(Boolean).join(', ')" aria-haspopup="dialog"
       :title="labels.open"
       @click="openViewer"
     >
@@ -188,11 +207,11 @@ onBeforeUnmount(() => {
         :aria-label="alt || labels.open"
         @click.self="closeViewer"
       >
-        <div class="zoomable-toolbar">
+        <div ref="toolbar" class="zoomable-toolbar">
           <button type="button" :aria-label="labels.zoomOut" :title="labels.zoomOut" @click="zoomBy(1 / STEP)">
             &minus;
           </button>
-          <span class="zoomable-readout">{{ Math.round(scale * 100) }}%</span>
+          <span class="zoomable-readout" aria-live="polite">{{ Math.round(scale * 100) }}%</span>
           <button type="button" :aria-label="labels.zoomIn" :title="labels.zoomIn" @click="zoomBy(STEP)">
             +
           </button>
@@ -309,8 +328,8 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-width: 32px;
-  height: 32px;
+  min-width: 40px;
+  height: 40px;
   padding: 0 8px;
   border: 0;
   border-radius: 7px;
@@ -383,6 +402,12 @@ onBeforeUnmount(() => {
   color: rgba(255, 255, 255, 0.72);
   font-size: 0.75rem;
   text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zoomable-image, .zoomable-badge {
+    transition: none;
+  }
 }
 
 @media (max-width: 640px) {

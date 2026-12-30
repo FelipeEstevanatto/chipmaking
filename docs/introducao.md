@@ -1,24 +1,39 @@
 ---
 title: Introdução
-description: Produção de silício metálico (USGS), o quartzo como matéria-prima, e por que células solares e chips exigem purezas diferentes.
+description: Do quartzo ao wafer, com dados do USGS sobre a produção de silício metálico e ferrossilício.
 dataAsOf: 2025
 ---
 
 # Introdução
 
-<DiagramFigure src="/pdf-images/p01-1.jpeg" alt="Silício metálico cristalino">
-Amostra de silício metalúrgico, o produto industrial que depois vira wafers para células solares e chips.
+O silício é o segundo elemento mais abundante na crosta terrestre <Cite id="pv-mfg-polysilicon" />. No quartzo, ele está ligado ao oxigênio. Para separar os dois, a indústria aquece quartzo (SiO₂) com carbono num forno de arco <Cite id="saimm" />.
+
+O silício que sai do forno ainda contém impurezas que prejudicam o desempenho de células solares e transistores <Cite id="umg-si-paper" />. Nos próximos capítulos, acompanhe a purificação do silício, o crescimento do cristal e o corte em lâminas, os wafers.
+
+<DiagramFigure src="/assets/silicon-wafer-300mm.jpg" alt="Wafer de silício de 300 mm com superfície espelhada">
+Depois da purificação, do crescimento do cristal e do corte, o polimento deixa a superfície do wafer lisa a ponto de refletir a luz como um espelho. Peellden, <a href="https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg" target="_blank" rel="noopener noreferrer">12-inch silicon wafer</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
-A fabricação de wafers de silício em quantidade e qualidade é um dos principais fatores determinantes para o preço de painéis solares, e essencial para a produção de chips de computadores. Porém a pureza necessária do material para esses dois setores é completamente diferente, e segundo a edição de 2026 do *Mineral Commodity Summaries* do Serviço Geológico dos Estados Unidos (USGS) <Cite id="usgs-mcs-2026" />, a China respondeu por quase 80% da produção mundial estimada de materiais de silício (silício metálico e ferrossilício) em 2025.
+Acompanhe primeiro a produção por país e depois compare as dimensões do wafer e do transistor.
+
+1. [Produção estimada](#producao-estimada)
+2. [Escala](#escala)
 
 ## Produção estimada {#producao-estimada}
 
-Milhares de toneladas de silício metálico (não confundir com polissilício de grau eletrônico) e de ferrossilício, a partir das edições de 2024 a 2026 do USGS:
+O silício metálico que sai do forno pode seguir para a purificação. Já o ferrossilício é uma liga de ferro e silício usada na produção de aço. O Serviço Geológico dos Estados Unidos (USGS) informa quanto silício há em cada produto <Cite id="usgs-mcs-2026" />.
+
+Em 2025, a China respondeu por quase 80 % da produção mundial estimada de silício contido no silício metálico e no ferrossilício <Cite id="usgs-mcs-2026" />.
+
+Escolha o produto e leia uma coluna de cima para baixo para comparar os países no mesmo ano. A tabela indica milhares de toneladas de silício. No caso do ferrossilício, o ferro da liga fica fora da conta.
 
 <UsgsProductionTable />
 
-O USGS publica silício metálico e ferrossilício separadamente desde a edição de 2024, que publica 2022; as edições de 2020 a 2023 somavam os dois produtos em uma única série, em teor de silício, e é por isso que a tabela começa em 2022. Cada edição revisa os anos anteriores, então parte da variação entre as colunas é revisão, não produção. Cada coluna traz a estimativa mais recente para o ano: 2022 na edição de 2024 <Cite id="usgs-mcs-2024" />, 2023 na de 2025 <Cite id="usgs-mcs-2025" />, e 2024 e 2025 na de 2026 <Cite id="usgs-mcs-2026" />. Os Estados Unidos aparecem como *W* (dado retido) nas três edições, e o total mundial exclui a produção americana.
+Na edição de 2023, o USGS somava o silício dos dois produtos na maioria das linhas. Para Butão, Índia, Malásia, Polônia e Ucrânia, a nota 9 indica que a estimativa incluía apenas o silício do ferrossilício <Cite id="usgs-mcs" />.
+
+A edição de 2024 separou os produtos e forneceu os dados de 2022 <Cite id="usgs-mcs-2024" />. A coluna de 2023 vem da edição de 2025 <Cite id="usgs-mcs-2025" />. As colunas de 2024 e 2025 vêm da edição de 2026 <Cite id="usgs-mcs-2026" />.
+
+Uma nova edição pode revisar a estimativa do ano anterior. Nas três edições usadas na tabela, o USGS marca a produção americana por produto com *W* (dado sigiloso) e a exclui do total mundial.
 
 <SourceNote :ids="['usgs-mcs-2024', 'usgs-mcs-2025', 'usgs-mcs-2026']" />
 
@@ -30,9 +45,9 @@ O USGS publica silício metálico e ferrossilício separadamente desde a ediçã
 
 <SourceNote label="Dados do gráfico" :ids="['usgs-mcs-2024', 'usgs-mcs-2025', 'usgs-mcs-2026']" />
 
-O silício é o segundo elemento mais abundante na crosta terrestre <Cite id="pv-mfg-polysilicon" /> e pode ser minerado de diversas fontes, como óxido (sílica), na areia, no quartzo e no sílex, e como silicatos, nos feldspatos e nas micas. A rota industrial é a mineração do quartzo (SiO₂) e a sua redução carbotérmica num forno de arco <Cite id="saimm" />.
+## Escala
 
-Os capítulos a seguir vão do wafer de 300 mm até estruturas de poucos nanômetros. A régua abaixo põe esses tamanhos lado a lado.
+Use a régua para comparar o diâmetro de um wafer com as dimensões de um transistor.
 
 <ClientOnly>
   <ScaleExplorer />

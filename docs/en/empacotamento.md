@@ -8,9 +8,9 @@ dataAsOf: 2026
 
 # Packaging and test
 
-The [fab](/en/na-fab) delivers a wafer holding thousands of finished chips, and useless ones. They are stuck to each other, with no connection to the outside world, exposed to air and moisture, and nobody yet knows which of them work.
+When a wafer leaves the [fab](/en/na-fab), the circuits still sit side by side on the same disc. Before the saw separates them, probes touch the contact pads of each circuit to identify which ones work <Cite id="semiprobe-wafer-test" />.
 
-This is the part of the chain that usually gets left out of explanations, and that is a mistake. In value it is small; in capacity it has become the bottleneck of the AI industry. And it is where some of the most interesting technology bets in the sector live: the memory that had to move next to the processor, the chips that started being assembled like a puzzle, and the connection that does away with solder.
+Follow one circuit in the drawing from the wafer test to the final test of the packaged part. Look for the step that adds the external connections.
 
 <DiagramFigure src="/assets/back-end-flow.svg" alt="Six views from wafer to component: intact wafer, probe test, dicing, die attach and wire bonding, moulding, and final test in a socket">
 The sequence starts with an intact wafer and ends in the test socket. The two package cross-sections show the die during wire bonding and after moulding. Schematic, not to scale.
@@ -18,15 +18,15 @@ The sequence starts with an intact wafer and ends in the test socket. The two pa
 
 The chapter's order is the production line's order:
 
-1. [Wafer test](#wafer-test): separating the good die before paying for the mould.
-2. [Dicing](#dicing): separating the dies, and why the blade stops working.
-3. [Wire bonding](#wire-bonding): the technology that still assembles most of the world.
-4. [Flip-chip](#flip-chip): turning the die over, when the perimeter stops being enough.
-5. [Stacking](#_2-5d-3d-and-the-package-hierarchy): 2.5D, 3D and hybrid bonding.
-6. [HBM](#hbm): the memory that had to move next door to the processor.
-7. [Chiplets](#chiplets): dividing the chip to get yield.
-8. [Final test](#final-test-burn-in-and-binning): burn-in, binning and what gets sold.
-9. [What it is worth](#what-packaging-is-worth): the economic size of this part of the chain.
+1. [Wafer test](#wafer-test)
+2. [Dicing](#dicing)
+3. [Wire bonding](#wire-bonding)
+4. [Flip-chip](#flip-chip)
+5. [Stacking](#_2-5d-3d-and-the-package-hierarchy)
+6. [HBM](#hbm)
+7. [Chiplets](#chiplets)
+8. [Final test](#final-test-burn-in-and-binning)
+9. [What it is worth](#what-packaging-is-worth)
 
 The chapter follows that order.
 
@@ -66,7 +66,7 @@ The market for electrical testers (ATE, *automated test equipment*) is one of th
 
 Test cost is often described as a small fraction of a chip's value, and that is true, with nuances. The ITRS records that continuous improvements brought the typical cost of test to under 2 to 3% of revenue for an integrated circuit <Cite id="itrs-2015-test" />. The same document offers a useful calculation: for a device that costs US\$1.00 to manufacture, with test at 5%, cutting test cost by 10% saves US\$0.005 per unit, while gaining 1% of yield saves US\$0.01 <Cite id="itrs-2015-test" />.
 
-The practical conclusion of that arithmetic is that test does not pay for itself: it is justified by what it prevents. And what it prevents has a name: in one memory test floor analysed by the ITRS, the probe card accounted for 60% of the entire cost of wafer test <Cite id="itrs-2013-test" />.
+On one high-volume memory test line studied by the ITRS, the probe card accounted for 60% of the total cost of wafer testing <Cite id="itrs-2013-test" />.
 
 ### A third sieve
 
@@ -102,7 +102,7 @@ The alternatives fall into three families:
 - ***Laser grooving* + plasma**: the laser opens a narrow groove and the plasma deepens and separates it, with widths below 10 µm and clean edges <Cite id="imaps-plasma-dicing" />.
 - **PDBG** (*plasma dicing before grinding*): separates by plasma before thinning, which reduces contamination and cracking <Cite id="pdbg-dicing" />.
 
-A classic study showed that mechanical grinding creates weak regions where chip strength falls 30 to 35% below the wafer average. Two interventions changed the picture: halving the grinding speed raised average chip strength by 56%, and deliberately blunting a new saw blade raised strength five-fold <Cite id="ieee-die-strength" />. Dicing defines the product's mechanical reliability.
+In tests by Chen and colleagues, mechanical grinding left regions where chip strength was 30 to 35% below the wafer average. Halving the grinding speed increased average strength by 56%. In a separate test, blunting a new saw blade before dicing increased chip strength fivefold <Cite id="ieee-die-strength" />.
 
 ## Wire bonding
 
@@ -248,7 +248,7 @@ Change the total area, defect density and chiplet count to compare the yield per
 
 Chiplets created a new problem: each manufacturer defined its own way for dies to talk to each other. That locks the customer to the supplier, the opposite of the ecosystem that made the rest of the industry grow.
 
-The answer came in March 2022, when ASE, AMD, Arm, Google Cloud, Intel, Meta, Microsoft, Qualcomm, Samsung and TSMC came together to ratify the UCIe (*Universal Chiplet Interconnect Express*) specification, an open die-to-die interface. UCIe 1.0 provided for rates up to 32 GT/s with 16 to 64 lanes <Cite id="ucie-formation" />. In August 2025, version 3.0 raised the maximum rate from 32 to 64 GT/s <Cite id="ucie-3" />.
+In March 2022, the founders of the Universal Chiplet Interconnect Express (UCIe) consortium announced an open interface for connecting dies inside a package <Cite id="ucie-formation" />. In August 2025, version 3.0 raised the maximum rate from 32 to 64 GT/s per lane <Cite id="ucie-3" />.
 
 The bet is the same one that made PCIe and USB work: a common bus turns a proprietary product into a market.
 
@@ -260,7 +260,7 @@ Once assembled, the part goes back to the tester. Final test repeats much of wha
 
 There is a class of failure that no simple electrical test captures: latent defects that only manifest after some time in use. They produce what is called infant mortality: the concentration of failures in the first months of a product's life.
 
-*Burn-in* exists to bring that forward: components are subjected to conditions at or above the specified maximum, in order to stress the defects out before shipment <Cite id="mil-std-883" />. In production it is done on the already assembled part, in sockets and ovens, typically for 24 to 48 hours <Cite id="semieng-burnin" />.
+Burn-in accelerates early failures. The test stresses components at or above their rated operating limits to identify parts likely to fail soon after shipment <Cite id="mil-std-883" />. In production it is done on the already assembled part, in sockets and ovens, typically for 24 to 48 hours <Cite id="semieng-burnin" />.
 
 It is an explicit trade: burn-in reduces warranty cost at the cost of some yield, because some devices do not survive the test itself <Cite id="ieee-burnin" />. It can also damage devices through thermal runaway, electrostatic discharge or overvoltage <Cite id="semieng-burnin" />. The burn-in time is set where the warranty saving stops paying for the yield it costs.
 
@@ -306,7 +306,7 @@ The first: it is small. CSET cites an earlier report estimating assembly, test a
 
 The second: despite that, the ITRS records that packaging cost often exceeds the cost of fabricating the integrated circuit itself <Cite id="itrs-assembly" />. The two statements coexist because they measure different things: share of the product's final value on one hand, industrial cost of the step on the other.
 
-And there is a third, more recent figure that explains why the subject stopped being peripheral. The advanced packaging market (the part that does CoWoS, HBM and chiplets) was worth about US\$46 billion in 2024 and is heading for more than US\$79 billion by 2030 <Cite id="yole-advanced-packaging" />. It is a minority of the total, but it is the minority that constrains the rest. TSMC stated in 2024 that CoWoS capacity had more than doubled year on year and that it intended to double it again. Even so, customer demand still far exceeded its ability to supply <Cite id="tsmc-q3-2024" />.
+Yole estimated the advanced packaging market at US\$46 billion in 2024 and projected more than US\$79 billion for 2030 <Cite id="yole-advanced-packaging" />. In 2024, TSMC reported that it had more than doubled CoWoS capacity in a year and that demand still exceeded supply <Cite id="tsmc-q3-2024" />.
 
 A bottleneck that is small in value can be large in consequence. That is what happened to packaging: for decades the cheap step at the end of the line, it is now the step that decides how many AI chips the world can assemble.
 

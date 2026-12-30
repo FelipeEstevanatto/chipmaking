@@ -6,19 +6,21 @@ dataAsOf: 2025
 
 # Mineração e produção de silício metalúrgico
 
-O primeiro passo na cadeia de produção do silício é a obtenção de Quartzo de Alta Pureza (HPQ), extraído de depósitos de quartzito ou quartzo mineral, extremamente abundante na crosta terrestre <Cite id="pv-education" />. O silício é o segundo elemento mais abundante da crosta, atrás apenas do oxigênio, e ocorre como sílica praticamente pura ou como silicatos; os recursos são, na prática, abundantes, embora a pureza varie consideravelmente de depósito para depósito <Cite id="saimm" />. Na década de 1970, essa mineração era altamente seletiva, focando em pegmatitos em regiões como o Brasil e Madagascar para garantir que as amostras fossem livres de impurezas críticas como ferro e boro <Cite id="sciencedirect-hpq" />. Hoje, a extração em larga escala concentra-se num punhado de depósitos excepcionais: o processo subsequente de purificação física e química só consegue partir de um material que já era bom <Cite id="sciencedirect-hpq" />.
+O quartzo tem dois destinos na fabricação de wafers. No forno de arco, fornece o silício. No crescimento do cristal, o quartzo de alta pureza (HPQ) serve para fabricar o cadinho que contém o silício fundido <Cite id="sibelco-hpq" />.
 
-O quartzo entra na cadeia por dois caminhos distintos, e vale separá-los desde já. Ele é a matéria-prima do silício (reduzido a MG-Si, como veremos a seguir) e também o material do cadinho que contém o banho no crescimento do cristal. O primeiro uso tolera impurezas que a química a jusante remove; o segundo, não.
+A matéria-prima vem de depósitos de quartzito ou de quartzo mineral <Cite id="pv-education" /> <Cite id="saimm" />. O silício é o segundo elemento mais abundante da crosta, atrás apenas do oxigênio, e ocorre como sílica praticamente pura ou como silicatos; os recursos são, na prática, abundantes, embora a pureza varie consideravelmente de depósito para depósito <Cite id="saimm" />.
+
+A quantidade de impurezas varia entre depósitos. Ao analisar o quartzo de 254 pegmatitos, Müller e colaboradores mediram traços de elementos como alumínio, titânio, lítio e boro <Cite id="sciencedirect-hpq" />. Em alguns tipos de pegmatito, a concentração desses elementos era baixa e variava pouco dentro do depósito <Cite id="sciencedirect-hpq" />.
 
 O capítulo percorre a rota do material em sete passos:
 
-1. [Spruce Pine](#spruce-pine): o depósito que sustenta o mercado, e as duas empresas que mineram ali.
-2. [Drag, na Noruega](#drag-noruega): onde o minério bruto vira quartzo de 99,999% de SiO₂.
-3. [Por que o boro decide](#por-que-o-boro-decide): os limites de impureza que um cadinho impõe ao quartzo.
-4. [Redução carbotérmica](#reducao-carbotermica-mg-si): as três reações que transformam SiO₂ em silício.
-5. [O forno de arco submerso](#o-forno-de-arco-submerso): o reator onde elas acontecem.
-6. [Fume de sílica e energia do gás](#fume-de-silica-e-energia-do-gas): o que sai do forno além do metal.
-7. [Escala e uso do MG-Si](#escala-e-uso-do-mg-si): quanto silício o mundo produz e para onde ele vai.
+1. [Spruce Pine](#spruce-pine)
+2. [Drag, na Noruega](#drag-noruega)
+3. [Por que o boro decide](#por-que-o-boro-decide)
+4. [Redução carbotérmica](#reducao-carbotermica-mg-si)
+5. [O forno de arco submerso](#o-forno-de-arco-submerso)
+6. [Fume de sílica e energia do gás](#fume-de-silica-e-energia-do-gas)
+7. [Escala e uso do MG-Si](#escala-e-uso-do-mg-si)
 
 O texto segue essa ordem.
 
@@ -40,7 +42,7 @@ A Unimin se fundiu com a Fairmount Santrol em 2018, e a empresa resultante adoto
 O que se extrai ali é uma rocha: o granito pegmatítico do distrito traz quartzo, feldspato e mica crescidos juntos em cristais grandes, e é essa mistura que a purificação precisa desfazer <Cite id="quartzcorp-hpq" />.
 
 <DiagramFigure src="/assets/spruce-pine-pegmatite.jpg" alt="Amostra de granito pegmatítico do distrito de Spruce Pine, com quartzo cinza e leitoso, feldspato branco e rosa, e mica escura em placas">
-Amostra do granito pegmatítico do distrito de Spruce Pine, no afloramento Wiseman. O quartzo (cinza) vem acompanhado de feldspato (branco e rosa) e mica (preto), as fases que a flotação e a separação magnética removem depois. James St. John, <a href="https://commons.wikimedia.org/wiki/File:Pegmatitic_granite_(Spruce_Pine_Pegmatite_District,_Devonian;_Wiseman_Quarry,_near_Spruce_Pine,_North_Carolina,_USA)_1_(40770864524).jpg" target="_blank" rel="noopener noreferrer">Pegmatitic granite</a> (CC BY 2.0), Wikimedia Commons.
+Amostra do granito pegmatítico do distrito de Spruce Pine, no afloramento Wiseman. O quartzo (cinza) vem acompanhado de feldspato (branco e rosa) e mica (preto), as fases que a flotação e a separação magnética removem depois. James St. John, <a href="https://commons.wikimedia.org/wiki/File:Pegmatitic_granite_(Spruce_Pine_Pegmatite_District,_Devonian;_Wiseman_Quarry,_near_Spruce_Pine,_North_Carolina,_USA)_1_(40770864524).jpg" target="_blank" rel="noopener noreferrer">Pegmatitic granite</a> (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>), Wikimedia Commons.
 </DiagramFigure>
 
 A Sibelco, uma das duas mineradoras de Spruce Pine, publicou um vídeo sobre o sítio e a linha IOTA® <Cite id="sibelco-spruce-pine-video" />.
@@ -78,7 +80,7 @@ O grau mais exigente da linha IOTA® chega a 99,9992% de SiO₂, com K + Li + Na
 
 ## Redução carbotérmica (MG-Si)
 
-Para extrair o silício metálico a partir do quartzo (dióxido de silício, SiO₂), o mineral é submetido à redução carbotérmica <Cite id="elkem" />. Esse processo ocorre em fornos elétricos de arco submerso a temperaturas de aproximadamente 2000 °C, consumindo altos níveis de energia <Cite id="csiro" />.
+Para extrair o silício metálico a partir do quartzo (dióxido de silício, SiO₂), o mineral é submetido à redução carbotérmica <Cite id="elkem" />. Esse processo ocorre em fornos elétricos de arco submerso a temperaturas de aproximadamente 2.000 °C, consumindo altos níveis de energia <Cite id="csiro" /> <Cite id="pv-mfg-polysilicon" />.
 
 O quartzo é misturado a agentes redutores ricos em carbono (carvão vegetal, coque, carvão mineral e lascas de madeira) <Cite id="saimm" />. A reação geral simplificada do processo é expressa por:
 
@@ -88,9 +90,9 @@ SiO₂ (s) + 2C (s) → Si (l) + 2CO (g)
 
 A universidade norueguesa NTNU publicou uma explicação em vídeo de como o silício é produzido <Cite id="ntnu-silicon-video" />.
 
-<YouTubeEmbed id="D1ALNg3z2gk" title="The Production of Silicon (NTNU)" />
+<YouTubeEmbed id="D1ALNg3z2gk" title="A produção de silício (NTNU)" />
 
-Dentro do forno, a reação real ocorre em etapas térmicas distintas <Cite id="pv-education" />:
+Dentro do forno, a reação real ocorre em etapas térmicas distintas <Cite id="pv-education" /> <Cite id="pv-mfg-polysilicon" />:
 
 1. **Região superior** (temperaturas menores, ~1600 °C): o quartzo reage com o carbono para formar carbeto de silício (SiC):
 
@@ -98,7 +100,7 @@ Dentro do forno, a reação real ocorre em etapas térmicas distintas <Cite id="
    SiO₂ + 3C → SiC + 2CO (g)
    ```
 
-2. **Região inferior** (temperaturas maiores, >1780 °C): o carbeto de silício desce e reage com o quartzo restante para gerar silício metálico puro e monóxido de carbono gasoso:
+2. **Região inferior** (temperaturas maiores, >1780 °C): o carbeto de silício desce e reage com o quartzo restante para gerar silício fundido e monóxido de carbono gasoso:
 
    ```text
    SiO₂ + 2SiC → 3Si + 2CO (g)
@@ -134,7 +136,7 @@ Na prática, o interior do forno não tem camadas horizontais: cada eletrodo abr
 
 O silício é então vazado por um furo lateral junto ao fundo do forno e refinado por tratamento com escória ou purga de gás, que removem inclusões e ajustam a composição ao valor especificado. Depois o metal é deixado solidificar em molde e é britado no tamanho pedido <Cite id="saimm" />.
 
-<YouTubeEmbed id="2LKOG6wrEY8" title="Ferrosilicon Submerged Arc Furnace Smelting Operation, Tapping and Casting (SR Furnace)" />
+<YouTubeEmbed id="2LKOG6wrEY8" title="Fusão, vazamento e lingotamento de ferrossilício em forno de arco submerso (SR Furnace)" />
 
 O vídeo da SR Furnace, fabricante de fornos de arco submerso, mostra o vazamento e a lingotagem em um forno de ferrossilício, o outro produto desses fornos, feito no mesmo tipo de reator <Cite id="abc-silicon-smelter-video" />.
 
@@ -161,7 +163,7 @@ Boa parte do silício desses fornos nunca vira MG-Si para a química ou para chi
 Esse conjunto de fatores decide onde uma planta se instala. O minério sozinho não basta para justificar a planta.
 
 <DiagramFigure src="/assets/elkem-salten-ferrosilicon.jpg" alt="Vista aérea da planta da Elkem em Salten, na Noruega, entre o fiorde e as montanhas, com a área de estocagem de quartzo ao lado das naves industriais">
-A planta da Elkem em Salten, em Straumen, no norte da Noruega, produz ferrossilício desde 1967. Frankemann, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Salten_at_Straumen.jpg" target="_blank" rel="noopener noreferrer">Elkem Salten at Straumen</a> (CC BY-SA 4.0), Wikimedia Commons.
+A planta da Elkem em Salten, em Straumen, no norte da Noruega, produz ferrossilício desde 1967. Frankemann, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Salten_at_Straumen.jpg" target="_blank" rel="noopener noreferrer">Elkem Salten at Straumen</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 <SourceNote :ids="['pv-education', 'pv-mfg-polysilicon', 'sciencedirect-hpq', 'sibelco-hpq', 'quartzcorp-hpq', 'sibelco-spruce-pine-video', 'ntnu-silicon-video', 'abc-silicon-smelter-video', 'elkem', 'elkem-electrodes', 'saevarsdottir-2010', 'vangskasen-2013', 'ringdalen-furnace-gas-2022', 'csiro', 'saimm', 'usgs-mcs-2026']" />

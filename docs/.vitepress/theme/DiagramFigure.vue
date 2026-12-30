@@ -82,6 +82,21 @@ const figureClass = computed(() => ({
 .diagram-figure figcaption :deep(a:hover) {
   color: #1e4a7a;
 }
+
+@media (max-width: 640px) {
+  .diagram-figure {
+    margin-inline: -0.75rem;
+    padding: 0.75rem 0.25rem;
+  }
+
+  .diagram-figure--light-canvas .diagram-figure-media {
+    padding: 0;
+  }
+
+  .diagram-figure figcaption {
+    padding-inline: 0.5rem;
+  }
+}
 </style>
 
 <!-- Keep caption readable on white card even in dark site theme -->

@@ -41,6 +41,9 @@ const { Layout } = DefaultTheme
       <SupplyChainMap />
       <DocMeta />
     </template>
+    <template #doc-after>
+      <SupplyChainMap footer />
+    </template>
     <template #layout-bottom>
       <BuildFooter :key="localeIndex" />
     </template>

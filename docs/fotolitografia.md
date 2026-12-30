@@ -6,46 +6,36 @@ dataAsOf: 2025
 
 # Fotolitografia
 
-A fotolitografia é a etapa que desenha o circuito no wafer. Máquinas da ASML (origem na Philips), com precisão nanométrica, alinham o wafer em equipamentos que projetam luz ultravioleta através de uma máscara (retículo) com o circuito gravado; o fotorresiste reage apenas nos pontos selecionados. Este capítulo explica a máquina de hoje; a decisão que levou até ela está em [História da fotolitografia](/historia-fotolitografia).
-
-A mesa de posicionamento do wafer de um sistema EXE acelera a 8g, o dobro da de um NXE, e a mesa do retículo chega a 32g <Cite id="asml-highna" />. Ela se move com precisão de nanômetros para o multi-padrão: vários retículos em sequência, para linhas menores que as de uma única exposição. Qualquer vibração indesejada pode destruir o padrão.
-
-A própria ASML nasceu de uma *joint venture* entre a Philips e a ASM International (ASMI), em 1984, num galpão ao lado de um prédio da Philips em Eindhoven; o primeiro stepper, o PAS 2000, saiu no mesmo ano <Cite id="asml-history" />.
-
-<DiagramFigure src="/pdf-images/p12-1.png" alt="Exposição EUV em wafer ASML">
-Exposição EUV em wafer, <a href="https://www.asml.com/" target="_blank" rel="noopener noreferrer">ASML</a> <Cite id="asml-gaa" />.
-</DiagramFigure>
-
-<DiagramFigure src="/pdf-images/p13-1.png" alt="Diagrama de posicionamento a laser sobre granito">
-*O posicionamento controlado a laser e uma base sólida de granito, que absorve vibrações, garantem o alinhamento preciso do suporte de exposição.*
-</DiagramFigure>
+Na fotolitografia, a máquina projeta a imagem de uma máscara sobre uma película sensível à luz, o fotorresiste <Cite id="asml-microchip-process" />. Acompanhe o caminho da luz até o wafer e veja como a revelação transforma a imagem em aberturas no filme. A [história da fotolitografia](/historia-fotolitografia) explica como surgiram essas máquinas.
 
 O capítulo percorre o caminho da luz, da fonte ao wafer, em dez partes:
 
-1. [Como a luz chega ao wafer](#como-a-luz-chega-ao-wafer): o caminho óptico da fonte ao wafer.
-2. [O fotorresiste](#o-fotorresiste): a resina que muda de solubilidade onde a luz bate.
-3. [Passo a passo do processo](#passo-a-passo-do-processo): as oito etapas do ciclo, do revestimento à remoção.
-4. [Realce de resolução e multi-padrão](#realce-de-resolucao-e-multi-padrao): os truques ópticos e as exposições repetidas.
-5. [Litografia por imersão](#litografia-por-imersao): o filme de água que aumentou a abertura numérica.
-6. [DUV a 193 nm](#duv-a-193-nm): o que resta do ultravioleta profundo.
-7. [A fonte de luz EUV](#a-fonte-de-luz-euv): como gotas de estanho viram luz de 13,5 nm.
-8. [Espelhos em vez de lentes](#espelhos-em-vez-de-lentes): a óptica refletiva que o EUV exige.
-9. [DUV e EUV lado a lado](#duv-e-euv-lado-a-lado): o que cada tecnologia faz e onde cada uma é usada.
-10. [EUV High-NA (EXE)](#euv-high-na-exe): a próxima geração de scanners.
+1. [Como a luz chega ao wafer](#como-a-luz-chega-ao-wafer)
+2. [O fotorresiste](#o-fotorresiste)
+3. [Passo a passo do processo](#passo-a-passo-do-processo)
+4. [Realce de resolução e multi-padrão](#realce-de-resolucao-e-multi-padrao)
+5. [Litografia por imersão](#litografia-por-imersao)
+6. [DUV a 193 nm](#duv-a-193-nm)
+7. [A fonte de luz EUV](#a-fonte-de-luz-euv)
+8. [Espelhos em vez de lentes](#espelhos-em-vez-de-lentes)
+9. [DUV e EUV lado a lado](#duv-e-euv-lado-a-lado)
+10. [EUV High-NA (EXE)](#euv-high-na-exe)
 
 O texto segue essa ordem.
 
 ## Como a luz chega ao wafer
 
-O scanner é, no fundo, um caminho óptico muito bem controlado. A luz nasce numa fonte (o laser de excímero de 193 nm no DUV, ou o plasma de estanho de 13,5 nm no EUV), passa pelo iluminador, que dá forma ao feixe e define o modo de iluminação e a dose, atravessa o retículo e é reduzida pela óptica de projeção até o wafer <Cite id="kato-litho" />.
+O iluminador ajusta a distribuição da luz que chega à máscara, também chamada de retículo. A óptica de projeção reduz a imagem do retículo e a focaliza no fotorresiste <Cite id="kato-litho" />. No DUV, a luz atravessa as regiões transparentes da máscara. No EUV, ela reflete na máscara e segue por espelhos até o wafer <Cite id="asml-euv-products" />.
 
 <DiagramFigure src="/assets/scanner-optical-column.svg" alt="Corte do caminho óptico de um scanner de imersão DUV: fonte, iluminador, retículo, óptica de projeção, água de imersão, wafer e mesa sobre bloco de granito">
-O caminho óptico de um scanner de imersão DUV, da fonte ao wafer. Desenho do autor.
+Siga a luz até a lâmina de água entre a última lente e o wafer. A mesa move o wafer sobre a base de granito para expor o campo seguinte. Esquema sem escala.
 </DiagramFigure>
 
-O retículo não tem o padrão em tamanho final: ele é **maior**, e a óptica o reduz por um fator fixo (4× nos scanners atuais). Isso existe porque uma máscara com traços de poucos nanômetros não seria fabricável. É mais fácil desenhar grande e reduzir do que desenhar no tamanho do alvo.
+O padrão no retículo é maior que a imagem no wafer. Isso permite fabricar a máscara com traços mais largos que os que ela vai imprimir.
 
 Duas peças fora do eixo óptico tornam o desenho possível. A primeira é a mesa do wafer, que se move de campo em campo com precisão de nanômetros e por isso é medida continuamente por interferometria a laser. A segunda é o bloco de granito, sólido e pesado, que absorve a vibração antes que ela chegue ao padrão.
+
+A própria ASML nasceu de uma *joint venture* entre a Philips e a ASM International (ASMI), em 1984, num galpão ao lado de um prédio da Philips em Eindhoven. O primeiro stepper, o PAS 2000, saiu no mesmo ano <Cite id="asml-history" />.
 
 ## O fotorresiste
 
@@ -54,7 +44,7 @@ O fotorresiste é um polímero sensível à luz: a exposição muda a sua solubi
 Os resists modernos são **quimicamente amplificados** (*chemically amplified resist*, CAR): um único fóton gera um catalisador que dispara muitas reações, o que permite expor com doses baixas, e é isso que torna viável a vazão atual. Em troca, o filme fica mais sensível a contaminação e a efeitos de borda.
 
 <DiagramFigure src="/assets/photoresist-spin-coating.jpg" alt="Fotorresiste sendo espalhado por rotação sobre um wafer de silício">
-Fotorresiste sendo espalhado por rotação sobre um wafer, <a href="https://commons.wikimedia.org/wiki/File:Photoresist_spin_coating.jpg" target="_blank" rel="noopener noreferrer">Photoresist spin coating</a>, Sei (CC BY-SA 4.0), Wikimedia Commons.
+Fotorresiste sendo espalhado por rotação sobre um wafer, <a href="https://commons.wikimedia.org/wiki/File:Photoresist_spin_coating.jpg" target="_blank" rel="noopener noreferrer">Photoresist spin coating</a>, Sei (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 ## Passo a passo do processo
@@ -68,7 +58,7 @@ Executado em sequência, com controle rigoroso de temperatura e contaminantes <C
 1. **Limpeza e preparação do substrato:** um cozimento de desidratação tira a água da superfície, tipicamente por volta de 150 °C durante dez minutos. Em seguida o promotor de adesão HMDS (hexametildisilazano) reage com o óxido nativo e deixa a superfície hidrofóbica, o que impede o revelador de se infiltrar por baixo do resiste.
 2. **Revestimento (*spin coating*):** o fotorresiste cai no centro do wafer e é espalhado por rotação a milhares de RPM até virar um filme uniforme, de espessura micrométrica ou nanométrica.
 3. **Pré-cozimento (*soft bake*): placa quente a 90–100 °C** por 30 a 60 segundos, para o solvente sair e o filme se estabilizar.
-4. **Alinhamento e exposição:** o scanner posiciona o retículo sobre o padrão que já está no wafer e expõe. A luz é de 193 nm no **DUV** e de 13,5 nm no **EUV**; o cromo da máscara bloqueia, e só as aberturas mudam a solubilidade da resina.
+4. **Alinhamento e exposição.** O scanner alinha a imagem do retículo às marcas no wafer. A luz altera a solubilidade da resina nas regiões expostas <Cite id="asml-microchip-process" />.
 5. **Cozimento pós-exposição (PEB):** 100–130 °C. Nas resinas quimicamente amplificadas é aqui que a reação catalisada pelo ácido acontece, e não durante a exposição. O cozimento também reduz as ondas estacionárias que a interferência da luz deixa nas paredes do resiste.
 6. **Revelação (*development*):** TMAH (hidróxido de tetrametilamônio) em poça sobre o wafer. Em resiste positivo, a região exposta é a que se dissolve. A temperatura do revelador é controlada com precisão de 0,2 °C.
 7. **Cozimento final (*hard bake*):** um cozimento opcional que endurece o resiste antes da gravação e da implantação. Um resiste positivo começa a reticular por volta de 130 a 140 °C, o que aumenta sua resistência a químicos úmidos. A mesma reticulação o torna mais difícil de remover depois, e os removedores comuns chegam ao limite depois de cozimentos de cerca de 150 a 160 °C <Cite id="microchemicals-hardbake" />.
@@ -77,7 +67,7 @@ Executado em sequência, com controle rigoroso de temperatura e contaminantes <C
 Os oito passos se dividem em duas máquinas. O track de coater/developer faz os cozimentos, o revestimento, a revelação e o enxágue; o scanner faz a exposição. Os dois ficam instalados lado a lado e ligados um ao outro, e o wafer passa de um para o outro sem sair do controle do sistema <Cite id="wikipedia-photolithography" />. A revelação é feita wafer a wafer: cada um recebe a mesma dose.
 
 <DiagramFigure src="/assets/resist-coater-developer.jpg" alt="Máquina automatizada de revestimento e revelação de fotorresiste dentro de uma sala iluminada por luz amarela">
-Um coater/developer da EVG no laboratório LAAS-CNRS, em Toulouse, sob luz amarela. Essa luz não tem componente ultravioleta, então o resiste não é exposto enquanto é manuseado, <a href="https://commons.wikimedia.org/wiki/File:EVG_120_resist_coater-developer_at_LAAS_0434.jpg" target="_blank" rel="noopener noreferrer">EVG 120 resist coater-developer at LAAS 0434</a>, Guillaume Paumier (CC BY-SA 3.0), Wikimedia Commons.
+O equipamento EVG 120 aplica e revela o fotorresiste no laboratório LAAS-CNRS. A iluminação amarela protege o filme durante o manuseio. <a href="https://commons.wikimedia.org/wiki/File:EVG_120_resist_coater-developer_at_LAAS_0434.jpg" target="_blank" rel="noopener noreferrer">EVG 120 resist coater-developer at LAAS 0434</a>, Guillaume Paumier (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 ## Realce de resolução e multi-padrão
@@ -87,7 +77,7 @@ Existe um limite físico para o que uma exposição consegue desenhar. A indúst
 A duplicação de linhas (*line doubling*) é a versão mais direta do multi-padrão. O primeiro padrão é gravado na camada dura. O segundo é exposto no fotorresiste entre os traços que já existem. Na gravação seguinte, as duas máscaras se somam: o número de traços dobra sem que nenhuma exposição fique mais fina.
 
 <DiagramFigure src="/assets/line-doubling.svg" alt="Sequência de duplicação de linhas: segunda exposição entre traços já gravados e gravação da camada com as duas máscaras somadas">
-Duplicação de linhas: o padrão final sai da soma de duas exposições, <a href="https://commons.wikimedia.org/wiki/File:Line_doubling.svg" target="_blank" rel="noopener noreferrer">Line doubling</a>, Wdwd (CC BY 3.0), Wikimedia Commons (baseado em Guiding light, en.Wikipedia).
+O segundo conjunto de linhas ocupa os espaços do primeiro. Na última etapa, a camada de baixo recebe os dois padrões. <a href="https://commons.wikimedia.org/wiki/File:Line_doubling.svg" target="_blank" rel="noopener noreferrer">Line doubling</a>, Wdwd (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, SVG adaptado), Wikimedia Commons (baseado em Guiding light, en.Wikipedia).
 </DiagramFigure>
 
 ## Litografia por imersão
@@ -105,6 +95,10 @@ A história de como se chegou a essa combinação (as quatro gerações ópticas
 ## DUV a 193 nm
 
 A litografia DUV (*deep ultraviolet*) é a que usa lasers de excímero. Um excímero é uma molécula que só existe enquanto está eletricamente excitada. A descarga elétrica junta um gás nobre e um halogênio, que em condições normais não se combinam, e a molécula temporária devolve a energia na forma de luz com o comprimento de onda do par escolhido <Cite id="asml-light" />. O par criptônio + flúor (KrF) emite a 248 nm; o par argônio + flúor (ArF), a 193 nm <Cite id="asml-light" />.
+
+<DiagramFigure src="/assets/spectrum-of-lithography-lights.png" alt="Espectro das luzes usadas em litografia: g-line 436 nm, i-line 365 nm, KrF 248 nm, ArF 193 nm e F2 157 nm">
+Localize o ArF à esquerda do KrF, no comprimento de onda mais curto. Neste diagrama histórico, o EUV ainda aparece como tecnologia futura. Hoje, os scanners EUV usam luz de 13,5 nm <Cite id="asml-euv-products" />. <a href="https://commons.wikimedia.org/wiki/File:Spectrum_of_lithography_lights.PNG" target="_blank" rel="noopener noreferrer">Spectrum of lithography lights</a>, Shigeru23 (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), Wikimedia Commons.
+</DiagramFigure>
 
 Cada troca de fonte encolheu o menor traço imprimível:
 
@@ -133,7 +127,7 @@ Esse plasma fica a cerca de 40 vezes a temperatura da superfície do Sol <Cite i
 A fonte de plasma de estanho, da gota ao foco intermediário. Desenho do autor, a partir de ASML e TRUMPF.
 </DiagramFigure>
 
-<YouTubeEmbed id="MfFGRl00LKY" title="Inside the machine: how a High NA system generates EUV light" />
+<YouTubeEmbed id="MfFGRl00LKY" title="Por dentro da máquina: como um sistema High NA gera luz EUV (ASML)" />
 
 ### A potência que faltava
 
@@ -143,7 +137,7 @@ Chegar a essa potência levou muito mais tempo do que o prometido. Quando o dese
 
 Três obstáculos dominaram esse período <Cite id="asml-euv-podcast" />. O primeiro foi o pré-pulso. O segundo apareceu depois dele: parte da luz voltava refletida para dentro do laser e roubava potência da pulsação seguinte, o que exigiu um "interruptor de luz", um módulo de isolamento óptico. O terceiro foi o estanho sujando o espelho coletor: a explosão jogava detritos em todas as direções, e a refletividade do coletor caía. A solução veio em parte por acaso: a refletividade melhorava depois de cada manutenção, e a causa acabou sendo uma pequena quantidade de oxigênio que limpava o espelho por reação química <Cite id="asml-euv-podcast" />.
 
-<YouTubeEmbed id="EWVJ1Iwa00E" title="Making EUV work: Episode 3 - from lab to fab" />
+<YouTubeEmbed id="EWVJ1Iwa00E" title="Como fazer o EUV funcionar: episódio 3, do laboratório à fábrica (ASML)" />
 
 ## Espelhos em vez de lentes
 
@@ -159,10 +153,6 @@ Isso explica o laser gigantesco da seção anterior. Um scanner EUV tem mais de 
 
 Os espelhos são feitos pela ZEISS, parceira de longa data da ASML, e são polidos com erro de forma inferior a um átomo <Cite id="branch-euv" />. Mas eles absorvem os 30% que não refletem, aquecem e se deformam: parte do trabalho de controle é **mitigar esse aquecimento** para manter a imagem estável <Cite id="asml-nxe3800e" />.
 
-<DiagramFigure src="/assets/duv-vs-euv.svg" alt="Dois caminhos ópticos lado a lado: à esquerda o DUV de 193 nm, que atravessa um retículo de quartzo, lentes de vidro, uma lâmina de água e chega ao wafer; à direita o EUV de 13,5 nm, que reflete num retículo, em espelhos multicamada e viaja em vácuo até o wafer">
-Os dois caminhos ópticos lado a lado. Desenho do autor, a partir de ASML.
-</DiagramFigure>
-
 ### A máscara também é um espelho
 
 No DUV, o retículo é uma placa de quartzo com cromo, transparente: a luz atravessa e o padrão é impresso pelas partes cobertas de cromo. No EUV não existe material transparente a 13,5 nm, então o retículo é **refletivo**: um refletor de Bragg com uma camada absorvedora desenhada por cima <Cite id="asml-euv-products" />.
@@ -170,6 +160,10 @@ No DUV, o retículo é uma placa de quartzo com cromo, transparente: a luz atrav
 Isso cria um problema que o DUV não tinha. No DUV, uma película protetora (*pellicle*) cobre a máscara e mantém partículas fora do plano focal. Para o EUV essa película não existia: quase nenhum material é transparente àquela luz, e a que se mostrou viável tem apenas 30 a 40 nm de espessura, tão fina que era difícil até manuseá-la sem quebrar <Cite id="asml-euv-podcast" />. A película de EUV teve de ser inventada junto com o resto do ecossistema, porque ninguém queria investir nela antes de acreditar que o EUV daria certo <Cite id="asml-euv-podcast" />.
 
 ## DUV e EUV lado a lado
+
+<DiagramFigure src="/assets/duv-vs-euv.svg" alt="Dois caminhos ópticos lado a lado: à esquerda o DUV de 193 nm, que atravessa um retículo de quartzo, lentes de vidro, uma lâmina de água e chega ao wafer; à direita o EUV de 13,5 nm, que reflete num retículo, em espelhos multicamada e viaja em vácuo até o wafer">
+Compare o retículo e a última etapa antes do wafer. À esquerda, a luz atravessa a máscara e as lentes. À direita, muda de direção a cada reflexão no vácuo. Esquema sem escala <Cite id="asml-optics" />.
+</DiagramFigure>
 
 |  | **DUV com imersão** | **EUV** |
 |---|---|---|
@@ -184,6 +178,8 @@ Isso cria um problema que o DUV não tinha. No DUV, uma película protetora (*pe
 
 ## EUV High-NA (EXE)
 
+Ao varrer um campo, as mesas do wafer e do retículo precisam se mover em sincronia. No sistema EXE, a aceleração da mesa do wafer chega a 8 g, o dobro da do NXE. A do retículo chega a 32 g <Cite id="asml-highna" />.
+
 A abertura numérica (NA) mede o cone de luz que a óptica consegue captar e focar. A equação de Rayleigh, $\mathrm{CD} = k_1 \lambda / \mathrm{NA}$, mostra o que acontece quando se aumenta o NA: mantendo a luz de 13,5 nm e um k1 próximo de 0,3, o NXE (NA 0,33) resolve 13 nm e o EXE (NA 0,55) resolve 8 nm <Cite id="asml-nxe3600d" /> <Cite id="asml-highna" />.
 
 <ClientOnly>
@@ -194,7 +190,7 @@ A abertura numérica (NA) mede o cone de luz que a óptica consegue captar e foc
 A abertura numérica maior capta um cone mais largo, e por isso enxerga traços menores. Desenho do autor, a partir de ASML.
 </DiagramFigure>
 
-<YouTubeEmbed id="h_zgURwr6nA" title="Unveiling High NA EUV (ASML)" />
+<YouTubeEmbed id="h_zgURwr6nA" title="Apresentação do High NA EUV (ASML)" />
 
 O ganho é grande: traços 1,7 vezes menores e, portanto, densidades de transistores 2,9 vezes maiores <Cite id="asml-highna" />. O preço é a óptica. Para chegar a 0,55 de NA os espelhos ficam muito maiores, e a luz deixa de conseguir passar sem obstrução na direção de varredura. A solução foi a óptica anamórfica: redução de 8× na direção da varredura e 4× na outra. Isso corta o campo de exposição pela metade (26 × 16,5 mm em vez de 26 × 33 mm) e obriga os estágios de wafer e de retículo a serem bem mais rápidos <Cite id="asml-exe5200b" /> <Cite id="asml-highna" />.
 
@@ -217,17 +213,17 @@ As vazões abaixo são medidas em doses diferentes (30 mJ/cm² nos NXE e 50 mJ/c
 | **EXE:5000** | 0,55 | EUV 13,5 nm | 8 nm | mais de 185 wafers/h |
 | **EXE:5200B** | 0,55 | EUV 13,5 nm | 8 nm | 175 wafers/h, a dose maior |
 
-<SourceNote :ids="['kato-litho', 'asml-immersion', 'asianometry-euv', 'asml-gaa', 'asml-light', 'asml-duv', 'asml-euv-products', 'trumpf-euv', 'asml-highna-video', 'asml-euv-podcast', 'laserfocus-euv', 'branch-euv', 'asml-nxe3600d', 'asml-nxe3800e', 'asml-investor-euv', 'asml-highna', 'asml-exe5200b', 'intel-exe5200b', 'bits-chips-exe5200b', 'asml-unveiling-highna']" />
+<SourceNote :ids="['kato-litho', 'asml-immersion', 'asianometry-euv', 'asml-optics', 'asml-light', 'asml-duv', 'asml-euv-products', 'trumpf-euv', 'asml-highna-video', 'asml-euv-podcast', 'laserfocus-euv', 'branch-euv', 'asml-nxe3600d', 'asml-nxe3800e', 'asml-investor-euv', 'asml-highna', 'asml-exe5200b', 'intel-exe5200b', 'bits-chips-exe5200b', 'asml-unveiling-highna']" />
 
 ## Vídeos
 
-<SourceNote label="Vídeos relacionados" :ids="['asml-gaa', 'asml-highna-video', 'asml-unveiling-highna', 'asml-euv-podcast', 'branch-euv', 'smith-water-immersion-2003', 'french-tran-2009', 'microchemicals-hardbake']" />
+<SourceNote label="Vídeos" :ids="['branch-euv', 'intel-euv-video', 'high-yield-5090']" />
 
-<YouTubeEmbed id="B2482h_TNwg" title="The $200M Machine that Prints Microchips: the EUV Photolithography System (Branch Education, patrocinado pela ASML)" />
+<YouTubeEmbed id="B2482h_TNwg" title="A máquina de 200 milhões de dólares que imprime microchips: o sistema de litografia EUV (Branch Education, patrocinado pela ASML)" />
 
-<YouTubeEmbed id="jL7HvnBgrJ4" title="Processo ASML" />
+<YouTubeEmbed id="jL7HvnBgrJ4" title="Intel, pesquisa em litografia EUV e fotorresistes" />
 
-<YouTubeEmbed id="rCwgAGG2sZQ" title="RTX 5090 Chip Deep-Dive" />
+<YouTubeEmbed id="rCwgAGG2sZQ" title="High Yield, análise do chip da RTX 5090" />
 
 <SeeAlso :links="[
   { text: 'História da fotolitografia', href: '/historia-fotolitografia', note: 'do contato ao EUV' },

@@ -6,18 +6,16 @@ dataAsOf: 2026
 
 # Reliability and aging
 
-The earlier chapters tell you how a chip is made. The [fab](/en/na-fab) builds the transistor layer by layer, [transistor evolution](/en/transistores) shows what ended up inside the die, and [packaging](/en/empacotamento) seals it into a case. What is missing is the question that decides whether the product really exists: how long does it keep working?
+An electrical test tells you whether a chip works today. To estimate how long it will last, follow a batch of chips and record when each one fails.
 
-Reliability is the distribution of failures over time, and that distribution is almost never uniform. Understanding it is what separates "the chip works" from "the chip can be sold".
+Reliability is the probability that a device keeps working beyond a specified time under stated operating conditions <Cite id="nist-survival" />. The following sections cover how to measure that probability and investigate failures.
 
-The chapter follows the aging of a chip in six steps:
-
-1. [The bathtub curve](#the-bathtub-curve): the three phases of the failure rate.
-2. [Wear-out mechanisms](#wear-out-mechanisms): the mechanisms that age the device, one by one.
-3. [Quantifying failure](#quantifying-failure): how failure is measured and accelerated.
-4. [Soft errors](#soft-errors): the class of failure that leaves no scar.
-5. [Qualification](#qualification): the tests a supplier must pass before selling.
-6. [Why this is a materials story](#why-this-is-a-materials-story): why reliability starts with the material.
+1. [The bathtub curve](#the-bathtub-curve)
+2. [Wear-out mechanisms](#wear-out-mechanisms)
+3. [Quantifying failure](#quantifying-failure)
+4. [Soft errors](#soft-errors)
+5. [Qualification](#qualification)
+6. [Why this is a materials story](#why-this-is-a-materials-story)
 
 The text follows that order.
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { onMounted, ref, watch } from 'vue'
+import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { withBase } from 'vitepress'
 import type { Chart as ChartInstance } from 'chart.js/auto'
-import { useIsEnglish, useLocalePath } from './locale'
+import { useIsEnglish } from './locale'
 import {
   USGS_SILICON_PRODUCERS,
   USGS_SILICON_PRODUCT_NAMES,
@@ -12,9 +12,8 @@ import type { UsgsSiliconProduct } from './usgs-silicon'
 
 const canvasRef = ref<HTMLCanvasElement | null>(null)
 const isEnglish = useIsEnglish()
-const localePath = useLocalePath()
 
-/** Which product the chart is showing; the table above carries both at once. */
+/** Which product the chart is showing; the table has its own product selector. */
 const product = ref<UsgsSiliconProduct>('metal')
 const logScale = ref(false)
 let chart: ChartInstance | undefined
@@ -26,7 +25,7 @@ function productName(id: UsgsSiliconProduct) {
 
 function datasets() {
   return USGS_SILICON_PRODUCERS.map((producer) => ({
-    label: `${isEnglish.value ? producer.en : producer.pt} (kt)`,
+    label: `${isEnglish.value ? producer.en : producer.pt} (kt Si)`,
     data: producer[product.value],
     borderColor: producer.color,
     backgroundColor: producer.fill ? 'rgba(43, 108, 176, 0.15)' : 'transparent',
@@ -40,14 +39,15 @@ function datasets() {
 
 function chartTitle() {
   return isEnglish.value
-    ? `${productName(product.value)} production (thousand tonnes)`
-    : `Produção de ${productName(product.value).toLowerCase()} (milhares de toneladas)`
+    ? `${productName(product.value)} (thousand tonnes of silicon)`
+    : `${productName(product.value)} (milhares de toneladas de silício)`
 }
 
 onMounted(async () => {
   if (!canvasRef.value) return
   const { Chart } = await import('chart.js/auto')
 
+  if (!canvasRef.value) return
   chart = new Chart(canvasRef.value, {
     type: 'line',
     data: {
@@ -56,27 +56,31 @@ onMounted(async () => {
     },
     options: {
       responsive: true,
-      maintainAspectRatio: true,
+      maintainAspectRatio: false,
+      animation: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? false : {},
+      locale: isEnglish.value ? 'en-US' : 'pt-BR',
       interaction: { mode: 'nearest', intersect: false },
       plugins: {
-        legend: { position: 'bottom' },
-        title: { display: true, text: chartTitle() },
+        legend: { position: 'bottom', labels: { boxWidth: 20 } },
+        title: { display: true, text: productName(product.value) },
       },
       scales: {
         y: {
           beginAtZero: true,
-          title: { display: true, text: 'kt' },
+          title: { display: true, text: 'kt Si' },
         },
       },
     },
   })
 })
 
+onBeforeUnmount(() => chart?.destroy())
+
 watch(product, () => {
   if (!chart) return
   chart.data.datasets = datasets()
   const title = chart.options.plugins?.title
-  if (title) title.text = chartTitle()
+  if (title) title.text = productName(product.value)
   chart.update()
 })
 
@@ -85,7 +89,7 @@ watch(logScale, (enabled) => {
   const y = (chart.options.scales as Record<string, Record<string, unknown>>).y
   y.type = enabled ? 'logarithmic' : 'linear'
   y.beginAtZero = !enabled
-  y.min = enabled ? 1 : undefined
+  y.min = undefined
   chart.update()
 })
 </script>
@@ -104,33 +108,32 @@ watch(logScale, (enabled) => {
           : (isEnglish ? 'Logarithmic scale' : 'Escala logarítmica') }}
       </button>
     </p>
-    <canvas
-      ref="canvasRef"
-      role="img"
-      :aria-label="isEnglish
-        ? `${productName(product)} production by country, 2022 to 2025`
-        : `Produção de ${productName(product).toLowerCase()} por país, 2022 a 2025`"
-    />
+    <div class="production-plot">
+      <canvas
+        ref="canvasRef"
+        role="img"
+        :aria-label="chartTitle()"
+      />
+    </div>
     <p class="chart-caption">
-      <small v-if="isEnglish">
-        Silicon metal and ferrosilicon, 2022–2025, from the USGS editions of 2024 to 2026; each
-        point is the most recent estimate published for that year, and the editions revise earlier
-        years. Source: the series links in
-        <a :href="withBase(localePath('/referencias'))">References</a> or the table in
-        <a :href="withBase(localePath('/introducao#producao-estimada'))">Introduction</a>.
-      </small>
-      <small v-else>
-        Silício metálico e ferrossilício, 2022 a 2025, das edições de 2024 a 2026 do USGS; cada
-        ponto é a estimativa mais recente publicada para o ano, e as edições revisam os anos
-        anteriores. Fonte: ver os links da série em
-        <a :href="withBase(localePath('/referencias'))">Referências</a> ou na tabela em
-        <a :href="withBase(localePath('/introducao#producao-estimada'))">Introdução</a>.
-      </small>
+      {{ isEnglish
+        ? 'Use the linear scale to compare amounts. On the logarithmic scale, equal vertical distances represent equal ratios.'
+        : 'Use a escala linear para comparar quantidades. Na escala logarítmica, distâncias verticais iguais representam razões iguais.' }}
+      <a :href="withBase('/data/usgs-silicon.csv')" download>
+        {{ isEnglish ? 'Download both products (CSV)' : 'Baixar os dois produtos (CSV)' }}
+      </a>
     </p>
   </div>
 </template>
 
 <style scoped>
+.production-plot {
+  position: relative;
+  height: 360px;
+  background: white;
+  border-radius: 6px;
+}
+
 .chart-controls {
   display: flex;
   flex-wrap: wrap;

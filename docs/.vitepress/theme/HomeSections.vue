@@ -78,23 +78,23 @@ function accentVars(key: keyof typeof STAGE_ACCENTS) {
 }
 
 .home-section:focus-visible {
-  outline: 2px solid var(--section-accent);
+  outline: 2px solid var(--vp-c-brand-1);
   outline-offset: 2px;
 }
 
 .home-section__badge {
   display: grid;
   place-items: center;
-  width: 2.4rem;
-  height: 2.4rem;
-  padding: 0.5rem;
-  border-radius: 10px;
+  width: 4.25rem;
+  height: 4.25rem;
+  padding: 0.35rem;
+  border-radius: 16px;
   border: 1px solid var(--section-edge);
   background: var(--section-tint);
   color: var(--section-accent);
 }
 
-/* The stage number, ghosted: the order comes from the sidebar, and the card only echoes it. */
+
 .home-section__index {
   position: absolute;
   top: 0.95rem;
@@ -103,8 +103,7 @@ function accentVars(key: keyof typeof STAGE_ACCENTS) {
   font-weight: 700;
   line-height: 1;
   font-variant-numeric: tabular-nums;
-  color: var(--section-accent);
-  opacity: 0.3;
+  color: color-mix(in srgb, var(--section-accent) 50%, var(--vp-c-text-1));
 }
 
 .home-section__title {
@@ -118,7 +117,7 @@ function accentVars(key: keyof typeof STAGE_ACCENTS) {
 
 .home-section__details {
   display: block;
-  font-size: 0.85rem;
+  font-size: 0.925rem;
   line-height: 1.55;
   color: var(--vp-c-text-2);
 }

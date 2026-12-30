@@ -1,3 +1,4 @@
+import ReadingPath from './ReadingPath.vue'
 import DefaultTheme from 'vitepress/theme'
 import Layout from './Layout.vue'
 import DiagramFigure from './DiagramFigure.vue'
@@ -50,6 +51,7 @@ export default {
     app.component('UsgsProductionChart', UsgsProductionChart)
     app.component('UsgsProductionTable', UsgsProductionTable)
     app.component('HomeSections', HomeSections)
+    app.component('ReadingPath', ReadingPath)
     app.component('ChainFlow', ChainFlow)
     app.component('DataChart', DataChart)
     app.component('FurnaceChemistry', FurnaceChemistry)

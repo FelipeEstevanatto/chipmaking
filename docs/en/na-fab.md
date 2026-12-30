@@ -8,25 +8,23 @@ dataAsOf: 2024
 
 # In the fab: how a wafer becomes a chip
 
-At the end of [wafer fabrication](/en/fabricacao-wafers) there is a blank disc of silicon with the right purity, the right crystal orientation and a surface flat to within a nanometre, and no devices on it yet.
-
-The [photolithography](/en/fotolitografia) chapter shows how a pattern is printed onto that disc. This one covers the processes around the printing, which add the material, remove it, dope it and measure it.
+[Wafer fabrication](/en/fabricacao-wafers) ends with a polished disc. To follow the construction of a circuit, pick one layer and track what each machine adds, removes or measures.
 
 ## Fabrication is a loop
 
 <DiagramFigure src="/assets/fab-loop.svg" alt="Seven numbered process modules (oxidation, deposition, lithography, etching, implantation, planarisation and metrology) arranged around a central lot-transport hub, each joined to it by a two-way arrow; the hub gives 600 to more than 1,100 steps and a cycle time of about 40 days at 28 nm to 80 to 85 days at 7 nm">
-The seven modules, numbered in the order this chapter covers them. Lots travel between them through the fab's transport system, and the recipe decides the route, so a wafer returns to most modules dozens of times. Lithography is highlighted because it has its own chapter, and metrology because it measures the result. Author's diagram; the counts in the centre are those of the text below.
+Follow the arrows between the transport system and each module. A lot can return to lithography for the next layer. The centre of the diagram shows step counts and cycle times <Cite id="semieng-cycle-time" />.
 </DiagramFigure>
 
-The loop has seven modules. Six of them have a section in this chapter, in the order the wafer visits them; the seventh, lithography, has [its own chapter](/en/fotolitografia), because that is where most of the difficulty of scaling sits:
+The list gives the reading order. The recipe for each layer determines which machines the wafer visits and in what order.
 
-1. [Thermal oxidation](#thermal-oxidation): silicon growing its own insulator.
-2. [Deposition](#deposition): adding a film.
-3. [Lithography](/en/fotolitografia): printing the pattern, in a separate chapter.
-4. [Etching](#etching): removing material where the pattern is open.
-5. [Ion implantation](#ion-implantation): placing dopants at a chosen depth.
-6. [Planarisation](#planarisation): polishing the surface flat so the next layer can be printed.
-7. [Metrology](#metrology): measuring the result and correcting the next wafers.
+1. [Thermal oxidation](#thermal-oxidation)
+2. [Deposition](#deposition)
+3. [Lithography](/en/fotolitografia)
+4. [Etching](#etching)
+5. [Ion implantation](#ion-implantation)
+6. [Planarisation](#planarisation)
+7. [Metrology](#metrology)
 
 <ClientOnly>
   <FabProcess />
@@ -34,7 +32,7 @@ The loop has seven modules. Six of them have a section in this chapter, in the o
 
 Two sections outside the loop close the chapter: [interconnection](#interconnection), which builds the wiring, and [yield](#yield), which measures how many dies work.
 
-The wafer is processed in a loop: it goes to lithography, back to a furnace, back to lithography, down to a plasma reactor, and up again. An advanced process can have 600 to more than 1,000 steps, with 5 nm flows quoted above 1,100 <Cite id="semieng-cycle-time" />. Hitachi High-Tech, which builds the inspection equipment, describes the same process as 400 to 600 steps taking one to two months <Cite id="hitachi-metrology" />. The two counts differ because they measure different things (one counts recipe steps, the other counts equipment visits), and where one step ends and the next begins is a convention.
+The wafer is processed in a loop: it goes to lithography, back to a furnace, back to lithography, down to a plasma reactor, and up again. An advanced process can have 600 to more than 1,000 steps, with 5 nm flows quoted above 1,100 <Cite id="semieng-cycle-time" />. Hitachi High-Tech, which builds the inspection equipment, describes the same process as 400 to 600 steps taking one to two months <Cite id="hitachi-metrology" />.
 
 Fabs plan with a different metric, days per mask layer. The average sits between 1 and 1.5 days per layer, and the best fabs reach 0.8 days <Cite id="semieng-cycle-time" />. Because the mask count grows with the node, total time grows with it:
 
@@ -50,7 +48,7 @@ Fabs plan with a different metric, days per mask layer. The average sits between
 Wafers travel in lots, and the standard lot is 25 wafers <Cite id="semieng-cycle-time" />. Lots are sometimes reshuffled between each other to level the load on the equipment.
 
 <DiagramFigure src="/assets/wafer-cassette-200mm.jpg" alt="An empty dark plastic cassette for 200 mm wafers, with rows of parallel slots on both inner walls">
-A cassette for 200 mm (8-inch) wafers: the parallel slots on each wall hold the wafers upright and apart. 邱鈺乾, <a href="https://commons.wikimedia.org/wiki/File:8_inch_cassette.JPG" target="_blank" rel="noopener noreferrer">8 inch cassette</a> (CC BY-SA 3.0), Wikimedia Commons.
+The slots in the cassette walls keep the 200 mm wafers apart during transport. 邱銘乾, <a href="https://commons.wikimedia.org/wiki/File:8_inch_cassette.JPG" target="_blank" rel="noopener noreferrer">8 inch cassette</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized), Wikimedia Commons.
 </DiagramFigure>
 
 Lithography is the module the wafer returns to most. A 32/28 nm flow used 38 lithography exposures, 15 of them immersion; a 22/20 nm flow used 52 exposures, with 31 immersion and 11 multi-patterning steps <Cite id="semieng-litho-layers" />. The exact count depends on the node and the manufacturer.
@@ -122,7 +120,7 @@ ALD (*atomic layer deposition*) lays down one atomic layer at a time and then st
 
 Thickness therefore depends only on the number of cycles. Time, flow rate and temperature no longer matter <Cite id="amat-ald" />. Because each cycle covers everything exposed, the film is as thick on the wall and at the bottom as on top, including in very deep structures. ASM reports gap-filling structures with aspect ratios greater than 100:1, a technology selected for several 3D NAND applications <Cite id="asm-ald-gapfill" />.
 
-ALD is slow. Growth per cycle is on the order of 0.1 nm, and a full cycle including purges takes seconds <Cite id="yim-ald-gpc" />. Thick films are made by other methods, and ALD is kept for what must be thin, exact and conformal: high-k gate oxides, diffusion barriers and the spacers of leading-edge transistors <Cite id="amat-trillium" />.
+ALD is slow. Growth per cycle is on the order of 0.1 nm, and a full cycle including purges takes seconds <Cite id="yim-ald-gpc" />. The advantage becomes clear when a film needs the same thickness on the bottom and sides of a deep opening. Applied Materials uses ALD to deposit gate metals and thin liners <Cite id="amat-trillium" />.
 
 ## Etching
 
@@ -134,7 +132,7 @@ The mask sets the width and the chemistry sets the shape. An isotropic etch wide
 
 A wet etch, in solution, removes material at the same rate in every direction. It is isotropic, so it also etches underneath the mask and opens the profile beyond what lithography drew. A dry etch, in plasma, is directional: ions are accelerated at the wafer and attack preferentially downward.
 
-RIE (*reactive ion etching*) combines both and dominates the industry. It uses the chemical reactivity of the plasma, which removes material quickly, together with ion bombardment, which gives the etch a direction. The ions arrive perpendicular because the wafer sits on the electrode carrying the highest voltage, and the combination produces near-vertical walls <Cite id="mks-rie" />.
+In reactive ion etching (RIE), reactive species in the plasma attack the exposed material. The electric field near the wafer accelerates positive ions towards its surface. The ions arrive almost perpendicular to the wafer, so they strike the bottom of an opening more often than its sidewalls <Cite id="mks-rie" />.
 
 ### Selectivity
 

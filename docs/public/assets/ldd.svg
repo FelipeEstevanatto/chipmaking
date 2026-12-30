@@ -3,13 +3,13 @@
   <desc>Two n-channel transistor cross-sections side by side. Left: a single heavily doped source and drain, self-aligned to the gate, with the peak electric field at the drain corner. Right: a lightly doped extension that reaches slightly under the gate, a sidewall spacer resting above it, and the heavily doped contact pushed outwards by the spacer width. The extension is drawn deeper than the contact, as a phosphorus extension against an arsenic contact gives in this era. Every region is labelled. Not to scale.</desc>
   <rect width="800" height="400" fill="#ffffff" />
   <style>
-    .head { font: 600 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .lbl { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .sm { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a5568; }
-    .inv { font: 600 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; }
-    .nd { font: 600 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a365d; }
-    .bad { font: 600 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #c53030; }
-    .good { font: 600 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2f855a; }
+    .pt { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .lbl { font: 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .sm { font: 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a5568; }
+    .inv { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; }
+    .nd { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a365d; }
+    .bad { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #c53030; }
+    .good { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2f855a; }
     .si { fill: #cbd5e0; stroke: #a0aec0; stroke-width: 1; }
     .nplus { fill: #2b6cb0; stroke: #2c5282; stroke-width: 1; }
     .nminus { fill: #90cdf4; stroke: #4299e1; stroke-width: 1; }
@@ -22,11 +22,11 @@
     .low { fill: #2f855a; }
   </style>
 
-  <text class="head" x="215" y="44" text-anchor="middle">Conventional</text>
-  <text class="bad" x="215" y="68" text-anchor="middle">abrupt junction: peak field</text>
+  <text class="pt" x="215" y="44" text-anchor="middle">Conventional</text>
+  <text class="bad" x="215" y="68" text-anchor="middle">Abrupt junction</text>
 
-  <text class="head" x="585" y="44" text-anchor="middle">LDD with spacer</text>
-  <text class="good" x="585" y="68" text-anchor="middle">graded junction: lower field</text>
+  <text class="pt" x="585" y="44" text-anchor="middle">LDD with spacer</text>
+  <text class="good" x="585" y="68" text-anchor="middle">Graded junction</text>
 
   <line class="divider" x1="400" y1="88" x2="400" y2="320" />
 
@@ -42,7 +42,7 @@
   <text class="inv" x="298" y="206" text-anchor="middle">n+</text>
   <text class="sm" x="132" y="162" text-anchor="middle">source</text>
   <text class="sm" x="298" y="162" text-anchor="middle">drain</text>
-  <text class="sm" x="215" y="264" text-anchor="middle">p-type silicon</text>
+  <text class="sm" x="215" y="278" text-anchor="middle">p-type silicon</text>
 
   <rect class="si" x="425" y="180" width="320" height="110" />
   <rect class="ox" x="425" y="172" width="320" height="8" />
@@ -64,5 +64,5 @@
   <text class="sm" x="696" y="162" text-anchor="middle">drain</text>
   <text class="lbl" x="696" y="128" text-anchor="middle">spacer</text>
   <path class="lead" d="M696,136 L645,150" />
-  <text class="sm" x="585" y="264" text-anchor="middle">p-type silicon</text>
+  <text class="sm" x="585" y="278" text-anchor="middle">p-type silicon</text>
 </svg>

@@ -5,7 +5,7 @@ description: Marcos da indústria de polissilício e evolução arquitetônica d
 
 # Linha do tempo
 
-Esta página reúne as duas cronologias do site:
+Compare a evolução do mercado de polissilício com as mudanças na geometria dos transistores. Cada cronologia segue seu próprio conjunto de datas.
 
 1. [Mercado de polissilício](#mercado-de-polissilicio)
 2. [Arquitetura dos transistores](#arquitetura-dos-transistores)

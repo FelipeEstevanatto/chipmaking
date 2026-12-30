@@ -30,10 +30,16 @@ A [linha do tempo](/linha-do-tempo) reúne essas mesmas gerações numa lista in
 <TransistorFacts year="1960" />
 
 <DiagramFigure src="/assets/mosfet-planar.svg" alt="Vista isométrica de um MOSFET planar: o silício à frente da área ativa foi removido, e a face dianteira do bloco é um corte transversal por fonte, canal e dreno, com a porta de alumínio cruzando sobre o óxido de porta">
-Canal, porta, fonte e dreno no plano do wafer: a estrutura que a litografia precisava desenhar de uma vez. O silício à frente da área ativa foi removido, e a face dianteira do bloco é um corte transversal por fonte, canal e dreno, que deixa a lateral do canal à vista. É um recurso do desenho, porque a superfície do wafer real é plana. Nos outros três lados, o silício de campo encontra a área ativa rente. O corte no canto dianteiro da porta mostra o óxido de porta em seção e a superfície do canal; a porta de alumínio sobrepõe as duas difusões, a folga de alinhamento que a porta autoalinhada eliminaria em 1968. Desenhado pelo autor, a partir da ASML.
+Na face da frente, siga o canal da fonte ao dreno. O corte no canto da porta de alumínio expõe a fina camada de óxido que a separa do canal. Desenho esquemático do autor, sem escala, com base na ASML <Cite id="asml-gaa" />.
 </DiagramFigure>
 
-Transistores planares (MOSFET, *Metal-Oxide-Semiconductor Field-Effect Transistor*), consolidados na década de 1960 após Kahng e Atalla (Bell Labs), sustentaram a Lei de Moore por décadas. Canal, portão (*gate*), fonte (*source*) e dreno (*drain*) ficam no plano bidimensional do wafer. Kahng e Atalla obtiveram o primeiro MOSFET funcional em 1959 e o demonstraram em 1960 <Cite id="chm-mosfet" />; o dispositivo tinha porta de 20 µm e óxido de porta de 100 nm, e uma versão de 10 µm veio no mesmo ano <Cite id="semiconductor-scale" />. Para comparação, a porta do FinFET de “22 nm” da Intel, de 2011, media 26 nm <Cite id="ieee-node" />. Em cinco décadas, essa dimensão encolheu cerca de 800 vezes. Abaixo do nó de 28 nm, a proximidade fonte–dreno degradou o controle do portão, com efeitos de canal curto (SCE) e fuga por tunelamento quântico.
+No MOSFET planar (*Metal-Oxide-Semiconductor Field-Effect Transistor*), o canal se forma junto à superfície do silício, entre a fonte e o dreno. A tensão na porta, acima do óxido, controla a passagem de corrente pelo canal <Cite id="utah-mosfet" />.
+
+Kahng e Atalla, dos Bell Labs, construíram o primeiro MOSFET funcional em 1959 e o demonstraram em 1960 <Cite id="chm-mosfet" />. A porta media 20 µm de comprimento e o óxido tinha 100 nm de espessura. Ainda naquele ano veio uma versão com porta de 10 µm <Cite id="semiconductor-scale" />.
+
+O FinFET que a Intel apresentou em 2011 tinha uma porta de 26 nm de comprimento. Os “22 nm” no nome do processo identificavam a geração tecnológica <Cite id="ieee-node" />. Para comparar as portas, converta os 20 µm do primeiro dispositivo em nanômetros e divida por 26. A primeira porta era cerca de 800 vezes mais longa.
+
+À medida que a fonte e o dreno se aproximam, a porta perde parte do controle sobre a corrente. É o problema dos efeitos de canal curto que motivou a mudança de geometria discutida na seção sobre o FinFET <Cite id="asml-gaa" />.
 
 Na prática, essa geração equipou as calculadoras de bolso e os primeiros microcomputadores domésticos: a família NMOS 6502, por exemplo, movia o Apple II, o Commodore 64 e o NES.
 
@@ -126,7 +132,7 @@ O primeiro processador de alto volume com silício esticado foi o Pentium 4 “P
 <TransistorFacts year="2007" />
 
 <DiagramFigure src="/assets/hkmg-gate-stack.svg" alt="Corte de duas pilhas de porta na mesma superfície: à esquerda, SiO₂ fino sob polissilício, com setas de tunelamento atravessando o óxido; à direita, um óxido de interface fino sob o filme de high-k mais espesso, sob eletrodo metálico">
-À esquerda, a porta de SiO₂ com polissilício: o óxido fino deixa os portadores atravessarem por <strong>tunelamento</strong>, as setas vermelhas. À direita, o <strong>óxido de interface</strong> fino sob o filme de <strong>High-K</strong>, sob eletrodo metálico. A pilha é fisicamente mais espessa, com a mesma espessura elétrica equivalente (<strong>EOT</strong> de <strong>1,0 nm</strong> no nó de 45 nm), e é a espessura física que derruba o tunelamento direto.
+À esquerda, as setas vermelhas mostram o tunelamento pelo óxido fino. À direita, o óxido de háfnio permite aumentar a espessura física do isolante e reduzir a corrente de fuga sem perder capacitância. Esquema sem escala <Cite id="hkmg-paper" />.
 </DiagramFigure>
 
 Com o óxido de porta já fino demais para conter o tunelamento, o vazamento virou o obstáculo do escalonamento. A resposta veio em 2007, no nó de 45 nm, com a troca de SiO₂ e polissilício por um dielétrico High-K à base de háfnio e por eletrodos metálicos <Cite id="intel-45nm" />.
@@ -141,11 +147,11 @@ A estreia comercial foi o Core 2 Extreme QX9650, em novembro de 2007, seguido em
 
 <TransistorFacts year="2011" />
 
-<DiagramFigure src="/assets/finfet-trigate.svg" alt="Duas vistas do FinFET: à esquerda, a aleta de silício com o portão cruzando-a; à direita, o corte pelo portão, com a porta envolvendo os três lados da aleta">
-O canal sai do plano: a aleta vertical é envolvida pelo portão em três lados.
+<DiagramFigure src="/assets/finfet-trigate.svg" alt="Duas vistas do FinFET: à esquerda, a aleta de silício com a porta cruzando-a; à direita, o corte pela porta, com a porta envolvendo os três lados da aleta">
+O canal sai do plano: a aleta vertical é envolvida pela porta em três lados.
 </DiagramFigure>
 
-Abaixo de 20 nm, planares perderam controle. A Intel comercializou FinFET no 22 nm (2011): canal em “aleta” vertical; portão envolve três lados, reduzindo fuga e permitindo escalar corrente com múltiplas aletas adjacentes (quantização de aleta).
+Abaixo de 20 nm, planares perderam controle. A Intel comercializou FinFET no 22 nm (2011): canal em “aleta” vertical; a porta envolve três lados, reduzindo fuga e permitindo escalar corrente com múltiplas aletas adjacentes (quantização de aleta).
 
 O Ivy Bridge (22 nm, abril de 2012) foi o primeiro produto de alto volume <Cite id="intel-trigate" />. A arquitetura dominou os nós de 22 nm até o N3 (3 nm), com a Samsung a passar a GAA no 3 nm.
 
@@ -153,23 +159,25 @@ O Ivy Bridge (22 nm, abril de 2012) foi o primeiro produto de alto volume <Cite 
 
 <TransistorFacts year="2012" />
 
-Enquanto o restante da indústria migrava para o FinFET, a FD-SOI seguiu outro caminho, retomando a ideia do SOI com um filme de silício ultrafino (~7 nm) sobre um BOX ultrafino (~25 nm) <Cite id="st-fdsoi-utbb" />. Com o filme tão fino, o canal fica totalmente depletado (sem o “corpo flutuante” que causava efeitos indesejados no SOI parcialmente depletado) e um plano traseiro sob o BOX permite aplicar polarização de corpo (*back bias*) para subir ou baixar a tensão de limiar em tempo real. Na prática, isso permite gastar energia só quando o circuito precisa de desempenho, o que é valioso em IoT, RF e automotivo.
+No processo FD-SOI de 28 nm descrito pela STMicroelectronics, o canal fica em um filme de silício de 7 nm sobre uma camada de 25 nm de óxido enterrado (BOX) <Cite id="st-fdsoi-utbb" />.
+
+O filme é tão fino que o campo elétrico da porta consegue afastar os portadores móveis em toda a sua espessura, até o óxido. Uma tensão aplicada por baixo do óxido também atua sobre o canal. Essa polarização traseira (*back bias*) permite ajustar a tensão de limiar para ganhar velocidade ou reduzir a corrente de fuga <Cite id="st-fdsoi-utbb" />.
 
 <DiagramFigure src="/assets/fdsoi.svg" alt="Comparação entre SOI parcialmente depletado com corpo flutuante e FD-SOI com corpo e BOX ultrafinos, fonte e dreno elevados e plano traseiro">
-À esquerda, SOI parcialmente depletado, com corpo flutuante; à direita, FD-SOI (corpo e BOX ultrafinos), com fonte e dreno elevados e o plano traseiro que recebe o back bias.
+Compare o silício sob as duas portas. À esquerda, sobra uma região neutra abaixo do canal. À direita, a região de depleção chega ao óxido enterrado. As espessuras estão exageradas para facilitar a leitura.
 </DiagramFigure>
 
-As plataformas comerciais vieram da STMicroelectronics (28 nm) e da GlobalFoundries (22FDX). O caso mais conhecido é o Google Nest Mini, cujo SoC Synaptics AS-370 foi identificado em teardown como fabricado em 22FDX <Cite id="techinsights-22fdx" />. A tecnologia também sustenta MCUs BLE, câmeras Wi-Fi e SoCs de GNSS, com dezenas de projetos já em produção em massa <Cite id="verisilicon-fdsoi" />.
+As plataformas comerciais vieram da STMicroelectronics (28 nm) e da GlobalFoundries (22FDX). O caso mais conhecido é o Google Nest Mini, cujo SoC Synaptics AS-370 foi identificado em teardown como fabricado em 22FDX <Cite id="techinsights-22fdx" />. Entre os exemplos da VeriSilicon estão microcontroladores com Bluetooth de baixo consumo, câmeras de segurança com Wi-Fi e chips de navegação por satélite <Cite id="verisilicon-fdsoi" />.
 
 ## 2022: GAAFET (gate-all-around / nanosheets)
 
 <TransistorFacts year="2022" />
 
-<DiagramFigure src="/assets/gaafet-nanosheet.svg" alt="Duas vistas do GAAFET: à esquerda, três nanofolhas empilhadas que vão de um bloco de fonte a um bloco de dreno atravessando o portão, com o dreno desenhado em corte; à direita, o corte pelo portão, com o óxido e a porta envolvendo cada nanofolha nos quatro lados">
-As nanofolhas empilhadas vão da fonte ao dreno atravessando o portão, que envolve as quatro faces de cada uma. O dreno aparece em corte para mostrar onde as folhas terminam. Diagrama do autor, fora de escala.
+<DiagramFigure src="/assets/gaafet-nanosheet.svg" alt="Duas vistas do GAAFET: à esquerda, três nanofolhas empilhadas que vão de um bloco de fonte a um bloco de dreno atravessando a porta, com o dreno desenhado em corte; à direita, o corte pela porta, com o óxido e a porta envolvendo cada nanofolha nos quatro lados">
+As nanofolhas empilhadas vão da fonte ao dreno atravessando a porta, que envolve as quatro faces de cada uma. O dreno aparece em corte para mostrar onde as folhas terminam. Diagrama do autor, fora de escala.
 </DiagramFigure>
 
-Em 3 nm e abaixo, FinFETs encontram limites de variabilidade e efeitos quânticos. GAAFET empilha nanofolhas envolvidas pelo portão nos quatro lados. Samsung, TSMC e Intel anunciaram a adoção do GAA nos próximos nós <Cite id="asml-gaa" />. O controle eletrostático é superior e a largura das nanofolhas pode ser ajustada para privilegiar desempenho ou consumo.
+Em 3 nm e abaixo, FinFETs encontram limites de variabilidade e efeitos quânticos. GAAFET empilha nanofolhas envolvidas pela porta nos quatro lados. Samsung, TSMC e Intel anunciaram a adoção do GAA nos próximos nós <Cite id="asml-gaa" />. O controle eletrostático é superior e a largura das nanofolhas pode ser ajustada para privilegiar desempenho ou consumo.
 
 O primeiro produto comercial com GAA foi o ASIC minerador MicroBT WhatsMiner M56S++, no processo SF3E da Samsung, identificado em 2023 <Cite id="techinsights-gaa" />. Vale a ressalva: o N3 da TSMC ainda era FinFET. O Apple A17 Pro do iPhone 15 Pro é um chip de 3 nm FinFET. A TSMC só adotou nanofolhas no N2, com produção em volume no fim de 2025 <Cite id="tsmc-n2" />.
 
@@ -201,8 +209,8 @@ A imec demonstrou o processo em wafers de 300 mm em 2021 e, em 2025, apresentou 
 
 <TransistorFacts year="Futuro" />
 
-<DiagramFigure src="/assets/cfet.svg" alt="Dois cortes pelo portão: à esquerda, uma pilha pFET e uma pilha nFET lado a lado, cada uma com seu portão, numa largura de célula W; à direita, um CFET com as folhas nFET sobre as folhas pFET num único portão compartilhado, separadas por uma camada de isolamento, em cerca de W/2">
-NFET e PFET na mesma célula, empilhados sob um portão compartilhado em vez de lado a lado. Diagrama do autor, fora de escala.
+<DiagramFigure src="/assets/cfet.svg" alt="Dois cortes pela porta: à esquerda, uma pilha pFET e uma pilha nFET lado a lado, cada uma com sua porta, numa largura de célula W; à direita, um CFET com as folhas nFET sobre as folhas pFET numa única porta compartilhada, separadas por uma camada de isolamento, em cerca de W/2">
+NFET e PFET na mesma célula, empilhados sob uma porta compartilhada em vez de lado a lado. Diagrama do autor, fora de escala.
 </DiagramFigure>
 
 Abaixo de 1 nm (era angstrom), CFET (Complementary FET) empilha verticalmente NFET e PFET na mesma célula, reduzindo a área por porta lógica (inversores, SRAM) e estendendo a Lei de Moore além de GAAFET convencional. Como o empilhamento é muito mais complexo de fabricar, a imec só projeta produção em massa a partir do nó A7, depois de 2030 <Cite id="imec-forksheet" />.
@@ -219,7 +227,7 @@ O número do nó que abre cada seção só corresponde a uma dimensão física r
 
 ### 1. O número nasceu de uma coincidência
 
-O "nó" não foi inventado como conceito. Ele registra a observação de que duas dimensões diferentes davam aproximadamente o mesmo número. A primeira é o comprimento de porta (*gate length*), a distância entre fonte e dreno que o portão controla, historicamente a medida que mais determina a velocidade do transistor. A segunda é o meio-passo do metal (*metal half-pitch*), metade da distância entre o início de uma interconexão metálica e o início da seguinte <Cite id="ieee-node" />.
+O "nó" não foi inventado como conceito. Ele registra a observação de que duas dimensões diferentes davam aproximadamente o mesmo número. A primeira é o comprimento de porta (*gate length*), a distância entre fonte e dreno que a porta controla, historicamente a medida que mais determina a velocidade do transistor. A segunda é o meio-passo do metal (*metal half-pitch*), metade da distância entre o início de uma interconexão metálica e o início da seguinte <Cite id="ieee-node" />.
 
 Enquanto os dois andaram juntos, o rótulo funcionou. Cada geração encolhia essas dimensões em cerca de 30%, e como 0,7 × 0,7 ≈ 0,5, a área de cada retângulo caía pela metade e a densidade dobrava. A Lei de Moore reduzida a aritmética <Cite id="ieee-node" />. Esse encolhimento nunca dependeu só do transistor: cada geração também exigiu uma litografia mais fina, e é o EUV que sustenta os nós de 7 nm e abaixo ([Fotolitografia](/fotolitografia)) <Cite id="asianometry-euv" />.
 

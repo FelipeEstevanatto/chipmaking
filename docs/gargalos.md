@@ -6,14 +6,12 @@ dataAsOf: 2026
 
 # O mapa dos gargalos
 
-Este site descreve a cadeia do silício etapa por etapa, e os fatos de geografia ficaram espalhados: o quartzo de [Spruce Pine](/mineracao-mg-si#spruce-pine), o polissilício [chinês](/polissilicio#a-ascensao-chinesa), os wafers [japoneses](/estrutura-wafers#quem-fabrica-os-wafers), a litografia [única](/historia-fotolitografia). Esta página junta os pedaços numa tabela só e faz a pergunta que eles, separados, não fazem: o que para o mundo se cada um desses pontos parar?
+Escolha uma etapa no mapa e identifique os fornecedores. Se um deles parar, quais fábricas ficam sem insumos? Compare a concentração da oferta de quartzo, polissilício, wafers e equipamentos de litografia.
 
-A página percorre quatro pontos:
-
-1. [O mapa](#o-mapa): quem domina cada etapa e quão concentrada ela é.
-2. [O dinheiro da política](#o-dinheiro-da-politica): o que EUA, UE e China comprometeram em resposta.
-3. [O controle de exportação](#o-controle-de-exportacao-e-um-gargalo-de-projeto): o gargalo criado por regra.
-4. [Por que a concentração não é acidente](#por-que-a-concentracao-nao-e-acidente): as forças que mantêm cada etapa em poucas mãos.
+1. [O mapa](#o-mapa)
+2. [O dinheiro da política](#o-dinheiro-da-politica)
+3. [O controle de exportação](#o-controle-de-exportacao-e-um-gargalo-de-projeto)
+4. [Por que a concentração não é acidente](#por-que-a-concentracao-nao-e-acidente)
 
 As seções seguem essa ordem.
 
@@ -27,7 +25,7 @@ As seções seguem essa ordem.
   <ChokepointMap />
 </ClientOnly>
 
-O neônio é o caso que ilustra melhor o padrão, porque ele não é um material de silício: é um gás nobre que sobra da separação do ar, purificado em poucas plantas cujos insumos vêm, em boa parte, da siderurgia russa. Quando a invasão da Ucrânia interrompeu essas plantas em 2022, a indústria descobriu que dependia de um subproduto que ninguém acompanhava <Cite id="usitc-neon-2022" />, e passou a projetar recuperação e reciclagem de neônio dentro da própria fab <Cite id="fabm-neon-2017" />. O padrão é o mesmo do gargalo de Spruce Pine: um insumo barato, pouco visível e insubstituível a curto prazo.
+Em 2022, a invasão da Ucrânia interrompeu a produção de neônio em unidades de purificação que abasteciam a indústria de chips <Cite id="usitc-neon-2022" />. A pesquisa sobre como recuperar o gás usado na fotolitografia já estava em andamento em 2017 <Cite id="fabm-neon-2017" />.
 
 O encapsulamento, a última etapa antes de o chip ser vendido, também é concentrado. Em 2020, quatro das seis empresas de encapsulamento avançado com participação citada estavam em Taiwan, e as empresas taiwanesas detinham quase metade da capacidade mundial de encapsulamento avançado <Cite id="cset-packaging" />.
 

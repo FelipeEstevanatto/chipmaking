@@ -6,24 +6,20 @@ dataAsOf: 2025
 
 # Estrutura cristalina e tipos de wafer
 
-O capítulo percorre a estrutura e a leitura de um wafer em seis etapas:
+Para ler a especificação de um wafer, comece pela posição dos átomos no cristal. Depois, compare a orientação do corte, as marcas na borda e o tipo de dopagem.
 
-1. [Estrutura do silício puro](#estrutura-do-silicio-puro): a rede cúbica de diamante e os índices que a descrevem.
-2. [Por que silício, e não germânio](#por-que-silicio-e-nao-germanio): as três propriedades que decidiram a disputa.
-3. [Como ler um wafer](#como-ler-um-wafer): os quatro eixos que descrevem uma lâmina.
-4. [Como identificar um wafer pela borda](#como-identificar-um-wafer-pela-borda): o que o chanfro e o entalhe codificam.
-5. [Quem fabrica os wafers](#quem-fabrica-os-wafers): os fornecedores e a concentração do mercado.
-6. [Dopagem](#dopagem): como as impurezas intencionais definem o tipo P ou N.
+1. [Estrutura do silício puro](#estrutura-do-silicio-puro)
+2. [Por que silício, e não germânio](#por-que-silicio-e-nao-germanio)
+3. [Como ler um wafer](#como-ler-um-wafer)
+4. [Como identificar um wafer pela borda](#como-identificar-um-wafer-pela-borda)
+5. [Quem fabrica os wafers](#quem-fabrica-os-wafers)
+6. [Dopagem](#dopagem)
 
 O texto segue essa ordem.
 
 ## Estrutura do silício puro
 
-O silício cristalino adota a estrutura cúbica de diamante (*diamond cubic crystal structure*).
-
-<DiagramFigure src="/pdf-images/p08-2.png" alt="Célula unitária do silício">
-Orientações cristalográficas (&lt;100&gt;, &lt;110&gt;, &lt;001&gt;) e constante de rede a<sub>Si</sub>.
-</DiagramFigure>
+No cristal de silício, cada átomo se liga a quatro vizinhos. Os vizinhos ocupam os vértices de um tetraedro. A repetição desse arranjo forma a estrutura cúbica do diamante <Cite id="elem-ioffe" />. No [modelo do cristal](/o-elemento-silicio), gire a célula unitária e observe onde as ligações cruzam as faces do cubo.
 
 Podemos inferir a estrutura do cristal com DRX (difração de raios-X) em condições controladas (amostra limpa e orientada). A lei de Bragg descreve a reflexão dos raios X pelos planos cristalinos e permite determinar a geometria da rede, inclusive em alguns materiais parcialmente cristalinos ou filmes finos quando a resolução experimental é suficiente.
 
@@ -32,7 +28,7 @@ Podemos inferir a estrutura do cristal com DRX (difração de raios-X) em condi�
 Os índices de Miller descrevem direções e planos cristalográficos. As propriedades dos planos podem ser anisotrópicas, ou seja, dependentes da direção.
 
 <DiagramFigure src="/assets/miller-indices.svg" alt="Índices de Miller em estrutura cúbica">
-Felix Kling (DeepKling), <a href="https://commons.wikimedia.org/wiki/File:Miller_Indices_Felix_Kling.svg" target="_blank" rel="noopener noreferrer">Miller Indices</a> (CC BY 3.0), SVG da Wikimedia Commons.
+Felix Kling (DeepKling), <a href="https://commons.wikimedia.org/wiki/File:Miller_Indices_Felix_Kling.svg" target="_blank" rel="noopener noreferrer">Miller Indices</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, SVG adaptado), SVG da Wikimedia Commons.
 </DiagramFigure>
 
 <ClientOnly>
@@ -45,11 +41,15 @@ Os planos {100} e {111} são os dois que importam no processamento de wafers, e 
 
 Os primeiros transistores eram de germânio, o material que Bardeen e Brattain usaram em 1947, e três propriedades levaram a indústria ao silício <Cite id="ge-vs-si" />.
 
-A primeira é o gap de banda. O germânio tem 0,7 eV; o silício, 1,1 eV. Um gap estreito significa que pares elétron-buraco se formam termicamente com pouca energia, e o material passa a conduzir sozinho quando esquenta. Dispositivos de germânio perdiam controle a temperaturas modestas, enquanto os de silício operavam centenas de graus mais alto, com correntes de fuga muito menores <Cite id="ge-vs-si" />.
+Compare as posições de Ge e Si no eixo vertical. O gap de banda do germânio é de cerca de 0,7 eV e o do silício, de 1,1 eV. Com o gap menor, a energia térmica gera mais pares elétron-buraco no germânio à mesma temperatura, o que aumenta a corrente de fuga <Cite id="ge-vs-si" />.
+
+<ClientOnly>
+  <DataChart chart="band-gap" />
+</ClientOnly>
 
 A segunda (e historicamente a decisiva) é o óxido nativo. O silício, exposto ao oxigênio, forma espontaneamente uma camada de SiO₂ estável, isolante e insolúvel em água, que protege a superfície do cristal e ainda serve de máscara de difusão na fabricação. O óxido do germânio (GeO₂) é o oposto: termicamente instável e solúvel em água, inútil como proteção. Foi essa diferença que viabilizou o processo planar e, com ele, o circuito integrado e, mais tarde, o próprio MOSFET, que depende de uma interface SiO₂–Si com densidade de estados de superfície baixíssima <Cite id="ge-vs-si" />.
 
-A terceira é a mais prosaica: o silício é **abundante** e, por isso, barato; o germânio é raro <Cite id="ge-vs-si" />.
+A terceira propriedade é a abundância. O silício é mais comum na crosta terrestre que o germânio <Cite id="ge-vs-si" />.
 
 Nada disso tornou o germânio inútil: ele voltou como SiGe, estirando a rede do silício em canais avançados ([Evolução dos transistores](/transistores)) <Cite id="ge-vs-si" />. Mas o wafer de partida continua sendo de silício.
 

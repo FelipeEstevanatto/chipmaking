@@ -32,8 +32,8 @@ export const ERAS: Era[] = [
     node: '-',
     namePt: 'MOSFET planar',
     nameEn: 'Planar MOSFET',
-    descPt: 'Canal, porta, fonte e dreno no plano do wafer - a base da Lei de Moore por décadas.',
-    descEn: 'Channel, gate, source and drain in the plane of the wafer - the basis of Moore’s Law for decades.',
+    descPt: 'A porta controla o canal por cima. O canal liga a fonte ao dreno junto à superfície do silício.',
+    descEn: 'The gate controls the channel from above. The channel runs between source and drain near the silicon surface.',
     productsPt:
       'Calculadoras de bolso e os primeiros microprocessadores MOS; a família NMOS 6502 equipou o Apple II, o Commodore 64 e o NES.',
     productsEn:

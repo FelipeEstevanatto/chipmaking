@@ -1,14 +1,14 @@
-"""Extract embedded images from Resumo Chipmaking.pdf into docs/public/pdf-images/."""
+"""Extract embedded images from Resumo Chipmaking.pdf into .temp/pdf-images/ for rights review."""
 from pathlib import Path
 
 import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
 PDF = ROOT / "Resumo Chipmaking.pdf"
-OUT = ROOT / "docs" / "public" / "pdf-images"
+OUT = ROOT / ".temp" / "pdf-images"
 
-# Images the site replaced with original drawings. Kept out of the output so a re-extraction does
-# not restore files nothing links to.
+# Images the site replaced with original drawings. Kept out of this scratch set because nothing
+# links to them.
 REPLACED = {"p08-1.png", "p15-1.png", "p15-2.png", "p16-1.png"}
 
 

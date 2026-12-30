@@ -51,11 +51,14 @@ function label(producer: (typeof USGS_SILICON_PRODUCERS)[number]) {
           : (product === 'metal' ? 'Ver ferrossilício' : 'Ver silício metálico') }}
       </button>
     </p>
-    <table :aria-label="productName(product)">
+    <table>
+      <caption aria-live="polite">
+        {{ productName(product) }} ({{ isEnglish ? 'thousand tonnes of silicon' : 'milhares de toneladas de silício' }})
+      </caption>
       <thead>
         <tr>
-          <th>{{ isEnglish ? 'Country/Region' : 'País/Região' }}</th>
-          <th
+          <th scope="col">{{ isEnglish ? 'Country/Region' : 'País/Região' }}</th>
+          <th scope="col"
             v-for="(year, index) in USGS_SILICON_YEARS"
             :key="year"
             :title="editionTitle(index)"
@@ -70,7 +73,7 @@ function label(producer: (typeof USGS_SILICON_PRODUCERS)[number]) {
           :key="producer.en"
           :class="{ 'usgs-production-table__total': producer.total }"
         >
-          <td>{{ label(producer) }}</td>
+          <th scope="row">{{ label(producer) }}</th>
           <td v-for="(value, index) in producer[product]" :key="index">
             {{ thousands.format(value) }}
           </td>
@@ -109,6 +112,12 @@ function label(producer: (typeof USGS_SILICON_PRODUCERS)[number]) {
 .usgs-production-table__controls button:hover {
   border-color: var(--vp-c-brand-1);
   color: var(--vp-c-brand-1);
+}
+
+.usgs-production-table caption {
+  padding-bottom: 0.5rem;
+  text-align: left;
+  font-size: 0.9rem;
 }
 
 .usgs-production-table__total td {

@@ -197,6 +197,12 @@ html[lang^='en'] .vp-doc .diagram-figure > figcaption::before {
   background: #000;
 }
 
+.vp-doc .video-source {
+  margin: -0.75rem 0 1.5rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
 .video-embed iframe {
   position: absolute;
   top: 0;
@@ -218,42 +224,11 @@ html[lang^='en'] .vp-doc .diagram-figure > figcaption::before {
   max-height: 360px;
 }
 
-/*
- * Home: the reading path as a numbered trail. The list is the page's own syllabus, so the number
- * gets a chip of its own instead of the default marker, which is too small to scan at this width.
- */
-.reading-path ol {
-  counter-reset: reading-step;
-  list-style: none;
-  margin: 1rem 0 0;
-  padding: 0;
-}
-
-.reading-path li {
-  counter-increment: reading-step;
-  position: relative;
-  margin-bottom: 0.8rem;
-  padding-left: 2.4rem;
-  line-height: 1.6;
-}
-
-.reading-path li::before {
-  content: counter(reading-step);
-  position: absolute;
-  left: 0;
-  top: 0.1rem;
-  display: grid;
-  place-items: center;
-  width: 1.65rem;
-  height: 1.65rem;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  background: var(--vp-c-bg-soft);
-  color: var(--vp-c-brand-1);
-  font-size: 0.78rem;
-  font-weight: 700;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
+/* Leave room for the language switch and menu beside the English title. */
+@media (max-width: 359px) {
+  .VPNavBar.home .wrapper {
+    padding-inline: 12px 4px;
+  }
 }
 
 /* --- Citations (Wikipedia-style) --- */
@@ -315,6 +290,13 @@ html[lang^='en'] .vp-doc .diagram-figure > figcaption::before {
   gap: 0.5rem;
   margin-bottom: 0.85rem;
   scroll-margin-top: 80px;
+}
+
+.ref-list-item[aria-current="location"] {
+  background-color: var(--vp-c-brand-soft);
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 .ref-list-num {

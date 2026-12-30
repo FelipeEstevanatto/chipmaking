@@ -6,16 +6,16 @@ dataAsOf: 2024
 
 # Silicon wafer fabrication
 
-Turning electronic-grade polysilicon ([EG-Si](/en/glossario)) into monocrystalline wafers requires a rigorous sequence of precision physical, chemical and mechanical processes. The primary goal is to produce ingots free of crystal defects and convert them into extremely flat wafers with atomic-level surface roughness. The eight steps below cover that sequence, from growing the crystal to final inspection:
+In the Czochralski process, a seed crystal touches molten electronic-grade polysilicon ([EG-Si](/en/glossario)). As the seed is pulled up, a single crystal grows into an ingot <Cite id="zulehner-2000" />. Follow the ingot from crystal growth to the inspection of the sliced and polished wafers.
 
-1. [Crystal growth (Czochralski, CZ)](#crystal-growth-czochralski-cz): the furnace, the seed and the pull that form the ingot.
-2. [Ingot preparation and pre-machining](#ingot-preparation-and-pre-machining): trimming the ends and setting the diameter.
-3. [Wafer slicing](#wafer-slicing): the wire saw that separates the wafers.
-4. [Edge profiling and lapping](#edge-profiling-and-lapping): the edge profile and the first flatness.
-5. [Chemical etching](#chemical-etching): the etch that removes the saw damage.
-6. [Thermal treatment and RTP](#thermal-treatment-and-rtp): the heat that fixes defects and activates dopants.
-7. [Chemical-mechanical polishing (CMP)](#chemical-mechanical-polishing-cmp): a surface flat to the atomic level.
-8. [RCA cleaning and inspection](#rca-cleaning-and-inspection): the final clean and the inspection that close the sequence.
+1. [Crystal growth (Czochralski, CZ)](#crystal-growth-czochralski-cz)
+2. [Ingot preparation and pre-machining](#ingot-preparation-and-pre-machining)
+3. [Wafer slicing](#wafer-slicing)
+4. [Edge profiling and lapping](#edge-profiling-and-lapping)
+5. [Chemical etching](#chemical-etching)
+6. [Thermal treatment and RTP](#thermal-treatment-and-rtp)
+7. [Chemical-mechanical polishing (CMP)](#chemical-mechanical-polishing-cmp)
+8. [RCA cleaning and inspection](#rca-cleaning-and-inspection)
 
 The text follows that order.
 
@@ -36,16 +36,16 @@ A silicon crystal being pulled at Raytheon in 1956, for the first silicon transi
 </DiagramFigure>
 
 <DiagramFigure src="/assets/silicon-seed-crystal-rod.jpg" alt="A puller rod with the monocrystalline silicon seed crystal at its tip">
-The puller rod: the mirror-like tip is the seed itself, a piece of monocrystalline silicon, and it is from this that the ingot inherits its crystal orientation. Warut Roonguthai, <a href="https://commons.wikimedia.org/wiki/File:Silicon_seed_crystal_puller_rod.jpg" target="_blank" rel="noopener noreferrer">Silicon seed crystal puller rod</a> (CC BY-SA 4.0), Wikimedia Commons.
+The puller rod: the mirror-like tip is the seed itself, a piece of monocrystalline silicon, and it is from this that the ingot inherits its crystal orientation. Warut Roonguthai, <a href="https://commons.wikimedia.org/wiki/File:Silicon_seed_crystal_puller_rod.jpg" target="_blank" rel="noopener noreferrer">Silicon seed crystal puller rod</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized), Wikimedia Commons.
 </DiagramFigure>
 
 ### An accident with a pen
 
-The method was born of a mistake. In 1916, the Polish metallurgist Jan Czochralski was working in Berlin, measuring the crystallisation rate of metal alloys, when he absent-mindedly dipped his pen into the crucible of molten tin instead of the inkwell. Pulling it out, he saw a thin thread of solidified metal hanging from the nib <Cite id="iucr-czochralski" />.
+In 1916, Jan Czochralski was studying how fast metals crystallise in Berlin. According to an account of the discovery, a thread of solid tin formed on the tip of his pen as he lifted it out of molten tin <Cite id="iucr-czochralski" />.
 
-He repeated the gesture deliberately, with several nibs, and noticed the thread formed every time, but not when he pulled quickly. He replaced the nib with glass capillaries and began controlling the extraction, obtaining threads of tin, zinc and lead about 1 mm in diameter and up to 150 cm long <Cite id="iucr-czochralski" />. The finding that made the experiment famous, however, came later: those threads were a single crystal, continuous from end to end, something contemporary physics could only obtain by costly, slow methods.
+Czochralski used glass capillaries to control the pulling speed. He grew single crystals of tin, zinc and lead as wires about 1 mm in diameter and up to 150 cm long <Cite id="iucr-czochralski" />.
 
-Czochralski published the method in 1918, two years late because of the war <Cite id="iucr-czochralski" />. Turning the technique into a semiconductor tool, though, was not his work.
+The journal received the paper in 1916 and published it in 1918 <Cite id="iucr-czochralski" />.
 
 ### From germanium to silicon
 
@@ -172,11 +172,11 @@ In Tokuda et al.'s experiment, thermal donors formed after 10 h at 450 °C and t
 The pad does not work unaided: it is continuously reconditioned by an abrasive disc that reopens the pores clogged by removed material and keeps the removal rate stable across thousands of wafers.
 
 <DiagramFigure src="/assets/cmp-pad-conditioner.jpg" alt="A pad conditioner (Chiaping 108) used in chemical-mechanical polishing of wafers">
-The CMP pad conditioner, which reopens the pad's pores between one wafer and the next. cpxmn, <a href="https://commons.wikimedia.org/wiki/File:Chemical-mechanical_polishing_(CMP-108,_conditioner).jpg" target="_blank" rel="noopener noreferrer">Chemical-mechanical polishing</a> (CC BY-SA 2.0), Wikimedia Commons.
+The CMP pad conditioner, which reopens the pad's pores between one wafer and the next. cpxmn, <a href="https://commons.wikimedia.org/wiki/File:Chemical-mechanical_polishing_(CMP-108,_conditioner).jpg" target="_blank" rel="noopener noreferrer">Chemical-mechanical polishing</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>), Wikimedia Commons.
 </DiagramFigure>
 
 <DiagramFigure src="/assets/silicon-wafer-300mm.jpg" alt="A 300 mm silicon wafer with a mirror-like surface">
-The result: a 300 mm wafer with a mirror-like surface. Peellden, <a href="https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg" target="_blank" rel="noopener noreferrer">12-inch silicon wafer</a> (CC BY-SA 3.0), Wikimedia Commons.
+The polished surface of this 300 mm wafer reflects light like a mirror. Peellden, <a href="https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg" target="_blank" rel="noopener noreferrer">12-inch silicon wafer</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized), Wikimedia Commons.
 </DiagramFigure>
 
 ## RCA cleaning and inspection
@@ -187,7 +187,7 @@ Standardised **RCA** cleaning <Cite id="kern-1990" />:
 2. **RCA-2 (SC-2):** HCl / H₂O₂ / H₂O at 70–80 °C: alkaline and heavy metals.
 
 <DiagramFigure src="/assets/wet-bench.jpg" alt="A cleanroom wet bench with tanks for chemical etching">
-The wet bench where etches and cleans happen: chemical tanks, exhaust, and cascade rinsing. KristianMolhave, <a href="https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg" target="_blank" rel="noopener noreferrer">WetEtchBench</a> (CC BY 2.5), Wikimedia Commons.
+At this wet bench in the Danchip cleanroom, operators dip wafers into chemical baths to remove layers. Kristian Mølhave, <a href="https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg" target="_blank" rel="noopener noreferrer">WetEtchBench</a> (<a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, resized), Wikimedia Commons.
 </DiagramFigure>
 
 After Marangoni or isopropyl alcohol (IPA) drying, the wafers go through optical metrology (Laser Surface Scanning System, laser-beam scattering) to detect surface defects and count particles. Finally, wafers that need special layers go through epitaxial growth (EPI) by chemical vapour deposition (CVD) before being vacuum-packed under a clean atmosphere (cleanroom class 1/10) for shipment to fabs (semiconductor factories).
@@ -203,7 +203,7 @@ Electronics uses single-crystal silicon exclusively, because the quality require
 Multicrystalline silicon delivers lower cell efficiency but costs less, and that trade-off is what explains its presence on the market <Cite id="saimm" />. Instead of pulling a cylindrical ingot, it is produced by block casting (the Bridgman process): silicon is melted in a crucible and the crystal-liquid interface moves upward as cooling is controlled <Cite id="saimm" />.
 
 <DiagramFigure src="/assets/multicrystalline-silicon-wafer.jpg" alt="A multicrystalline silicon wafer with visible grain boundaries and the iridescence of a thin silicon nitride film">
-The difference is visible to the naked eye: on a multicrystalline wafer the grain boundaries show up as a mosaic, something a monocrystalline wafer never does. Radiotrefoil, <a href="https://commons.wikimedia.org/wiki/File:Multicrystalline_silicon_wafer_with_thin_film_iridescence.jpg" target="_blank" rel="noopener noreferrer">Multicrystalline silicon wafer</a> (CC BY-SA 4.0), Wikimedia Commons.
+The silicon nitride film on this multicrystalline wafer produces interference colours. Radiotrefoil, <a href="https://commons.wikimedia.org/wiki/File:Multicrystalline_silicon_wafer_with_thin_film_iridescence.jpg" target="_blank" rel="noopener noreferrer">Multicrystalline silicon wafer</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized), Wikimedia Commons.
 </DiagramFigure>
 
 The goal is **vertically aligned grains**, which avoids high thermal stress and reduces dislocation density. Since wafers are cut horizontally, this also guarantees consistent quality from wafer to wafer <Cite id="saimm" />. There is a purity bonus too: metal impurities are **pushed to the top of the ingot** as the crystal grows, a refinement that happens for free inside the crucible itself <Cite id="saimm" />. The crucible is made of silica, lined with Si₃N₄ so the liquid silicon does not stick to the walls <Cite id="saimm" />.
@@ -237,13 +237,15 @@ The photovoltaic industry has migrated to larger areas over time: from the 10 ×
 
 ## Videos
 
+<SourceNote label="Videos" :ids="['asianometry-wafer', 'unsw-cz-video', 'intel-sand-video', 'linton-cz-video']" />
+
 <YouTubeEmbed id="sIRfWyyOFPg" title="The Amazing, Humble Silicon Wafer (Asianometry)" />
 
 <YouTubeEmbed id="skRmyhSOu28" title="Pulling a Czochralski ingot (UNSW)" />
 
 <YouTubeEmbed id="Q5paWn7bFg4" title="From Sand To Silicon: The Making of a Chip (Intel)" />
 
-<YouTubeEmbed id="xo-ir73TA_U" title="Ingot growth inside an LCT furnace (Linton Crystal Technologies)" />
+<YouTubeEmbed id="xo-ir73TA_U" title="Animation of ingot growth in a Linton Crystal Technologies furnace" />
 
 <SeeAlso title="See also" :links="[
   { text: 'Crystal structure & wafer types', href: '/en/estrutura-wafers', note: 'reading a wafer by its edge' },

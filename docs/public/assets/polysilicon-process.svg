@@ -1,87 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" role="img">
-  <title>Polysilicon route: quartzite to metallurgical silicon, chlorination to trichlorosilane, fractional distillation, then Siemens or fluidized bed deposition</title>
-  <desc>The three refining routes from metallurgical silicon to polysilicon: Siemens, fluidized bed and the upgraded metallurgical route.</desc>
-  <rect width="920" height="560" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="692" viewBox="0 0 540 692" role="img">
+  <title>From quartz to polysilicon via trichlorosilane</title>
+  <desc>Read down the process line. The furnace reduces quartz with carbon. The silicon cools and is ground before it reacts with hydrogen chloride. Fractional distillation purifies trichlorosilane. The two alternative deposition reactors shown use this feed to grow silicon rods or granules. Equipment and particles are not to scale. Recycle streams are omitted.</desc>
+  <rect width="540" height="692" fill="#ffffff"/>
   <defs>
-    <marker id="poliArrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
-      <path d="M0,0 L7,3.5 L0,7 z" fill="#718096" />
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/>
     </marker>
+    <linearGradient id="steel">
+      <stop stop-color="#8a94a6"/><stop offset=".38" stop-color="#f7fafc"/><stop offset="1" stop-color="#a0aec0"/>
+    </linearGradient>
+    <linearGradient id="melt" x2="0" y2="1">
+      <stop stop-color="#fefcbf"/><stop offset="1" stop-color="#b7791f"/>
+    </linearGradient>
+    <g id="grain" stroke="#4a5568" stroke-width="1.3">
+      <circle r="5" fill="url(#steel)"/><circle cx="-1.5" cy="-1.5" r="1.3" fill="white" stroke="none"/>
+    </g>
+    <g id="roller" stroke="#4a5568" stroke-width="2">
+      <circle r="16" fill="url(#steel)"/><circle r="5" fill="#7d8b9c"/>
+      <path d="M0-16V-9M0 16V9M-16 0H-9M16 0H9M-11-11L-6-6M11 11L6 6M11-11L6-6M-11 11L-6 6"/>
+    </g>
   </defs>
   <style>
-    .t { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .s { font: 16.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a5568; }
-    .eq { font: 15.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #2d3748; }
-    .feed { fill: #fefcbf; stroke: #b7791f; stroke-width: 1.5; }
-    .heat { fill: #fed7d7; stroke: #c53030; stroke-width: 1.5; }
-    .solid { fill: #edf2f7; stroke: #a0aec0; stroke-width: 1.5; }
-    .chem { fill: #e9d8fd; stroke: #6b46c1; stroke-width: 1.5; }
-    .dep { fill: #b9d9f5; stroke: #2b6cb0; stroke-width: 1.5; }
-    .out { fill: #c6f6d5; stroke: #2f855a; stroke-width: 1.5; }
-    .flow { stroke: #718096; stroke-width: 2; fill: none; }
+    text{font:17px system-ui,sans-serif;fill:#2d3748}
+    .t,.pt{font-weight:700;font-size:18px;fill:#1a202c}
+    .pt{text-anchor:middle}
+    .num{font-weight:700;fill:white;text-anchor:middle}
+    .flow{fill:none;stroke:#4a5568;stroke-width:2.4;marker-end:url(#arrow)}
+    .body{fill:url(#steel);stroke:#4a5568;stroke-width:2;stroke-linejoin:round}
+    .pipe{fill:none;stroke:#4a5568;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+    .gas{fill:#f7fafc;stroke:#319795;stroke-width:2}
   </style>
-
-  <!-- ===================== row 1: quartzite to MG-Si ===================== -->
-  <rect class="feed" x="30" y="56" width="250" height="92" rx="8" />
-  <text class="t" x="155" y="86" text-anchor="middle">Quartzite + carbon</text>
-  <text class="s" x="155" y="110" text-anchor="middle">SiO2, coke, graphite</text>
-  <text class="s" x="155" y="133" text-anchor="middle">or wood chips</text>
-
-  <path class="flow" d="M280,102 L314,102" marker-end="url(#poliArrow)" />
-
-  <rect class="heat" x="320" y="56" width="270" height="92" rx="8" />
-  <text class="t" x="455" y="86" text-anchor="middle">Submerged arc furnace</text>
-  <text class="s" x="455" y="110" text-anchor="middle">~2000 &#176;C, 3-phase electrodes</text>
-  <text class="eq" x="455" y="133" text-anchor="middle">SiO2 + 2C &#8594; Si + 2CO</text>
-
-  <path class="flow" d="M590,102 L624,102" marker-end="url(#poliArrow)" />
-
-  <rect class="solid" x="630" y="56" width="260" height="92" rx="8" />
-  <text class="t" x="760" y="86" text-anchor="middle">Molten MG-Si</text>
-  <text class="s" x="760" y="110" text-anchor="middle">98.5 to 99.5 % purity</text>
-  <text class="s" x="760" y="133" text-anchor="middle">tapped from the bottom</text>
-
-  <path class="flow" d="M760,148 L760,182" marker-end="url(#poliArrow)" />
-
-  <!-- ===================== row 2 (right to left): TCS ===================== -->
-  <rect class="chem" x="630" y="190" width="260" height="92" rx="8" />
-  <text class="t" x="760" y="220" text-anchor="middle">Fractional distillation</text>
-  <text class="s" x="760" y="244" text-anchor="middle">TCS separated from H2 and HCl</text>
-  <text class="s" x="760" y="267" text-anchor="middle">b.p. 31.8 &#176;C</text>
-
-  <path class="flow" d="M630,236 L596,236" marker-end="url(#poliArrow)" />
-
-  <rect class="chem" x="320" y="190" width="270" height="92" rx="8" />
-  <text class="t" x="455" y="220" text-anchor="middle">Fluidized bed + HCl</text>
-  <text class="s" x="455" y="244" text-anchor="middle">high pressure, with catalyst</text>
-  <text class="eq" x="455" y="267" text-anchor="middle">Si + 3HCl &#8594; SiHCl3 + H2</text>
-
-  <path class="flow" d="M314,236 L288,236" marker-end="url(#poliArrow)" />
-
-  <rect class="solid" x="30" y="190" width="250" height="92" rx="8" />
-  <text class="t" x="155" y="220" text-anchor="middle">Grinding the MG-Si</text>
-  <text class="s" x="155" y="244" text-anchor="middle">fine powder: more</text>
-  <text class="s" x="155" y="267" text-anchor="middle">gas contact area</text>
-
-  <!-- ===================== split into the two deposition reactors ===================== -->
-  <path class="flow" d="M155,282 L155,310" />
-  <path class="flow" d="M155,310 L695,310" />
-  <path class="flow" d="M155,310 L155,332" marker-end="url(#poliArrow)" />
-  <path class="flow" d="M695,310 L695,332" marker-end="url(#poliArrow)" />
-
-  <rect class="dep" x="30" y="340" width="250" height="92" rx="8" />
-  <text class="t" x="155" y="370" text-anchor="middle">Siemens process (CVD)</text>
-  <text class="s" x="155" y="394" text-anchor="middle">1100 to 1150 &#176;C</text>
-  <text class="s" x="155" y="417" text-anchor="middle">15 to 20 cm rods</text>
-
-  <rect class="dep" x="530" y="340" width="330" height="92" rx="8" />
-  <text class="t" x="695" y="370" text-anchor="middle">FBR process (granules)</text>
-  <text class="s" x="695" y="394" text-anchor="middle">650 to 700 &#176;C with SiH4</text>
-  <text class="s" x="695" y="417" text-anchor="middle">continuous deposition on seeds</text>
-
-  <path class="flow" d="M155,432 L155,462" marker-end="url(#poliArrow)" />
-  <path class="flow" d="M695,432 L695,462" marker-end="url(#poliArrow)" />
-
-  <rect class="out" x="140" y="470" width="660" height="70" rx="8" />
-  <text class="t" x="470" y="498" text-anchor="middle">Solar- or electronic-grade polysilicon</text>
-  <text class="s" x="470" y="524" text-anchor="middle">7N to 11N, chunks and granules for ingot melting</text>
+  <rect x="8" y="8" width="524" height="198" rx="18" fill="#f0f4f8"/>
+  <rect x="8" y="216" width="524" height="198" rx="18" fill="#b2f5ea" opacity=".34"/>
+  <path d="M77 107H509M77 315H509" stroke="#cbd5e0"/>
+  <g transform="translate(42 57)">
+    <circle r="19" fill="#2c5282"/><text class="num" y="16" transform="translate(0 -10)">1</text>
+    <path class="flow" d="M0 24V74"/>
+    <circle cy="100" r="19" fill="#2c5282"/><text class="num" y="106">2</text>
+    <path class="flow" d="M0 124V182"/>
+    <circle cy="208" r="19" fill="#285e61"/><text class="num" y="214">3</text>
+    <path class="flow" d="M0 232V282"/>
+    <circle cy="308" r="19" fill="#285e61"/><text class="num" y="314">4</text>
+  </g>
+  <!-- Submerged electrodes, charge and tap -->
+  <g transform="translate(124 57)">
+    <path class="body" d="M-44-16H40L31 32H-35Z"/>
+    <path d="M-35-9H31L26 24H-29Z" fill="#975a16"/>
+    <path d="M-34-10L-23-22-13-14 0-24 12-13 24-20 31-10 29 3H-32Z" fill="#f6e05e" stroke="#975a16" stroke-width="2"/>
+    <path d="M-21-35V6M-2-35V9M17-35V6" stroke="#2d3748" stroke-width="10"/>
+    <path d="M-32 8Q-17 2-4 8T29 8L26 24H-29Z" fill="url(#melt)"/>
+    <path d="M26 18H42L50 29" stroke="#b7791f" stroke-width="5" fill="none"/>
+  </g>
+  <text class="t" x="199" y="40">Submerged arc furnace</text>
+  <text x="199" y="65">Quartz + carbon</text>
+  <text x="199" y="88">Molten silicon (MG-Si)</text>
+  <!-- Silicon fragments and mill -->
+  <g transform="translate(124 157)">
+    <path class="body" d="M-32-27L-22-39-9-34-8-23ZM-5-26L6-36 21-30 17-24Z"/>
+    <path class="pipe" d="M-40-21H40M-40-21L-34 13-11 22M40-21L34 13 11 22"/>
+    <use href="#roller" x="-17" y="-2"/><use href="#roller" x="17" y="-2"/>
+    <path d="M-7 22h4m6 2h4m-9 6h4m-16 2h5m16 1h4m-18 5h3" stroke="#718096" stroke-width="4"/>
+  </g>
+  <text class="t" x="199" y="151">Cooling and grinding</text>
+  <text x="199" y="177">Solid MG-Si powder</text>
+  <!-- Chlorination bed -->
+  <g transform="translate(124 265)">
+    <path class="pipe" d="M-48-12H-23M0 40V22M0-27V-39H37V-29"/>
+    <rect class="body" x="-25" y="-32" width="50" height="63" rx="12"/>
+    <rect class="gas" x="-18" y="-24" width="36" height="47" rx="6"/>
+    <path d="M-17 17H17" stroke="#4a5568" stroke-width="3"/>
+    <g fill="#4a5568">
+      <circle cx="-10" cy="10" r="4"/><circle cy="6" r="3"/><circle cx="10" cy="11" r="4"/>
+      <circle cx="-8" cy="-4" r="3"/><circle cx="9" cy="-9" r="3"/><circle cx="-2" cy="-16" r="2"/>
+    </g>
+  </g>
+  <text class="t" x="199" y="250">Chlorination</text>
+  <text x="199" y="275">Si + 3 HCl &#8594; SiHCl&#8323; + H&#8322;</text>
+  <text x="199" y="298">Crude trichlorosilane (TCS)</text>
+  <!-- Tray column with condenser and reboiler -->
+  <g transform="translate(124 365)">
+    <path class="pipe" d="M-43 1H-15M0-33V-40H35V-12H15M0 31V39H34V17H15"/>
+    <rect class="body" x="-17" y="-34" width="34" height="68" rx="9"/>
+    <path class="pipe" d="M-16-20H8M16-10H-8M-16 0H8M16 10H-8M-16 20H8"/>
+    <circle cx="35" cy="-25" r="10" fill="#90cdf4" stroke="#2b6cb0" stroke-width="2"/>
+    <circle cx="34" cy="27" r="10" fill="#fefcbf" stroke="#b7791f" stroke-width="2"/>
+    <path class="pipe" d="M29-20L41-30M28 32L40 22"/>
+  </g>
+  <text class="t" x="199" y="361">Fractional distillation</text>
+  <text x="199" y="387">Purified TCS</text>
+  <path class="flow" d="M270 414V434H135V459"/>
+  <path class="flow" d="M270 434H405V459"/>
+  <circle cx="270" cy="434" r="4" fill="#4a5568"/>
+  <rect x="8" y="463" width="254" height="220" rx="18" fill="#edf2f7"/>
+  <rect x="278" y="463" width="254" height="220" rx="18" fill="#edf2f7"/>
+  <text text-anchor="middle" class="pt" x="135" y="494">Siemens</text>
+  <text text-anchor="middle" class="pt" x="405" y="494">Fluidized bed (FBR)</text>
+  <g transform="translate(135 562)">
+    <path class="body" d="M-55 44V-8A55 44 0 0 1 55-8V44Z"/>
+    <path d="M-46 42V-8A46 35 0 0 1 46-8V42Z" fill="#fefcbf" stroke="#7d8b9c"/>
+    <path d="M-32 43V-17H-10V43M10 43V-17H32V43" fill="none" stroke="#975a16" stroke-width="12"/>
+    <path d="M-32 43V-17H-10V43M10 43V-17H32V43" fill="none" stroke="#f6e05e" stroke-width="6"/>
+    <rect class="body" x="-65" y="42" width="130" height="10" rx="3"/>
+  </g>
+  <g transform="translate(405 562)">
+    <path class="body" d="M-37-49H37V-25L27-12V38L8 48H-8L-27 38V-12L-37-25Z"/>
+    <path d="M-30-42H30V-26L20-13V33H-20V-13L-30-26Z" fill="#f7fafc" stroke="#7d8b9c"/>
+    <use href="#grain" x="-12" y="26"/><use href="#grain" y="23"/><use href="#grain" x="13" y="26"/>
+    <use href="#grain" x="-8" y="12"/><use href="#grain" x="8" y="10"/>
+    <use href="#grain" x="-12" y="-2"/><use href="#grain" x="4" y="-5"/>
+    <use href="#grain" x="13" y="-19"/><use href="#grain" x="-7" y="-27"/>
+    <path class="pipe" d="M0 54V39M-4 43L0 39 4 43M27 25H45V47"/>
+    <use href="#grain" x="45" y="53"/>
+  </g>
+  <text text-anchor="middle" x="135" y="643">Growth on hot rods</text>
+  <text text-anchor="middle" x="405" y="643">Growth on seeds</text>
+  <text text-anchor="middle" class="pt" x="135" y="668">Silicon rods</text>
+  <text text-anchor="middle" class="pt" x="405" y="668">Silicon granules</text>
 </svg>

@@ -6,17 +6,13 @@ dataAsOf: 2026
 
 # The silicon element
 
-Every chapter of this site treats silicon as a feedstock: ore, furnace, ingot, wafer, transistor. This page goes the other way and looks at the atom: the constants the industry does not choose, only obeys.
+Start with a silicon atom. In the table, look up the melting point for [crystal growth](/en/fabricacao-wafers) and the band gap for light absorption in a [solar cell](/en/celulas-solares).
 
-They come back at every step of the chain. The [submerged arc furnace](/en/mineracao-mg-si) has to beat a strong bond; [crystal growth](/en/fabricacao-wafers) needs a lattice that repeats; the [solar cell](/en/celulas-solares) is limited by a number that sits in this table from the start.
-
-This page works through, in order:
-
-1. [The element's data card](#the-element-s-data-card): the constants the industry does not choose.
-2. [The lattice silicon forms](#the-lattice-silicon-forms): how those numbers arrange themselves in space, and what silicon does with carbon, germanium, oxygen and nitrogen.
-3. [The indirect gap](#the-indirect-gap-explains-more-than-solar): why it limits the absorption of light.
-4. [The three isotopes](#the-three-isotopes): the mixture nature delivers.
-5. [Why the industry uses this element](#why-the-industry-uses-this-element): what silicon has, and what it does not.
+1. [The element's data card](#the-element-s-data-card)
+2. [The lattice silicon forms](#the-lattice-silicon-forms)
+3. [The indirect gap](#the-indirect-gap-explains-more-than-solar)
+4. [The three isotopes](#the-three-isotopes)
+5. [Why the industry uses this element](#why-the-industry-uses-this-element)
 
 The rest of the page follows that order.
 

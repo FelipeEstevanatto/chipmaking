@@ -171,7 +171,7 @@ chapters (`linha-do-tempo`, `historia-fotolitografia`) and navigation pages (`gl
 
 ## Drawings
 
-Own schematics live in `docs/public/assets/*.svg`; PDF-extracted figures in `docs/public/pdf-images/`.
+Own schematics live in `docs/public/assets/*.svg`; PDF-extracted figures stay out of the site and are kept in `.temp/pdf-images/` for rights review only.
 `python scripts/extract-pdf-images.py` regenerates the second set.
 
 - Pure ASCII. Use numeric references (`&#176;`, `&#8594;`) for `°` and `→`: named HTML entities such

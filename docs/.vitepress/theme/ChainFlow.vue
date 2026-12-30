@@ -103,7 +103,8 @@ const accent = (node: ChainNode) => STAGE_ACCENTS[node.accent]
   list-style: none;
 }
 
-.chain-flow__step {
+.chain-flow__trunk > .chain-flow__step {
+  margin: 0;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -130,13 +131,13 @@ const accent = (node: ChainNode) => STAGE_ACCENTS[node.accent]
 }
 
 .chain-flow__node:focus-visible {
-  outline: 2px solid var(--flow-accent);
+  outline: 2px solid var(--vp-c-brand-1);
   outline-offset: 2px;
 }
 
 .chain-flow__icon {
-  width: 1.6rem;
-  height: 1.6rem;
+  width: 2.8rem;
+  height: 2.8rem;
   color: var(--flow-accent);
 }
 
@@ -151,7 +152,7 @@ const accent = (node: ChainNode) => STAGE_ACCENTS[node.accent]
   flex: 0 0 auto;
   width: 1.5rem;
   height: 0.65rem;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
 }
 
 .chain-flow__arrow svg {
@@ -165,7 +166,7 @@ const accent = (node: ChainNode) => STAGE_ACCENTS[node.accent]
   text-align: center;
   font-size: 0.8rem;
   font-style: italic;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
 }
 
 .chain-flow__branches {
@@ -185,29 +186,63 @@ const accent = (node: ChainNode) => STAGE_ACCENTS[node.accent]
 .chain-flow__tag {
   min-width: 6.25rem;
   text-align: right;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .chain-flow {
     padding: 1rem 0.75rem;
   }
 
+  .chain-flow__branches {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .chain-flow__trunk, .chain-flow__branch {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
   .chain-flow__node {
-    min-width: 88px;
-    padding: 0.55rem 0.6rem;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    padding: 0.5rem 0.2rem;
+  }
+
+  .chain-flow__label {
+    hyphens: auto;
+    overflow-wrap: anywhere;
   }
 
   .chain-flow__arrow {
     display: none;
   }
 
+  .chain-flow__tag, .chain-flow__branch:first-child .chain-flow__node {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+}
+
+@media (max-width: 460px) {
+  .chain-flow__branch {
+    grid-template-columns: 1fr;
+  }
+
+  .chain-flow__branch .chain-flow__node {
+    flex-direction: row;
+    padding-inline: 1rem;
+    gap: 1rem;
+  }
+
   .chain-flow__tag {
-    min-width: auto;
     text-align: left;
   }
 }

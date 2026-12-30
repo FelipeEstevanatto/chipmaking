@@ -5,16 +5,14 @@ description: "From contact printing to EUV: the four optical generations, the se
 
 # History of photolithography
 
-Optical lithography went through four machine arrangements before reaching today's scanner <Cite id="kato-litho" />. This page follows that path: how the industry chose a next-generation lithography, why nearly every candidate lost, and why the 193 nm of 2002 still carries the advanced nodes. For how the process works today, see [Photolithography](/en/fotolitografia).
+Optical lithography went through four machine configurations before the modern scanner <Cite id="kato-litho" />. In each one, look at the gap between mask and wafer and the role of the lenses. For a walk through an exposure on a modern machine, see [Photolithography](/en/fotolitografia).
 
-The path has six parts:
-
-1. [The four optical generations](#the-four-optical-generations): the machine arrangements, from a mask in contact to the reduction stepper.
-2. [The candidate list](#the-candidate-list): the 1995 bets and the fate of each one.
-3. [The decision of the century](#the-decision-of-the-century): how the field narrowed to a single technology.
-4. [Why the runners-up lost](#why-the-runners-up-lost): X-ray, ion projection and EPL.
-5. [EUV lithography](#euv-lithography): the name change and the risk Intel took on.
-6. [The 157 nm detour and the rescue by immersion](#the-157-nm-detour-and-the-rescue-by-immersion): the way out that saved 193 nm.
+1. [The four optical generations](#the-four-optical-generations)
+2. [The candidate list](#the-candidate-list)
+3. [The decision of the century](#the-decision-of-the-century)
+4. [Why the runners-up lost](#why-the-runners-up-lost)
+5. [EUV lithography](#euv-lithography)
+6. [The 157 nm detour and the rescue by immersion](#the-157-nm-detour-and-the-rescue-by-immersion)
 
 The sections below follow that order, and the full chronology, with the source behind each date, is in [Timeline](#timeline) at the end of the chapter.
 
@@ -35,7 +33,7 @@ The stepper did not win by being better at everything. A 10× stepper managed ab
 ### The wavelengths
 
 <DiagramFigure src="/assets/spectrum-of-lithography-lights.png" alt="Spectrum of the lights used in lithography: g-line 436 nm, i-line 365 nm, KrF 248 nm, ArF 193 nm and F2 157 nm">
-The emission peaks used in lithography compared, <a href="https://commons.wikimedia.org/wiki/File:Spectrum_of_lithography_lights.PNG" target="_blank" rel="noopener noreferrer">Spectrum of lithography lights</a>, Shigeru23 (CC BY-SA 4.0), Wikimedia Commons.
+Find ArF to the left of KrF, at the shorter wavelength. This historical diagram labels EUV as a future technology. Today, EUV scanners use light at 13.5 nm <Cite id="asml-euv-products" />. <a href="https://commons.wikimedia.org/wiki/File:Spectrum_of_lithography_lights.PNG" target="_blank" rel="noopener noreferrer">Spectrum of lithography lights</a>, Shigeru23 (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), Wikimedia Commons.
 </DiagramFigure>
 
 The stepper alone would have sustained nothing. Shrinking the wavelength is what kept the industry moving: g-line (436 nm) → i-line (365 nm), widespread around 1990 → 248 nm (KrF) → 193 nm (ArF), the last two excimer lasers <Cite id="kato-litho" />.
@@ -80,7 +78,7 @@ EPL/SCALPEL held out longest: SCALPEL was invented at Bell Labs in 1989 and prov
 EUV was born under another name. The technique was called soft X-ray projection lithography until 1993, when the research community adopted the term extreme ultraviolet. The switch had three motives: to distinguish it from proximity X-ray lithography, which had failed; to evoke DUV, which worked; and to bury the negative association with X-rays <Cite id="cset-euv" />. Deep down, EUV is soft X-rays wearing an ultraviolet name.
 
 <DiagramFigure src="/assets/euvl-tool-llnl.jpg" alt="EUV lithography tool at Lawrence Livermore National Laboratory">
-An EUV lithography tool in the second half of the 1990s, <a href="https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg" target="_blank" rel="noopener noreferrer">Extreme ultraviolet lithography tool</a>, Lawrence Livermore National Laboratory (public domain), Wikimedia Commons.
+Experimental extreme ultraviolet lithography equipment at Lawrence Livermore National Laboratory. <a href="https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg" target="_blank" rel="noopener noreferrer">Extreme ultraviolet lithography tool</a>, Lawrence Livermore National Laboratory (public domain), Wikimedia Commons.
 </DiagramFigure>
 
 Its technical difficulties all stem from a single property: everything absorbs EUV. There is no lens, only multilayer mirrors; the mask must be defect-free; the source must deliver power; and the photoresist must be thinner, because EUV penetrates so little <Cite id="asianometry-euv" />.

@@ -5,7 +5,7 @@ description: Acronyms and terms from the silicon chain, with links to the corres
 
 # Glossary
 
-Every acronym below is **expanded the first time** it appears in a chapter. Hover the underlined term on a computer to see what it stands for; on a phone, use the table below. The full list, with the chapter that covers each one, is here.
+Enter an abbreviation or part of a term in the search box. The table gives the meaning and links to the chapter that explains it. You can omit accents when searching.
 
 <GlossaryTable />
 

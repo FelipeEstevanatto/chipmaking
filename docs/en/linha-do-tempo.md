@@ -5,7 +5,7 @@ description: Milestones of the polysilicon industry and the architectural evolut
 
 # Timeline
 
-This page gathers the site's two chronologies:
+Compare changes in the polysilicon market with changes in transistor geometry. Each timeline follows its own set of dates.
 
 1. [Polysilicon market](#polysilicon-market)
 2. [Transistor architecture](#transistor-architecture)

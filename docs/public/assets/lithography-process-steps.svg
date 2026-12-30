@@ -14,9 +14,9 @@
     </marker>
   </defs>
   <style>
-    .t    { font: 600 15px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
-    .a    { font: 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a5568; }
-    .lbl  { font: 600 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2d3748; }
+    .t    { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a202c; }
+    .a    { font: 16.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a5568; }
+    .lbl  { font: 600 18px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2d3748; }
     .si   { fill: #cbd5e0; stroke: #a0aec0; stroke-width: 1; }
     .res  { fill: #c6f6d5; stroke: #2f855a; stroke-width: 1.2; }
     .exp  { fill: #68d391; stroke: #2f855a; stroke-width: 1.2; }
@@ -51,8 +51,8 @@
   <path class="heat" d="M 76,226 q 6,-7 12,0 q 6,7 12,0" />
   <path class="heat" d="M 116,226 q 6,-7 12,0 q 6,7 12,0" />
   <path class="heat" d="M 156,226 q 6,-7 12,0 q 6,7 12,0" />
-  <text class="a" x="100" y="264" text-anchor="middle">150 &#176;C drives off water</text>
-  <text class="a" x="100" y="282" text-anchor="middle">HMDS adds adhesion</text>
+  <text class="a" x="100" y="264" text-anchor="middle">Dehydration (150 &#176;C)</text>
+  <text class="a" x="100" y="286" text-anchor="middle">HMDS primer</text>
 
   <!-- === 2. spin coat === -->
   <text class="t" x="300" y="28" text-anchor="middle">2. Spin coat</text>
@@ -62,7 +62,7 @@
   <text class="lbl" x="228" y="202">Si</text>
   <text class="lbl" x="300" y="168" text-anchor="middle">resist</text>
   <text class="a" x="300" y="264" text-anchor="middle">thousands of RPM</text>
-  <text class="a" x="300" y="282" text-anchor="middle">uniform resist film</text>
+  <text class="a" x="300" y="286" text-anchor="middle">uniform resist film</text>
 
   <!-- === 3. soft bake === -->
   <text class="t" x="500" y="28" text-anchor="middle">3. Soft bake</text>
@@ -74,7 +74,7 @@
   <path class="heat" d="M 516,226 q 6,-7 12,0 q 6,7 12,0" />
   <path class="heat" d="M 556,226 q 6,-7 12,0 q 6,7 12,0" />
   <text class="a" x="500" y="264" text-anchor="middle">90-100 &#176;C hotplate</text>
-  <text class="a" x="500" y="282" text-anchor="middle">solvent leaves the film</text>
+  <text class="a" x="500" y="286" text-anchor="middle">Solvent evaporation</text>
 
   <!-- === 4. align and expose === -->
   <text class="t" x="700" y="28" text-anchor="middle">4. Align and expose</text>
@@ -96,8 +96,8 @@
   <rect class="exp" x="711" y="150" width="26" height="26" />
   <path class="mark" d="M 772,190 L 788,190" />
   <path class="mark" d="M 780,182 L 780,198" />
-  <text class="a" x="700" y="264" text-anchor="middle">chrome blocks the light</text>
-  <text class="a" x="700" y="282" text-anchor="middle">gaps turn soluble</text>
+  <text class="a" x="700" y="264" text-anchor="middle">Opaque chromium</text>
+  <text class="a" x="700" y="286" text-anchor="middle">Soluble exposed areas</text>
 
   <!-- === row return === -->
   <path class="wrap" d="M 792,228 L 792,304 L 4,304" />
@@ -118,7 +118,7 @@
   <path class="heat" d="M 116,506 q 6,-7 12,0 q 6,7 12,0" />
   <path class="heat" d="M 156,506 q 6,-7 12,0 q 6,7 12,0" />
   <text class="a" x="100" y="544" text-anchor="middle">100-130 &#176;C</text>
-  <text class="a" x="100" y="562" text-anchor="middle">acid does its work</text>
+  <text class="a" x="100" y="566" text-anchor="middle">Acid diffusion</text>
 
   <!-- === 6. develop === -->
   <text class="t" x="300" y="326" text-anchor="middle">6. Develop</text>
@@ -130,7 +130,7 @@
   <circle class="drop" cx="316" cy="402" r="4" />
   <circle class="drop" cx="332" cy="410" r="4" />
   <text class="a" x="300" y="544" text-anchor="middle">TMAH dissolves</text>
-  <text class="a" x="300" y="562" text-anchor="middle">the exposed resist</text>
+  <text class="a" x="300" y="566" text-anchor="middle">the exposed resist</text>
 
   <!-- === 7. hard bake === -->
   <text class="t" x="500" y="326" text-anchor="middle">7. Hard bake</text>
@@ -144,7 +144,7 @@
   <path class="heat" d="M 516,506 q 6,-7 12,0 q 6,7 12,0" />
   <path class="heat" d="M 556,506 q 6,-7 12,0 q 6,7 12,0" />
   <text class="a" x="500" y="544" text-anchor="middle">120-150 &#176;C</text>
-  <text class="a" x="500" y="562" text-anchor="middle">resist hardens</text>
+  <text class="a" x="500" y="566" text-anchor="middle">resist hardens</text>
 
   <!-- === 8. etch and strip === -->
   <text class="t" x="700" y="326" text-anchor="middle">8. Etch and strip</text>
@@ -152,7 +152,7 @@
   <rect class="trench" x="663" y="456" width="26" height="20" />
   <rect class="trench" x="711" y="456" width="26" height="20" />
   <text class="a" x="700" y="544" text-anchor="middle">pattern transferred</text>
-  <text class="a" x="700" y="562" text-anchor="middle">resist stripped</text>
+  <text class="a" x="700" y="566" text-anchor="middle">resist stripped</text>
 
   <!-- === between-panel chevrons === -->
   <path class="chev" d="M 194,192 L 202,198 L 194,204" />

@@ -1,23 +1,19 @@
 ---
 title: Os insumos da fab
-description: O que uma fábrica de semicondutores consome além do silício (fotorresiste, máscara, slurry, gases e água ultrapura) e por que essa lista é um gargalo tão silencioso quanto o quartzo.
+description: Como a fab usa fotorresiste, máscaras, abrasivos, gases e água ultrapura.
 dataAsOf: 2025
 ---
 
 # Os insumos da fab
 
-O wafer é o protagonista deste site: ele percorre a [fábrica](/na-fab), recebe camadas, é exposto na [litografia](/fotolitografia) e sai como chip. Mas nenhuma dessas etapas acontece no vácuo de material: a fab consome, a cada wafer, um conjunto de químicos e gases cuja cadeia de fornecimento tem exatamente o mesmo padrão do gargalo de Spruce Pine descrito em [mineração e MG-Si](/mineracao-mg-si).
+Na [fotolitografia](/fotolitografia), a luz altera as propriedades químicas do fotorresiste <Cite id="asml-microchip-process" />. Para cada insumo da [fab](/na-fab), identifique a operação que o consome e o que mudaria no wafer se o material estivesse contaminado.
 
-Esta página trata dos insumos, além do silício, que decidem se o silício vira produto.
-
-O capítulo percorre os insumos da fab em seis itens:
-
-1. [Fotorresiste quimicamente amplificado](#fotorresiste-quimicamente-amplificado): o químico que a luz modifica, e a amplificação que o torna sensível.
-2. [A máscara, que também é óptica](#a-mascara-que-tambem-e-optica): por que ela deixa de ser transparente.
-3. [O slurry do CMP](#o-slurry-do-cmp): a suspensão que junta ataque químico e remoção mecânica.
-4. [Gases e o neônio](#gases-e-o-neonio): o gás que a litografia precisa e a dependência que ele cria.
-5. [Água ultrapura](#agua-ultrapura): o insumo de maior volume e os limites que ele exige.
-6. [Por que essa lista é um gargalo](#por-que-essa-lista-e-um-gargalo): por que trocar qualquer um deles de fornecedor é caro.
+1. [Fotorresiste quimicamente amplificado](#fotorresiste-quimicamente-amplificado)
+2. [A máscara, que também é óptica](#a-mascara-que-tambem-e-optica)
+3. [O slurry do CMP](#o-slurry-do-cmp)
+4. [Gases e o neônio](#gases-e-o-neonio)
+5. [Água ultrapura](#agua-ultrapura)
+6. [Por que essa lista é um gargalo](#por-que-essa-lista-e-um-gargalo)
 
 O texto segue essa ordem.
 
@@ -57,7 +53,7 @@ Os dois defeitos contra os quais um slurry precisa ser ajustado: o dishing de um
 
 Excimer lasers da litografia DUV precisam de neônio na mistura gasosa, e a recuperação desse gás virou projeto de engenharia dentro da fábrica à medida que o custo dele subiu <Cite id="fabm-neon-2017" />.
 
-O episódio que expôs a dependência foi a invasão da Ucrânia em 2022. O país fornecia cerca de metade do neônio mundial e, na década anterior, até 90% do neônio importado pelos Estados Unidos, herança da siderurgia soviética, e a interrupção das plantas de purificação transformou um gás que ninguém acompanhava num item de risco de cadeia <Cite id="usitc-neon-2022" />. A fatia já vinha caindo com a diversificação dos compradores: um modelo da USITC pôs a Ucrânia em 70% do neônio mundial em 2014 e 50% em 2021 <Cite id="usitc-neon-pe-2022" />, e um trabalho posterior da USITC deu 25 a 30% do neônio purificado do mundo <Cite id="usitc-taiwan-2023" />.
+A invasão da Ucrânia em 2022 interrompeu a purificação de neônio no país, que fornecia cerca de metade do total mundial <Cite id="usitc-neon-2022" />. A fatia já vinha caindo com a diversificação dos compradores: um modelo da USITC pôs a Ucrânia em 70% do neônio mundial em 2014 e 50% em 2021 <Cite id="usitc-neon-pe-2022" />, e um trabalho posterior da USITC deu 25 a 30% do neônio purificado do mundo <Cite id="usitc-taiwan-2023" />.
 
 O padrão se repete: insumo barato, pouco visível, insubstituível no curto prazo e produzido como subproduto de outra indústria. É o mesmo desenho do quartzo de Spruce Pine e da participação chinesa no polissilício, tratados em [o mapa dos gargalos](/gargalos).
 

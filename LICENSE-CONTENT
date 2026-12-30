@@ -14,6 +14,6 @@ changes were made.
 Summary: https://creativecommons.org/licenses/by/4.0/
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Not covered: third-party photographs and figures, which keep the licence stated in their captions,
-and the figures in docs/public/pdf-images/, which are extracted from the source PDF and are not
-covered by this licence. The code is covered by LICENSE (MIT).
+Not covered: third-party photographs and figures, which keep the licence stated in their captions.
+Figures extracted from the source PDF are not shipped with the site and are not covered by this
+licence. The code is covered by LICENSE (MIT).

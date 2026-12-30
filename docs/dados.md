@@ -6,13 +6,11 @@ dataAsOf: 2026
 
 # Dados e números
 
-Este site tem uma regra que vem desde a primeira linha: um número sem fonte não entra no texto. As tabelas trazem o marcador `[n]` que aponta para a [lista de referências](/referencias), e cada página fecha com as fontes que usou.
-
-Esta página é o outro lado dessa regra: reunir as séries que sustentam os capítulos em um lugar só, com o gráfico interativo e o arquivo de dados correspondente, para que qualquer leitor possa refazer a conta em vez de aceitar a conclusão.
+Escolha um ponto no gráfico e procure o mesmo valor no arquivo CSV. Para conferir a origem do número, siga a chamada entre colchetes até a [lista de referências](/referencias). Os arquivos usam os mesmos cabeçalhos em inglês nas duas versões do site.
 
 ## Transistores por chip
 
-A curva mais citada da indústria é também a mais difícil de atribuir, porque nenhuma fonte primária tabula contagens de transistores atravessando cinco décadas e vários fabricantes. A série abaixo é uma compilação, e a tabela nomeia cada produto para que a origem de cada ponto seja rastreável; onde o fabricante publica a contagem, a linha cita o fabricante <Cite id="dados-transistor-count" />. A série alterna processadores e GPUs, e é por isso que um ponto de 2022 aparece acima de um de 2024.
+A tabela reúne contagens de transistores de vários fabricantes <Cite id="dados-transistor-count" />. Antes de comparar dois anos, confira se os dois pontos representam o mesmo tipo de chip. A série inclui processadores e GPUs.
 
 <ClientOnly>
   <DataChart chart="transistor-count" />
@@ -34,7 +32,7 @@ A curva mais citada da indústria é também a mais difícil de atribuir, porque
 | 2025 | NVIDIA GB202 | **92,2 bilhões** | 4N (5 nm) | <Cite id="nvidia-blackwell-whitepaper" /> |
 
 <DiagramFigure src="/assets/die-80386.jpg" alt="Fotografia do die de um Intel 80386 DX, com faixas regulares de células repetidas emolduradas por blocos irregulares de lógica e por uma borda de pads">
-O die do Intel 80386, o chip de 1985 da tabela: 275.000 transistores <Cite id="intel-chip-timeline" />. As faixas de blocos densos e repetitivos são as matrizes de PLA e ROM, onde a mesma célula se repete em grade; entre elas ficam os blocos irregulares da lógica e dos caminhos de dados, e na borda a moldura de pads de contato. Pauli Rautakorpi, <a href="https://commons.wikimedia.org/wiki/File:Intel_80386_DX_die.JPG" target="_blank" rel="noopener noreferrer">Intel 80386 DX die</a> (CC BY 3.0, imagem reduzida), Wikimedia Commons.
+O die do Intel 80386, o chip de 1985 da tabela: 275.000 transistores <Cite id="intel-chip-timeline" />. As faixas de blocos densos e repetitivos são as matrizes de PLA e ROM, onde a mesma célula se repete em grade; entre elas ficam os blocos irregulares da lógica e dos caminhos de dados, e na borda a moldura de pads de contato. Pauli Rautakorpi, <a href="https://commons.wikimedia.org/wiki/File:Intel_80386_DX_die.JPG" target="_blank" rel="noopener noreferrer">Intel 80386 DX die</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, imagem reduzida), Wikimedia Commons.
 </DiagramFigure>
 
 A leitura da série muda com o botão acima. Em escala linear, os últimos pontos achatam todo o resto e a impressão de continuidade da lei de Moore desaparece. Em escala logarítmica, o que se vê é uma reta: crescimento exponencial com tempo de duplicação de poucos anos, e é essa regularidade que a indústria perseguiu por décadas.
@@ -63,8 +61,9 @@ As fatias saem da diferença entre percentis consecutivos publicados, arredondad
 
 ## As séries em arquivo
 
-Cada gráfico do site existe também como arquivo de dados, gerado a partir da mesma definição que o desenha. Não existe planilha paralela para envelhecer sozinha:
+Escolha a série para baixar o arquivo CSV.
 
+- [Produção de silício por país e produto](/data/usgs-silicon.csv)
 - [Contagem de transistores](/data/transistor-count.csv)
 - [Rendimento contra área](/data/yield-vs-area.csv)
 - [Gap de banda × constante de rede](/data/band-gap.csv)
@@ -86,7 +85,7 @@ Cada gráfico do site existe também como arquivo de dados, gerado a partir da m
 - [Demanda de polissilício por setor](/data/polysilicon-demand.csv)
 - [Pontos de ebulição dos clorossilanos](/data/chlorosilane-boiling-points.csv)
 
-O script `scripts/export-chart-data.ts` reescreve todos eles a partir de `docs/.vitepress/theme/charts/specs.ts`, então o gráfico e o CSV não podem divergir.
+Os arquivos usam as mesmas séries dos gráficos. No arquivo do USGS, confira o ano da produção e a edição que publicou a estimativa.
 
 <SeeAlso title="Capítulos que explicam as séries" :links="[
   { text: 'Na fab', href: '/na-fab#rendimento', note: 'simulador de rendimento, crescimento do óxido, amostragem e dielétricos low-k' },

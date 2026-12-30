@@ -8,9 +8,9 @@ dataAsOf: 2026
 
 # Empacotamento e teste
 
-A [fábrica](/na-fab) entrega um wafer com milhares de chips prontos, e inúteis. Eles estão grudados uns nos outros, sem ligação com o mundo exterior, expostos ao ar e à umidade, e ninguém sabe ainda quais deles funcionam.
+Quando o wafer sai da [fab](/na-fab), os circuitos ainda estão lado a lado na mesma lâmina. Antes do corte, pontas de prova tocam os contatos de cada circuito para identificar quais funcionam <Cite id="semiprobe-wafer-test" />.
 
-Esta é a parte da cadeia que costuma ficar de fora das explicações, e é um erro. Em valor, ela é pequena; em capacidade, ela virou o gargalo da indústria de IA. E é aqui que estão algumas das apostas tecnológicas mais interessantes do setor: a memória que precisou morar do lado do processador, os chips que passaram a ser montados como um quebra-cabeça e a ligação que dispensa solda.
+Na figura, acompanhe um desses circuitos desde o teste no wafer até o teste do componente encapsulado. Observe em que etapa aparecem as conexões com o exterior.
 
 <DiagramFigure src="/assets/back-end-flow.svg" alt="Seis vistas do wafer ao componente: wafer inteiro, teste com sondas, fatiamento, montagem do die com ligação por fio, encapsulamento e teste final no soquete">
 A sequência começa no wafer inteiro e termina no soquete de teste. Os cortes mostram o mesmo die durante a ligação por fio e depois do encapsulamento. Diagrama fora de escala.
@@ -18,15 +18,15 @@ A sequência começa no wafer inteiro e termina no soquete de teste. Os cortes m
 
 A ordem do capítulo é a ordem da linha de produção:
 
-1. [Teste de wafer](#teste-de-wafer): separar o die bom antes de pagar o molde.
-2. [Fatiamento](#fatiamento): separar os dies, e por que a lâmina deixa de servir.
-3. [Ligação por fio](#wire-bonding): a tecnologia que ainda monta a maior parte do mundo.
-4. [Flip-chip](#flip-chip): virar o die, quando o perímetro deixa de bastar.
-5. [Empilhamento](#_2-5d-3d-e-a-hierarquia-dos-pacotes): 2.5D, 3D e a ligação híbrida.
-6. [HBM](#hbm): a memória que precisou morar ao lado do processador.
-7. [Chiplets](#chiplets): dividir o chip para conseguir rendimento.
-8. [Teste final](#teste-final-queima-e-classificacao): queima, classificação e o que se vende.
-9. [Quanto vale](#quanto-vale-o-empacotamento): o tamanho econômico dessa parte da cadeia.
+1. [Teste de wafer](#teste-de-wafer)
+2. [Fatiamento](#fatiamento)
+3. [Ligação por fio](#wire-bonding)
+4. [Flip-chip](#flip-chip)
+5. [Empilhamento](#_2-5d-3d-e-a-hierarquia-dos-pacotes)
+6. [HBM](#hbm)
+7. [Chiplets](#chiplets)
+8. [Teste final](#teste-final-queima-e-classificacao)
+9. [Quanto vale](#quanto-vale-o-empacotamento)
 
 O capítulo segue essa ordem.
 
@@ -66,7 +66,7 @@ O mercado de testadores elétricos (ATE, *automated test equipment*) é um dos m
 
 O custo do teste é frequentemente descrito como uma fração pequena do valor do chip, e isso é verdade, mas com nuances. O ITRS registra que melhorias contínuas levaram o custo típico de teste para menos de 2 a 3% da receita de um circuito integrado <Cite id="itrs-2015-test" />. O mesmo documento faz uma conta útil: em um dispositivo que custa US\$ 1,00 para fabricar, com teste a 5%, cortar 10% do custo de teste economiza US\$ 0,005 por peça, enquanto ganhar 1% de rendimento economiza US\$ 0,01 <Cite id="itrs-2015-test" />.
 
-A conclusão prática dessa aritmética é que o teste não se paga por si: ele se justifica pelo que evita. E o que ele evita tem nome próprio: em um piso de teste de memória analisado pelo ITRS, o cartão de sondas representava 60% de todo o custo do teste de wafer <Cite id="itrs-2013-test" />.
+Em uma linha de teste de memórias analisada pelo ITRS, o cartão de sondas respondeu por 60 % do custo total de testar o wafer <Cite id="itrs-2013-test" />.
 
 ### Uma terceira peneira
 
@@ -102,7 +102,7 @@ As alternativas se dividem em três famílias:
 - ***Laser grooving* + plasma**: o laser abre um sulco estreito e o plasma aprofunda e separa, com larguras abaixo de 10 µm e bordas limpas <Cite id="imaps-plasma-dicing" />.
 - **PDBG** (*plasma dicing before grinding*): separa por plasma antes do afinamento, o que reduz contaminação e trincas <Cite id="pdbg-dicing" />.
 
-Um estudo clássico mostrou que o desbaste mecânico cria regiões fracas onde a resistência da pastilha cai 30 a 35% em relação à média do wafer. Duas intervenções mudaram esse quadro: reduzir a velocidade de desbaste pela metade aumentou a resistência média em 56%, e desgastar de propósito o fio de uma lâmina nova aumentou a resistência em cinco vezes <Cite id="ieee-die-strength" />. O corte define a confiabilidade mecânica do produto.
+Nos ensaios de Chen e colaboradores, o desbaste mecânico deixou regiões onde a resistência das pastilhas ficou de 30 a 35 % abaixo da média do wafer. Reduzir a velocidade de desbaste à metade elevou a resistência média em 56 %. Em outro ensaio, o preparo da lâmina nova para reduzir o fio antes do corte multiplicou a resistência por cinco <Cite id="ieee-die-strength" />.
 
 ## Wire bonding
 
@@ -248,7 +248,7 @@ Varie a área total, a densidade de defeitos e o número de chiplets para compar
 
 O chiplet criou um problema novo: cada fabricante definia sua própria forma de os dies conversarem. Isso amarra o cliente ao fornecedor, o oposto do ecossistema que fez o resto da indústria crescer.
 
-A resposta veio em março de 2022, quando ASE, AMD, Arm, Google Cloud, Intel, Meta, Microsoft, Qualcomm, Samsung e TSMC se juntaram para ratificar a especificação UCIe (*Universal Chiplet Interconnect Express*), uma interface die-a-die aberta. A UCIe 1.0 previa taxas de até 32 GT/s com 16 a 64 pistas <Cite id="ucie-formation" />. Em agosto de 2025, a versão 3.0 elevou a taxa máxima de 32 para 64 GT/s <Cite id="ucie-3" />.
+Em março de 2022, os fundadores do consórcio UCIe (*Universal Chiplet Interconnect Express*) anunciaram uma interface aberta para ligar dies dentro do mesmo encapsulamento <Cite id="ucie-formation" />. Em agosto de 2025, a versão 3.0 elevou a taxa máxima de 32 para 64 GT/s por pista <Cite id="ucie-3" />.
 
 A aposta é a mesma que fez o PCIe e o USB funcionarem: um barramento comum transforma um produto proprietário num mercado.
 
@@ -260,7 +260,7 @@ Depois de montado, o componente volta para o testador. O teste final repete boa 
 
 Existe uma classe de falhas que nenhum teste elétrico simples captura: os defeitos latentes, que só se manifestam depois de algum tempo de uso. Eles produzem a chamada mortalidade infantil: a concentração de falhas nos primeiros meses de vida do produto.
 
-O *burn-in* existe para antecipar isso: os componentes são submetidos a condições no nível ou acima do máximo especificado, com o objetivo de estressar os defeitos para fora antes do embarque <Cite id="mil-std-883" />. Na produção, ele é feito no componente já montado, em soquetes e fornos, tipicamente por 24 a 48 horas <Cite id="semieng-burnin" />.
+O *burn-in* acelera o aparecimento de falhas precoces. O ensaio submete os componentes a condições de operação no limite especificado ou acima dele para identificar as peças que falhariam logo após a entrega <Cite id="mil-std-883" />. Na produção, ele é feito no componente já montado, em soquetes e fornos, tipicamente por 24 a 48 horas <Cite id="semieng-burnin" />.
 
 É uma troca explícita: a queima reduz o custo de garantia ao custo de algum rendimento, porque parte dos dispositivos não sobrevive ao próprio teste <Cite id="ieee-burnin" />. Ela também pode danificar dispositivos por fuga térmica, descarga eletrostática ou sobretensão <Cite id="semieng-burnin" />. O tempo de queima é fixado onde a economia de garantia deixa de pagar o rendimento que ela custa.
 
@@ -306,7 +306,7 @@ A primeira: é pequeno. A CSET cita um relatório anterior que estimava a montag
 
 A segunda: apesar disso, o ITRS registra que o custo de empacotamento frequentemente excede o custo de fabricação do próprio circuito integrado <Cite id="itrs-assembly" />. As duas afirmações convivem porque medem coisas diferentes: participação no valor final do produto, de um lado, e custo industrial da etapa, do outro.
 
-E há um terceiro dado, mais recente, que explica por que o assunto deixou de ser periférico. O mercado de empacotamento avançado (a parte que faz CoWoS, HBM e chiplets) movimentou cerca de US\$ 46 bilhões em 2024 e caminha para mais de US\$ 79 bilhões em 2030 <Cite id="yole-advanced-packaging" />. É uma fração menor do total, mas é a fração que limita o resto. A TSMC declarou em 2024 que a capacidade de CoWoS mais que dobrou em relação ao ano anterior e que pretendia dobrá-la de novo. Mesmo assim, a demanda dos clientes excedia em muito a capacidade de fornecimento <Cite id="tsmc-q3-2024" />.
+A Yole estimou o mercado de empacotamento avançado em US\$ 46 bilhões em 2024 e projetou mais de US\$ 79 bilhões para 2030 <Cite id="yole-advanced-packaging" />. Em 2024, a TSMC informou que havia mais que dobrado a capacidade de CoWoS em um ano e que a demanda ainda superava a oferta <Cite id="tsmc-q3-2024" />.
 
 Um gargalo pequeno em valor pode ser um gargalo grande em consequência. Foi o que aconteceu com o empacotamento: durante décadas a etapa barata no fim da linha, hoje é a etapa que decide quantos chips de IA o mundo consegue montar.
 

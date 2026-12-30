@@ -6,6 +6,7 @@ interface SeeAlsoLink {
   text: string
   /** Root-absolute content path, e.g. `/polissilicio` or `/en/polissilicio`. */
   href: string
+  current?: boolean
   note?: string
   /** Citation id rendered as a footnote marker after the note. */
   cite?: string
@@ -30,7 +31,7 @@ function resolvedTitle() {
     <p class="see-also-title">{{ resolvedTitle() }}</p>
     <ul>
       <li v-for="link in links" :key="link.href">
-        <a :href="withBase(link.href)">{{ link.text }}</a><template v-if="link.note"> - {{ link.note }}</template><Cite v-if="link.cite" :id="link.cite" />
+        <a :href="withBase(link.href)" :aria-current="link.current ? 'page' : undefined">{{ link.text }}</a><template v-if="link.note"> - {{ link.note }}</template><Cite v-if="link.cite" :id="link.cite" />
       </li>
     </ul>
   </nav>

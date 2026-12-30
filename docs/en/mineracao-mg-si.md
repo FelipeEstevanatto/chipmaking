@@ -6,19 +6,21 @@ dataAsOf: 2025
 
 # Quartz mining and metallurgical silicon production
 
-The first step in the silicon chain is obtaining High-Purity Quartz (HPQ), extracted from deposits of quartzite or mineral quartz, which is extremely abundant in the Earth's crust <Cite id="pv-education" />. Silicon is the second most abundant element in the crust, behind oxygen only, and occurs as near-pure silica or as silicates; the resources are, in practice, plentiful, although purity varies considerably from deposit to deposit <Cite id="saimm" />. In the 1970s this mining was highly selective, focusing on pegmatites in regions such as Brazil and Madagascar to ensure the samples were free of critical impurities like iron and boron <Cite id="sciencedirect-hpq" />. Today, large-scale extraction is concentrated in a handful of exceptional deposits: the subsequent physical and chemical purification can only start from material that was already good <Cite id="sciencedirect-hpq" />.
+Quartz has two roles in wafer production. In the arc furnace it supplies the silicon. During crystal growth, a crucible made from high-purity quartz (HPQ) holds the molten silicon <Cite id="sibelco-hpq" />.
 
-Quartz enters the chain along two distinct paths, and it is worth separating them from the outset. It is the raw material for silicon (reduced to MG-Si, as we shall see next) and it is also the material of the crucible that holds the melt during crystal growth. The first use tolerates impurities that the chemistry downstream removes; the second does not.
+The raw material comes from deposits of quartzite or mineral quartz <Cite id="pv-education" /> <Cite id="saimm" />. Silicon is the second most abundant element in the crust, behind oxygen only, and occurs as near-pure silica or as silicates; the resources are, in practice, plentiful, although purity varies considerably from deposit to deposit <Cite id="saimm" />.
+
+Impurity levels vary from one deposit to another. Müller and colleagues measured trace elements including aluminium, titanium, lithium and boron in quartz from 254 pegmatites <Cite id="sciencedirect-hpq" />. In some types of pegmatite, concentrations were low and varied little within a deposit <Cite id="sciencedirect-hpq" />.
 
 The chapter follows the material in seven steps:
 
-1. [Spruce Pine](#spruce-pine): the deposit that keeps the market supplied, and the two companies that mine there.
-2. [Drag, Norway](#drag-norway): where the raw ore becomes quartz at 99.999% SiO₂.
-3. [Why boron decides](#why-boron-decides): the impurity limits a crucible imposes on the quartz.
-4. [Carbothermal reduction](#carbothermal-reduction-mg-si): the three reactions that turn SiO₂ into silicon.
-5. [The submerged-arc furnace](#the-submerged-arc-furnace): the reactor where they happen.
-6. [Silica fume and off-gas energy](#silica-fume-and-off-gas-energy): what leaves the furnace besides the metal.
-7. [Scale and uses of MG-Si](#scale-and-uses-of-mg-si): how much silicon the world makes and where it goes.
+1. [Spruce Pine](#spruce-pine)
+2. [Drag, Norway](#drag-norway)
+3. [Why boron decides](#why-boron-decides)
+4. [Carbothermal reduction](#carbothermal-reduction-mg-si)
+5. [The submerged-arc furnace](#the-submerged-arc-furnace)
+6. [Silica fume and off-gas energy](#silica-fume-and-off-gas-energy)
+7. [Scale and uses of MG-Si](#scale-and-uses-of-mg-si)
 
 The text follows that order.
 
@@ -40,7 +42,7 @@ Unimin merged with Fairmount Santrol in 2018, and the resulting company took the
 What is mined there is a rock: the district's pegmatitic granite carries quartz, feldspar and mica grown together into large crystals, and that mixture is what purification has to undo <Cite id="quartzcorp-hpq" />.
 
 <DiagramFigure src="/assets/spruce-pine-pegmatite.jpg" alt="Hand specimen of pegmatitic granite from the Spruce Pine district, with grey and milky quartz, white and pink feldspar, and dark sheets of mica">
-A specimen of the pegmatitic granite of the Spruce Pine district, from the Wiseman quarry. The quartz (grey) comes with feldspar (white and pink) and mica (black), the phases that flotation and magnetic separation later remove. James St. John, <a href="https://commons.wikimedia.org/wiki/File:Pegmatitic_granite_(Spruce_Pine_Pegmatite_District,_Devonian;_Wiseman_Quarry,_near_Spruce_Pine,_North_Carolina,_USA)_1_(40770864524).jpg" target="_blank" rel="noopener noreferrer">Pegmatitic granite</a> (CC BY 2.0), Wikimedia Commons.
+A specimen of the pegmatitic granite of the Spruce Pine district, from the Wiseman quarry. The quartz (grey) comes with feldspar (white and pink) and mica (black), the phases that flotation and magnetic separation later remove. James St. John, <a href="https://commons.wikimedia.org/wiki/File:Pegmatitic_granite_(Spruce_Pine_Pegmatite_District,_Devonian;_Wiseman_Quarry,_near_Spruce_Pine,_North_Carolina,_USA)_1_(40770864524).jpg" target="_blank" rel="noopener noreferrer">Pegmatitic granite</a> (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>), Wikimedia Commons.
 </DiagramFigure>
 
 Sibelco, one of the two miners at Spruce Pine, has published a video about the site and the IOTA® line <Cite id="sibelco-spruce-pine-video" />.
@@ -78,7 +80,7 @@ The most demanding grade in the IOTA® line reaches 99.9992% SiO₂, with K + Li
 
 ## Carbothermal reduction (MG-Si)
 
-To extract metallic silicon from quartz (silicon dioxide, SiO₂), the mineral undergoes carbothermal reduction <Cite id="elkem" />. This process takes place in submerged electric arc furnaces at temperatures of approximately 2000 °C, consuming high levels of energy <Cite id="csiro" />.
+To extract metallic silicon from quartz (silicon dioxide, SiO₂), the mineral undergoes carbothermal reduction <Cite id="elkem" />. This process takes place in submerged electric arc furnaces at temperatures of approximately 2,000 °C, consuming high levels of energy <Cite id="csiro" /> <Cite id="pv-mfg-polysilicon" />.
 
 Quartz is mixed with carbon-rich reducing agents (charcoal, coke, coal and wood chips) <Cite id="saimm" />. The simplified overall reaction is:
 
@@ -90,7 +92,7 @@ NTNU, the Norwegian university of science and technology, has published a video 
 
 <YouTubeEmbed id="D1ALNg3z2gk" title="The Production of Silicon (NTNU)" />
 
-Inside the furnace, the real reaction happens in distinct thermal stages <Cite id="pv-education" />:
+Inside the furnace, the real reaction happens in distinct thermal stages <Cite id="pv-education" /> <Cite id="pv-mfg-polysilicon" />:
 
 1. **Upper region** (lower temperatures, ~1600 °C): the quartz reacts with carbon to form silicon carbide (SiC):
 
@@ -98,7 +100,7 @@ Inside the furnace, the real reaction happens in distinct thermal stages <Cite i
    SiO₂ + 3C → SiC + 2CO (g)
    ```
 
-2. **Lower region** (higher temperatures, >1780 °C): the silicon carbide descends and reacts with the remaining quartz to produce pure metallic silicon and gaseous carbon monoxide:
+2. **Lower region** (higher temperatures, >1780 °C): the silicon carbide descends and reacts with the remaining quartz to produce molten silicon and gaseous carbon monoxide:
 
    ```text
    SiO₂ + 2SiC → 3Si + 2CO (g)
@@ -161,7 +163,7 @@ Much of the silicon made in these furnaces never becomes MG-Si for chemicals or 
 That set of factors decides where a plant is built. The ore alone is not enough to justify a plant.
 
 <DiagramFigure src="/assets/elkem-salten-ferrosilicon.jpg" alt="Aerial view of Elkem's plant at Salten, in Norway, between the fjord and the mountains, with the quartz stockyard beside the industrial buildings">
-Elkem's plant at Salten, in Straumen, northern Norway, has been making ferrosilicon since 1967. Frankemann, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Salten_at_Straumen.jpg" target="_blank" rel="noopener noreferrer">Elkem Salten at Straumen</a> (CC BY-SA 4.0), Wikimedia Commons.
+Elkem's plant at Salten, in Straumen, northern Norway, has been making ferrosilicon since 1967. Frankemann, <a href="https://commons.wikimedia.org/wiki/File:Elkem_Salten_at_Straumen.jpg" target="_blank" rel="noopener noreferrer">Elkem Salten at Straumen</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized), Wikimedia Commons.
 </DiagramFigure>
 
 <SourceNote label="Sources" :ids="['pv-education', 'pv-mfg-polysilicon', 'sciencedirect-hpq', 'sibelco-hpq', 'quartzcorp-hpq', 'sibelco-spruce-pine-video', 'ntnu-silicon-video', 'abc-silicon-smelter-video', 'elkem', 'elkem-electrodes', 'saevarsdottir-2010', 'vangskasen-2013', 'ringdalen-furnace-gas-2022', 'csiro', 'saimm', 'usgs-mcs-2026']" />

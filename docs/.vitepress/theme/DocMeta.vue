@@ -157,7 +157,7 @@ const show = computed(() => minutes.value > 0)
   margin: 0 0 0.5rem;
   font-size: 0.78rem;
   letter-spacing: 0.01em;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
 }
 
 .doc-meta__sep {

@@ -1,24 +1,39 @@
 ---
 title: Introduction
-description: Silicon metal production (USGS), the quartz feedstock, and why solar cells and chips need different purities.
+description: From quartz to wafers, with USGS production figures for silicon metal and ferrosilicon.
 dataAsOf: 2025
 ---
 
 # Introduction
 
-<DiagramFigure src="/pdf-images/p01-1.jpeg" alt="Crystalline metallurgical silicon">
-A sample of metallurgical silicon, the industrial product that later becomes wafers for solar cells and chips.
+Silicon is the second most abundant element in the Earth’s crust <Cite id="pv-mfg-polysilicon" />. In quartz, silicon is bound to oxygen. To separate them, producers heat quartz (SiO₂) with carbon in an arc furnace <Cite id="saimm" />.
+
+Silicon from the furnace still contains impurities that impair the performance of solar cells and transistors <Cite id="umg-si-paper" />. The next chapters follow the material through purification, crystal growth and slicing into thin discs called wafers.
+
+<DiagramFigure src="/assets/silicon-wafer-300mm.jpg" alt="A 300 mm silicon wafer with a mirror-like surface">
+After purification, crystal growth and slicing, polishing gives the wafer its mirror finish. Peellden, <a href="https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg" target="_blank" rel="noopener noreferrer">12-inch silicon wafer</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized), Wikimedia Commons.
 </DiagramFigure>
 
-Producing silicon wafers in sufficient quantity and quality is one of the main factors determining the price of solar panels, and it is essential for manufacturing computer chips. The purity each sector requires, however, is completely different, and according to the 2026 edition of the *Mineral Commodity Summaries* from the United States Geological Survey (USGS) <Cite id="usgs-mcs-2026" />, China accounted for almost 80% of the estimated world output of silicon materials (silicon metal and ferrosilicon) in 2025.
+Start with production by country, then compare the dimensions of a wafer and a transistor.
+
+1. [Production estimates](#producao-estimada)
+2. [Scale](#scale)
 
 ## Production estimates {#producao-estimada}
 
-Thousands of tonnes of silicon metal (not to be confused with electronic-grade polysilicon) and ferrosilicon, from the 2024–2026 USGS editions:
+Silicon metal from the furnace can go on to refining. Ferrosilicon is an alloy of iron and silicon used in steelmaking. The US Geological Survey (USGS) reports the amount of silicon in each product <Cite id="usgs-mcs-2026" />.
+
+In 2025, China accounted for nearly 80% of the estimated world output of silicon contained in silicon metal and ferrosilicon <Cite id="usgs-mcs-2026" />.
+
+Choose a product and read down a column to compare countries in the same year. The table measures silicon in thousands of tonnes. For ferrosilicon, that leaves out the weight of the iron in the alloy.
 
 <UsgsProductionTable />
 
-The USGS has published silicon metal and ferrosilicon separately since the 2024 edition, which publishes 2022; the 2020–2023 editions added the two products together in a single series, on a silicon-content basis, and that is why the table starts in 2022. Each edition revises earlier years, so part of the variation between columns is revision rather than output. Each column carries the most recent estimate for the year: 2022 in the 2024 edition <Cite id="usgs-mcs-2024" />, 2023 in the 2025 edition <Cite id="usgs-mcs-2025" />, and 2024 and 2025 in the 2026 edition <Cite id="usgs-mcs-2026" />. The United States appears as *W* (withheld) in all three editions, and the world total excludes U.S. production.
+The 2023 edition combined the silicon content of both products in most rows. Footnote 9 identifies five countries where the figures covered only the silicon in ferrosilicon. These were Bhutan, India, Malaysia, Poland and Ukraine <Cite id="usgs-mcs" />.
+
+The 2024 edition separated the products and supplied the figures for 2022 <Cite id="usgs-mcs-2024" />. The 2023 column comes from the 2025 edition <Cite id="usgs-mcs-2025" />. The 2024 and 2025 columns come from the 2026 edition <Cite id="usgs-mcs-2026" />.
+
+A new edition can revise the previous year’s estimate. In all three editions used for this table, the USGS marks US production by product as *W* (withheld) and excludes it from the world total.
 
 <SourceNote label="Sources" :ids="['usgs-mcs-2024', 'usgs-mcs-2025', 'usgs-mcs-2026']" />
 
@@ -30,9 +45,9 @@ The USGS has published silicon metal and ferrosilicon separately since the 2024 
 
 <SourceNote label="Chart data" :ids="['usgs-mcs-2024', 'usgs-mcs-2025', 'usgs-mcs-2026']" />
 
-Silicon is the second most abundant element in the Earth's crust <Cite id="pv-mfg-polysilicon" /> and can be mined from many sources, as oxide (silica) in sand, quartz and flint, and as silicates in feldspar and mica. The industrial route is mining quartz (SiO₂) and reducing it with carbon in an arc furnace <Cite id="saimm" />.
+## Scale
 
-The chapters that follow go from the 300 mm wafer down to features a few nanometres wide. The ruler below puts those sizes side by side.
+Use the ruler to compare the diameter of a wafer with the dimensions of a transistor.
 
 <ClientOnly>
   <ScaleExplorer />

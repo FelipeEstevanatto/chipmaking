@@ -7,7 +7,7 @@ description: Fontes USGS, Bernreuter, ASML, papers de wafer e bibliografia compl
 
 ## Referências numeradas
 
-No estilo de notas de rodapé: cada **\[n\]** no texto aponta para a entrada abaixo, e a numeração é fixa, em ordem de entrada na lista. Uma fonte nova entra no fim, com o número seguinte. Quando há URL, o título é link direto para a fonte.
+Cada número entre colchetes no texto leva à referência correspondente. Se houver um endereço disponível, selecione o título para abrir a fonte. Use o botão Voltar do navegador para retomar a leitura.
 
 <RefList />
 
@@ -28,7 +28,9 @@ Série anual do USGS para silício metálico e ferrossilício; as edições de 2
 
 ## Conteúdo em vídeo
 
-<YouTubeEmbed id="CPmMfasVxbY" title="Intel 360° fab tour" />
+Visita em 360° a uma fábrica da Intel, por Intel Newsroom <Cite id="intel-tour-video" />.
+
+<YouTubeEmbed id="CPmMfasVxbY" title="Visita em 360° à fábrica da Intel" />
 
 <SeeAlso :links="[
   { text: 'Introdução', href: '/introducao', note: 'dados USGS', cite: 'usgs-mcs-2026' },

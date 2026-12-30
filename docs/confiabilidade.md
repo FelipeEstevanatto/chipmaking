@@ -6,18 +6,16 @@ dataAsOf: 2026
 
 # Confiabilidade e envelhecimento
 
-Os capítulos anteriores contam como um chip é feito. A [fábrica](/na-fab) constrói o transistor camada por camada, a [evolução dos transistores](/transistores) mostra o que ficou dentro do die e o [empacotamento](/empacotamento) o veda numa carcaça. Falta a pergunta que decide se o produto existe de verdade: por quanto tempo ele continua funcionando?
+Um teste elétrico indica se o chip funciona hoje. Para estimar por quanto tempo ele vai funcionar, acompanhe um lote de chips e registre quando cada um falha.
 
-Confiabilidade é a distribuição das falhas ao longo do tempo, e essa distribuição quase nunca é uniforme. Entendê-la é o que separa "o chip funciona" de "o chip pode ser vendido".
+A confiabilidade é a probabilidade de um dispositivo continuar funcionando além de um tempo definido, nas condições de uso especificadas <Cite id="nist-survival" />. As seções a seguir mostram como medir essa probabilidade e investigar as falhas.
 
-O capítulo percorre o envelhecimento do chip em seis etapas:
-
-1. [A curva da banheira](#a-curva-da-banheira): as três fases da taxa de falha.
-2. [Mecanismos de desgaste](#mecanismos-de-desgaste): os mecanismos que envelhecem o dispositivo, um a um.
-3. [Quantificar a falha](#quantificar-a-falha): como a falha se mede e se acelera.
-4. [Erros suaves](#erros-suaves): a classe de falha que não deixa cicatriz.
-5. [Qualificação](#qualificacao): os ensaios que o fornecedor precisa passar antes de vender.
-6. [Por que isso é uma história de materiais](#por-que-isso-e-uma-historia-de-materiais): por que a confiabilidade começa no material.
+1. [A curva da banheira](#a-curva-da-banheira)
+2. [Mecanismos de desgaste](#mecanismos-de-desgaste)
+3. [Quantificar a falha](#quantificar-a-falha)
+4. [Erros suaves](#erros-suaves)
+5. [Qualificação](#qualificacao)
+6. [Por que isso é uma história de materiais](#por-que-isso-e-uma-historia-de-materiais)
 
 O texto segue essa ordem.
 

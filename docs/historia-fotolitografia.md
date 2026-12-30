@@ -5,16 +5,14 @@ description: "Da impressão por contato ao EUV: as quatro gerações ópticas, a
 
 # História da fotolitografia
 
-A litografia óptica passou por quatro arranjos de máquina antes de chegar ao scanner atual <Cite id="kato-litho" />. Esta página conta essa trajetória: como a indústria escolheu uma litografia de próxima geração, por que quase todas as candidatas perderam e por que o 193 nm de 2002 ainda sustenta os nós avançados. Para como o processo funciona hoje, veja [Fotolitografia](/fotolitografia).
+Antes do scanner atual, a litografia óptica passou por quatro configurações de máquina <Cite id="kato-litho" />. Em cada uma, observe a distância entre a máscara e o wafer e o papel das lentes. Para acompanhar uma exposição numa máquina atual, veja [Fotolitografia](/fotolitografia).
 
-A trajetória tem seis partes:
-
-1. [As quatro gerações ópticas](#as-quatro-geracoes-opticas): os arranjos de máquina, da máscara em contato ao stepper de redução.
-2. [A lista de candidatos](#a-lista-de-candidatos): as apostas de 1995 e o destino de cada uma.
-3. [A decisão do século](#a-decisao-do-seculo): como o campo se estreitou até sobrar uma tecnologia.
-4. [Por que os concorrentes perderam](#por-que-os-concorrentes-perderam): raio X, projeção por íons e EPL.
-5. [A litografia EUV](#a-litografia-euv): a troca de nome e o risco assumido pela Intel.
-6. [O desvio de 157 nm e o resgate pela imersão](#o-desvio-de-157-nm-e-o-resgate-pela-imersao): a saída que salvou o 193 nm.
+1. [As quatro gerações ópticas](#as-quatro-geracoes-opticas)
+2. [A lista de candidatos](#a-lista-de-candidatos)
+3. [A decisão do século](#a-decisao-do-seculo)
+4. [Por que os concorrentes perderam](#por-que-os-concorrentes-perderam)
+5. [A litografia EUV](#a-litografia-euv)
+6. [O desvio de 157 nm e o resgate pela imersão](#o-desvio-de-157-nm-e-o-resgate-pela-imersao)
 
 As seções abaixo seguem essa ordem, e a cronologia completa, com a fonte de cada data, está em [Linha do tempo](#linha-do-tempo), no fim do capítulo.
 
@@ -35,7 +33,7 @@ O stepper não venceu por ser melhor em tudo. Um stepper 10× fazia cerca de 11 
 ### Os comprimentos de onda
 
 <DiagramFigure src="/assets/spectrum-of-lithography-lights.png" alt="Espectro das luzes usadas em litografia: g-line 436 nm, i-line 365 nm, KrF 248 nm, ArF 193 nm e F2 157 nm">
-Comparação dos picos de emissão usados em litografia, <a href="https://commons.wikimedia.org/wiki/File:Spectrum_of_lithography_lights.PNG" target="_blank" rel="noopener noreferrer">Spectrum of lithography lights</a>, Shigeru23 (CC BY-SA 4.0), Wikimedia Commons.
+Localize o ArF à esquerda do KrF, no comprimento de onda mais curto. Neste diagrama histórico, o EUV ainda aparece como tecnologia futura. Hoje, os scanners EUV usam luz de 13,5 nm <Cite id="asml-euv-products" />. <a href="https://commons.wikimedia.org/wiki/File:Spectrum_of_lithography_lights.PNG" target="_blank" rel="noopener noreferrer">Spectrum of lithography lights</a>, Shigeru23 (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), Wikimedia Commons.
 </DiagramFigure>
 
 Sozinho, o stepper não sustentaria nada. Foi a redução do comprimento de onda que manteve a indústria andando: g-line (436 nm) → i-line (365 nm), difundida por volta de 1990 → 248 nm (KrF) → 193 nm (ArF), os dois últimos a laser de excímero <Cite id="kato-litho" />.
@@ -80,7 +78,7 @@ O EPL/SCALPEL foi a alternativa que mais tempo resistiu: o SCALPEL nasceu nos Be
 O EUV nasceu com outro nome. A técnica se chamava litografia por projeção de raio X mole até 1993, quando a comunidade de pesquisa decidiu adotar o termo extreme ultraviolet. A troca tinha três motivos: diferenciar a técnica da litografia por proximidade de raio X, que não funcionou; evocar o DUV, que funcionava; e enterrar a associação negativa com o raio X <Cite id="cset-euv" />. No fundo, EUV são raios X moles com nome de ultravioleta.
 
 <DiagramFigure src="/assets/euvl-tool-llnl.jpg" alt="Ferramenta de litografia EUV do Laboratório Nacional Lawrence Livermore">
-Ferramenta de litografia EUV na segunda metade dos anos 1990, <a href="https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg" target="_blank" rel="noopener noreferrer">Extreme ultraviolet lithography tool</a>, Lawrence Livermore National Laboratory (domínio público), Wikimedia Commons.
+Equipamento experimental de litografia no ultravioleta extremo do Lawrence Livermore National Laboratory. <a href="https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg" target="_blank" rel="noopener noreferrer">Extreme ultraviolet lithography tool</a>, Lawrence Livermore National Laboratory (domínio público), Wikimedia Commons.
 </DiagramFigure>
 
 As dificuldades técnicas decorrem de uma única propriedade: tudo absorve EUV. Não há lente, apenas espelhos multicamada; a máscara precisa ser livre de defeitos; a fonte precisa de potência; e o fotorresiste precisa ser mais fino, porque o EUV penetra pouco <Cite id="asianometry-euv" />.
@@ -115,7 +113,7 @@ A cronologia reúne as datas do capítulo em ordem, da máscara em contato ao EU
 
 <SourceNote label="Vídeos relacionados" :ids="['asianometry-euv']" />
 
-<YouTubeEmbed id="RmgkV83OhHA" title="“The Decision of the Century”: Choosing EUV Lithography" />
+<YouTubeEmbed id="RmgkV83OhHA" title="“A decisão do século”: a escolha da litografia EUV" />
 
 <SeeAlso :links="[
   { text: 'Fotolitografia', href: '/fotolitografia', note: 'como o processo funciona hoje' },
